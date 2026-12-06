@@ -1,7 +1,7 @@
 {
   "urls": [
     {
-      "name": "261128",
+      "name": "261206",
       "url": "http://www.饭太硬.cc/tv"
     },
     {
@@ -19,6 +19,18 @@
     {
       "name": "菜妮丝",
       "url": "https://0.wudaozhe.net/tvbox/菜妮丝.json"
+    },
+    {
+      "name": "未知1",
+      "url": "https://pastebin.com/raw/gtbKvnE1"
+    },
+    {
+      "name": "宝盒",
+      "url": "https://宝盒接口.top"
+    },
+    {
+      "name": "未知2",
+      "url": "https://bitbucket.org/guot55/bhmb/raw/main/TVBoxOSC/omg.json"
     },
     {
       "name": "心魔",
