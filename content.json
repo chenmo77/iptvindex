@@ -6,7 +6,7 @@
     "desc": "直播 · 点播 · 音乐 应用索引",
     "logo": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/K6xObjq79oJ8tuxBCUjcQzcunZb",
     "notice": {
-      "updated": "2026-12-23T06:09:55.566Z",
+      "updated": "2026-12-23T06:17:25.059Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -89,12 +89,12 @@
           "cover": "",
           "logo": "",
           "title": "酷9",
-          "remark": "首次打开黑屏，填入直播源后观看，到接口找源",
+          "remark": "需填直播源才能观看，源去接口找",
           "version": "V2.2.3.1",
           "size": "",
           "url": "https://iptvindex.lanzn.com/b00zxnqked",
           "badge": "",
-          "cta": "",
+          "cta": "下载 密码6666",
           "links": [
             {
               "t": "使用说明",
@@ -129,18 +129,18 @@
       "label": "点播",
       "kicker": "VOD",
       "type": "app",
-      "desc": "影视仓 / Summer TV 等点播客户端，填入接口即可。",
+      "desc": "影视仓等点播客户端，填入接口即可。",
       "items": [
         {
           "cover": "",
           "logo": "",
           "title": "影视仓 TV 版",
-          "remark": "TV / 盒子端 · 首次打开需填接口 · 密码 6666",
+          "remark": "安卓电视 / 盒子 · 需填接口",
           "version": "6.2.9",
           "size": "",
           "url": "https://iptvindex.lanzn.com/b00zxnqked",
           "badge": "推荐",
-          "cta": "",
+          "cta": "下载 密码6666",
           "links": [
             {
               "t": "使用说明",
@@ -168,47 +168,13 @@
           "cover": "",
           "logo": "",
           "title": "影视仓 手机平板版",
-          "remark": "Android 手机 / 平板 · 密码 6666",
+          "remark": "安卓平板 / 手机 · 需填接口",
           "version": "3.3.9",
           "size": "",
           "url": "https://iptvindex.lanzn.com/iAX7z4inftmh",
           "badge": "",
-          "cta": "",
+          "cta": "下载 密码6666",
           "links": []
-        },
-        {
-          "cover": "",
-          "logo": "",
-          "title": "影视仓 PC（AinanPlayer）",
-          "remark": "Windows 桌面端 · 官网下载与 PC 版接口",
-          "version": "",
-          "size": "",
-          "url": "https://ainanya21.github.io/AinanPlayer/",
-          "badge": "",
-          "cta": "",
-          "links": [
-            {
-              "t": "更多网盘及 PC 接口",
-              "u": "https://www.89729981.xyz/posts/yingshi/ainan/"
-            }
-          ]
-        },
-        {
-          "cover": "",
-          "logo": "",
-          "title": "Summer TV",
-          "remark": "安装即可点播 · 密码 6666",
-          "version": "",
-          "size": "",
-          "url": "https://github.com/10000ge10000/Summer-Tv/releases",
-          "badge": "",
-          "cta": "",
-          "links": [
-            {
-              "t": "网盘",
-              "u": "https://iptvindex.lanzn.com/i9E0w4i1t3cd"
-            }
-          ]
         }
       ]
     },
@@ -223,12 +189,12 @@
           "cover": "",
           "logo": "",
           "title": "青听音乐",
-          "remark": "Android 音乐 · 可自定义音源 · 密码 6666",
+          "remark": "安卓平板 / 手机 · 需填音源",
           "version": "",
           "size": "",
           "url": "https://iptvindex.lanzn.com/icXVq3ej8c2j",
           "badge": "",
-          "cta": "",
+          "cta": "下载 密码6666",
           "links": [
             {
               "t": "Github",
@@ -244,12 +210,12 @@
           "cover": "",
           "logo": "",
           "title": "洛雪音乐",
-          "remark": "桌面 / 移动端 · 需导入音源",
+          "remark": "安卓平板 / 手机 · 需填音源",
           "version": "",
           "size": "",
           "url": "https://iptvindex.lanzn.com/ihfio3ej8bri",
           "badge": "",
-          "cta": "",
+          "cta": "下载 密码6666",
           "links": [
             {
               "t": "Github",
@@ -297,7 +263,7 @@
           "cover": "",
           "logo": "",
           "title": "GD 音乐台",
-          "remark": "GD Studio 在线音乐平台 · 搜索 GDSTUDIO 有惊喜",
+          "remark": "在线音乐平台",
           "version": "",
           "size": "",
           "url": "https://music.gdstudio.org/",
