@@ -6,7 +6,7 @@
     "desc": "直播 · 点播 · 音乐 安卓全端应用索引",
     "logo": "https://iptvindex.com/img/logox.png",
     "notice": {
-      "updated": "2026-12-23T06:49:50.442Z",
+      "updated": "2026-12-23T06:59:13.223Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -74,20 +74,8 @@
           "links": []
         },
         {
-          "cover": "",
-          "logo": "",
-          "title": "乡村电视",
-          "remark": "安卓电视 / 平板 / 手机 / 盒子 · 安装即看",
-          "version": "",
-          "size": "",
-          "url": "https://iptvindex.lanzn.com/ipGFm3y6kggb",
-          "badge": "",
-          "cta": "下载 密码6666",
-          "links": []
-        },
-        {
-          "cover": "",
-          "logo": "",
+          "cover": "https://iptvindex.com/img/ku9jiemian.png",
+          "logo": "https://iptvindex.com/img/ku9.png",
           "title": "酷9",
           "remark": "需填直播源才能观看，源去接口找",
           "version": "V2.2.3.1",
