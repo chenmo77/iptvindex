@@ -6,7 +6,7 @@
     "desc": "直播 · 点播 · 音乐 安卓全端应用索引",
     "logo": "https://iptvindex.com/img/logox.png",
     "notice": {
-      "updated": "2026-12-23T12:43:09.098Z",
+      "updated": "2026-12-23T12:45:06.562Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -69,7 +69,7 @@
           "version": "V1.1",
           "size": "",
           "url": "https://iptvindex.lanzn.com/ilV344aulu4f",
-          "badge": "推荐",
+          "badge": "",
           "cta": "下载 密码6666",
           "links": []
         },
@@ -124,10 +124,10 @@
           "logo": "/img/ysctv.png",
           "title": "影视仓 TV 版",
           "remark": "安卓电视 / 盒子 · 需填接口",
-          "version": "6.2.9",
+          "version": "v6.2.9",
           "size": "",
           "url": "https://iptvindex.lanzn.com/b00zxnqked",
-          "badge": "推荐",
+          "badge": "",
           "cta": "下载 密码6666",
           "links": [
             {
@@ -157,10 +157,10 @@
           "logo": "/img/yscsj.png",
           "title": "影视仓 手机平板版",
           "remark": "安卓平板 / 手机 · 需填接口",
-          "version": "3.3.9",
+          "version": "v3.3.9",
           "size": "",
           "url": "https://iptvindex.lanzn.com/iAX7z4inftmh",
-          "badge": "热门",
+          "badge": "",
           "cta": "下载 密码6666",
           "links": []
         }
