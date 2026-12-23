@@ -6,7 +6,7 @@
     "desc": "直播 · 点播 · 音乐 应用索引",
     "logo": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/K6xObjq79oJ8tuxBCUjcQzcunZb",
     "notice": {
-      "updated": "2026-12-23T13:26:29+08:00",
+      "updated": "2026-12-23T06:09:55.566Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -65,40 +65,31 @@
           "cover": "",
           "logo": "",
           "title": "LX TV 央视频魔改版",
-          "remark": "央视直播魔改版 · 安卓电视 / 手机 · 密码 6666",
+          "remark": "安卓电视 / 平板 / 手机 / 盒子 · 安装即看",
           "version": "V1.1",
           "size": "",
           "url": "https://iptvindex.lanzn.com/ilV344aulu4f",
           "badge": "推荐",
-          "cta": "",
-          "links": [
-            {
-              "t": "电脑版",
-              "u": "https://iptvindex.lanzn.com/iFAWW4auluqh"
-            },
-            {
-              "t": "安卓版",
-              "u": "https://iptvindex.lanzn.com/ilV344aulu4f"
-            }
-          ]
+          "cta": "下载 密码6666",
+          "links": []
         },
         {
           "cover": "",
           "logo": "",
           "title": "乡村电视",
-          "remark": "安卓电视 / 盒子 · 安装即看 · 密码 6666",
+          "remark": "安卓电视 / 平板 / 手机 / 盒子 · 安装即看",
           "version": "",
           "size": "",
           "url": "https://iptvindex.lanzn.com/ipGFm3y6kggb",
           "badge": "",
-          "cta": "",
+          "cta": "下载 密码6666",
           "links": []
         },
         {
           "cover": "",
           "logo": "",
           "title": "酷9",
-          "remark": "首次打开黑屏，填入直播源后观看",
+          "remark": "首次打开黑屏，填入直播源后观看，到接口找源",
           "version": "V2.2.3.1",
           "size": "",
           "url": "https://iptvindex.lanzn.com/b00zxnqked",
