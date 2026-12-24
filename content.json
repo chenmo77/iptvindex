@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-24T09:40:10.932Z",
+      "updated": "2026-12-24T10:55:32.889Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -408,16 +408,24 @@
       "value": "http://www.饭太硬.cc/tv",
       "remark": "",
       "tag": "直链",
-      "sec": "api"
+      "sec": "api",
+      "cats": [
+        "live",
+        "vod"
+      ]
     },
     {
       "id": "i013",
-      "title": "肥猫 tv",
+      "title": "肥猫",
       "cat": "live",
       "value": "http://肥猫.net/tv",
       "remark": "",
       "tag": "直链",
-      "sec": "api"
+      "sec": "api",
+      "cats": [
+        "live",
+        "vod"
+      ]
     },
     {
       "id": "i014",
@@ -456,67 +464,28 @@
       "sec": "api"
     },
     {
-      "id": "i018",
-      "title": "YueChan Live 全球",
-      "cat": "live",
-      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/Global.m3u",
-      "remark": "",
-      "tag": "直链",
-      "sec": "api"
-    },
-    {
-      "id": "i019",
-      "title": "咪咕视频接口",
-      "cat": "vod",
-      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
-      "remark": "",
-      "tag": "接口",
-      "sec": "api"
-    },
-    {
-      "id": "i020",
-      "title": "mytv iptv-api 结果",
-      "cat": "live",
-      "value": "https://gitee.com/mytv-android/iptv-api/raw/master/output/result.m3u",
-      "remark": "",
-      "tag": "直链",
-      "sec": "api"
-    },
-    {
       "id": "i021",
-      "title": "Guovin iptv-api（txt）",
+      "title": "Guovin",
       "cat": "live",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
-      "remark": "",
+      "remark": "txt",
       "tag": "直链",
-      "sec": "api"
+      "sec": "api",
+      "cats": [
+        "live"
+      ]
     },
     {
       "id": "i022",
-      "title": "Guovin iptv-api（m3u）",
+      "title": "Guovin",
       "cat": "live",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
-      "remark": "",
+      "remark": "m3u",
       "tag": "直链",
-      "sec": "api"
-    },
-    {
-      "id": "i023",
-      "title": "饭太硬 txt",
-      "cat": "live",
-      "value": "https://d.h6room.com/frjzb.txt",
-      "remark": "",
-      "tag": "直链",
-      "sec": "api"
-    },
-    {
-      "id": "i024",
-      "title": "博讯 TV",
-      "cat": "live",
-      "value": "http://bxtv.3a.ink/live.m3u",
-      "remark": "",
-      "tag": "直链",
-      "sec": "api"
+      "sec": "api",
+      "cats": [
+        "live"
+      ]
     },
     {
       "id": "i025",
@@ -840,7 +809,12 @@
       "desc": "大佬分享 · 常用直播源合集",
       "url": "https://www.aixiansheng.top/live.html",
       "tag": "直播源",
-      "sec": "online"
+      "sec": "online",
+      "cats": [
+        "live"
+      ],
+      "plats": [],
+      "value": ""
     },
     {
       "id": "i061",
@@ -849,7 +823,11 @@
       "desc": "大佬分享",
       "url": "https://0.12yue.de5.net/",
       "tag": "",
-      "sec": "online"
+      "sec": "online",
+      "cats": [
+        "live",
+        "vod"
+      ]
     },
     {
       "id": "i062",
@@ -1032,15 +1010,6 @@
       "sec": "online"
     },
     {
-      "id": "i082",
-      "title": "艾先生 接口",
-      "cat": "vod",
-      "desc": "TVBox 接口合集",
-      "url": "https://www.aixiansheng.top/api.html",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
       "id": "i083",
       "title": "lubin776 接口",
       "cat": "vod",
@@ -1118,42 +1087,6 @@
       "cat": "vod",
       "desc": "接口站",
       "url": "https://tv.nxog.top/",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
-      "id": "i092",
-      "title": "qist/tvbox",
-      "cat": "vod",
-      "desc": "GitHub 接口仓库",
-      "url": "https://github.com/qist/tvbox",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
-      "id": "i093",
-      "title": "TVbox-interface",
-      "cat": "vod",
-      "desc": "GitHub 接口仓库",
-      "url": "https://github.com/dlgt7/TVbox-interface",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
-      "id": "i094",
-      "title": "LR 接口",
-      "cat": "vod",
-      "desc": "接口站",
-      "url": "https://yuanzl77.github.io/",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
-      "id": "i095",
-      "title": "TVBOX 接口地址编辑器",
-      "cat": "vod",
-      "desc": "在线编辑接口",
-      "url": "https://www.tvbox.fit/",
       "tag": "点播接口",
       "sec": "online"
     },
@@ -1364,6 +1297,28 @@
       "desc": "有趣的灵魂 + 丰富的标签",
       "url": "https://www.mvcat.com/",
       "sec": "dalao"
+    },
+    {
+      "id": "i092",
+      "title": "qist/tvbox",
+      "cat": "",
+      "desc": "GitHub 接口仓库",
+      "url": "https://github.com/qist/tvbox",
+      "tag": "点播接口",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i082",
+      "title": "艾先生软件商店",
+      "cat": "",
+      "desc": "免费、亲测的电视、电脑、手机软件及AI工具",
+      "url": "https://www.aixiansheng.top/",
+      "tag": "",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
     },
     {
       "id": "i122",
