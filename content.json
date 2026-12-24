@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-24T12:51:16.999Z",
+      "updated": "2026-12-24T12:55:19.455Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -163,18 +163,6 @@
     }
   ],
   "items": [
-    {
-      "id": "imy1j06l9en8",
-      "sec": "api",
-      "title": "IPTVindex",
-      "cats": [
-        "vod"
-      ],
-      "plats": [],
-      "value": "https://db.iptvindex.com",
-      "remark": "汇总稳定好用接口 适配影视仓",
-      "cat": "vod"
-    },
     {
       "id": "imy1ipgweffc",
       "sec": "online",
@@ -969,17 +957,6 @@
       "tag": "资讯"
     },
     {
-      "id": "i064",
-      "title": "1888 网",
-      "cat": "",
-      "desc": "直播源分享",
-      "url": "https://www.yibababa.com/vod/",
-      "tag": "直播源",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
       "id": "i090",
       "title": "唐三接口导航",
       "cat": "",
@@ -994,9 +971,20 @@
       "id": "i089",
       "title": "饭太硬",
       "cat": "",
-      "desc": "",
+      "desc": "又硬又稳",
       "url": "https://www.xn--sss604efuw.cc/",
       "tag": "点播接口",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i064",
+      "title": "1888 网",
+      "cat": "",
+      "desc": "直播源分享",
+      "url": "https://www.yibababa.com/vod/",
+      "tag": "直播源",
       "sec": "dalao",
       "cats": [],
       "plats": []
