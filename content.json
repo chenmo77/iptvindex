@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-24T12:19:01.977Z",
+      "updated": "2026-12-24T12:24:59.848Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -573,24 +573,6 @@
       "sec": "online"
     },
     {
-      "id": "i032",
-      "title": "重庆新闻频道直播",
-      "cat": "live",
-      "desc": "重庆广电官网",
-      "url": "https://www.cbg.cn/web/list/4918/1.html",
-      "tag": "",
-      "sec": "online"
-    },
-    {
-      "id": "i033",
-      "title": "深圳卫视直播",
-      "cat": "live",
-      "desc": "深圳广电官网",
-      "url": "https://www.sztv.com.cn/dianshi.shtml?id=7867",
-      "tag": "",
-      "sec": "online"
-    },
-    {
       "id": "i034",
       "title": "上海看看新闻直播",
       "cat": "live",
@@ -609,6 +591,15 @@
       "sec": "online"
     },
     {
+      "id": "i032",
+      "title": "重庆新闻频道直播",
+      "cat": "live",
+      "desc": "重庆广电官网",
+      "url": "https://www.cbg.cn/web/list/4918/1.html",
+      "tag": "",
+      "sec": "online"
+    },
+    {
       "id": "i036",
       "title": "湖南芒果 TV 直播",
       "cat": "live",
@@ -623,6 +614,15 @@
       "cat": "live",
       "desc": "浙江卫视 / 钱江都市 / 经济生活 / 教科影视 / 民生休闲 / 新闻 / 少儿 / 国际 / 之江纪录",
       "url": "https://www.cztv.com/liveTV",
+      "tag": "",
+      "sec": "online"
+    },
+    {
+      "id": "i033",
+      "title": "深圳卫视直播",
+      "cat": "live",
+      "desc": "深圳广电官网",
+      "url": "https://www.sztv.com.cn/dianshi.shtml?id=7867",
       "tag": "",
       "sec": "online"
     },
@@ -675,46 +675,37 @@
       "id": "i043",
       "title": "香港无线新闻台",
       "cat": "live",
-      "desc": "TVB 无线新闻 24 小时",
+      "desc": "TVB 无线新闻 24 小时 自备梯子",
       "url": "https://news.tvb.com/tc/live/83",
       "tag": "",
-      "sec": "online"
+      "sec": "online",
+      "cats": [
+        "live"
+      ]
     },
     {
       "id": "i044",
       "title": "皮克直播",
       "cat": "live",
-      "desc": "多路新闻资讯直播",
+      "desc": "多路新闻资讯直播 自备梯子",
       "url": "https://piko.live/c/news",
       "tag": "",
-      "sec": "online"
+      "sec": "online",
+      "cats": [
+        "live"
+      ]
     },
     {
       "id": "i045",
       "title": "YouTube 新闻直播",
       "cat": "live",
-      "desc": "需科学上网",
+      "desc": "自备梯子",
       "url": "https://www.youtube.com/results?search_query=%E6%96%B0%E9%97%BB+%E7%9B%B4%E6%92%AD&sp=EgJAAQ%253D%253D",
       "tag": "",
-      "sec": "online"
-    },
-    {
-      "id": "i046",
-      "title": "IPTV 电视直播 ①",
-      "cat": "live",
-      "desc": "网络电视直播入口",
-      "url": "http://m.iptv234.com/",
-      "tag": "",
-      "sec": "online"
-    },
-    {
-      "id": "i047",
-      "title": "IPTV 电视直播 ②",
-      "cat": "live",
-      "desc": "网络电视直播入口",
-      "url": "https://iptv345.com/",
-      "tag": "",
-      "sec": "online"
+      "sec": "online",
+      "cats": [
+        "live"
+      ]
     },
     {
       "id": "i048",
