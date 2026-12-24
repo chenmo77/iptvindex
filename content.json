@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-24T12:55:19.455Z",
+      "updated": "2026-12-24T13:19:18.447Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -940,21 +940,25 @@
       "sec": "online"
     },
     {
+      "id": "i133",
+      "title": "小白的私藏分享",
+      "cat": "netdisk",
+      "desc": "资源导航",
+      "url": "https://link3.cc/690479666",
+      "sec": "online",
+      "cats": [
+        "netdisk"
+      ],
+      "plats": [],
+      "tag": ""
+    },
+    {
       "id": "i119",
       "title": "超能搜",
       "cat": "netdisk",
       "desc": "网盘聚合搜索",
       "url": "https://www.chaonengsou.com/",
       "sec": "online"
-    },
-    {
-      "id": "i121",
-      "title": "MVCAT",
-      "cat": null,
-      "desc": "有趣的灵魂 + 丰富的标签",
-      "url": "https://www.mvcat.com/",
-      "sec": "dalao",
-      "tag": "资讯"
     },
     {
       "id": "i090",
@@ -1012,122 +1016,34 @@
       "plats": []
     },
     {
-      "id": "i086",
-      "title": "fish2018",
-      "cat": "",
-      "desc": "CNB 接口仓库",
-      "url": "https://cnb.cool/fish2018",
-      "tag": "点播接口",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
       "id": "i085",
       "title": "电视喵",
       "cat": "",
-      "desc": "接口站",
+      "desc": "",
       "url": "https://tv.dqtx.cc/",
-      "tag": "点播接口",
+      "tag": "直播 点播接口",
       "sec": "dalao",
       "cats": [],
       "plats": []
     },
     {
       "id": "i084",
-      "title": "lubin776/tvbox-api-backup",
+      "title": "lubin776 海量接口搬运备份Github站",
       "cat": "",
-      "desc": "GitHub 接口备份",
+      "desc": "",
       "url": "https://github.com/lubin776/tvbox-api-backup",
-      "tag": "点播接口",
+      "tag": "直播 点播接口",
       "sec": "dalao",
       "cats": [],
       "plats": []
     },
     {
       "id": "i083",
-      "title": "lubin776 接口",
+      "title": "lubin776 海量接口搬运备份",
       "cat": "",
-      "desc": "接口站",
+      "desc": "",
       "url": "https://0.12yue.de5.net/",
-      "tag": "点播接口",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
-      "id": "i081",
-      "title": "112114 EPG",
-      "cat": "",
-      "desc": "DIYP 节目单",
-      "url": "https://diyp.112114.xyz/",
-      "tag": "EPG源",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
-      "id": "i080",
-      "title": "136605 EPG",
-      "cat": "",
-      "desc": "节目单订阅",
-      "url": "https://epg.136605.xyz/",
-      "tag": "EPG源",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
-      "id": "i079",
-      "title": "ERW.CC EPG",
-      "cat": "",
-      "desc": "节目单站",
-      "url": "https://e.erw.cc/",
-      "tag": "EPG源",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
-      "id": "i078",
-      "title": "EPG.PW",
-      "cat": "",
-      "desc": "多国节目单",
-      "url": "https://epg.pw/xmltv.html?lang=zh-hant",
-      "tag": "EPG源",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
-      "id": "i077",
-      "title": "taksssss 镜像",
-      "cat": "",
-      "desc": "Gitee 节目单镜像",
-      "url": "https://gitee.com/taksssss/tv",
-      "tag": "EPG源",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
-      "id": "i076",
-      "title": "Crestekk EPG",
-      "cat": "",
-      "desc": "节目单订阅",
-      "url": "https://tv.mxdyeah.top/epgphp/epgphp.html",
-      "tag": "EPG源",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
-      "id": "i072",
-      "title": "Streamtest",
-      "cat": "",
-      "desc": "直播源可用性测速",
-      "url": "https://streamtest.in/logs",
-      "tag": "直播源",
+      "tag": "直播 点播接口",
       "sec": "dalao",
       "cats": [],
       "plats": []
@@ -1155,17 +1071,6 @@
       "plats": []
     },
     {
-      "id": "i074",
-      "title": "狸云直播源社区",
-      "cat": "",
-      "desc": "社区维护的源",
-      "url": "https://lysvc.cc/",
-      "tag": "直播源",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
       "id": "i073",
       "title": "恩山无线论坛 · IPTV 版块",
       "cat": "",
@@ -1178,7 +1083,7 @@
     },
     {
       "id": "i070",
-      "title": "IPTV 频道搜索",
+      "title": "IPTV搜索",
       "cat": "",
       "desc": "多语言频道检索",
       "url": "https://iptv-search.com/",
@@ -1188,21 +1093,10 @@
       "plats": []
     },
     {
-      "id": "i069",
-      "title": "IPTV Link Search",
-      "cat": "",
-      "desc": "按频道名搜源",
-      "url": "https://www.foodieguide.com/iptvsearch/",
-      "tag": "直播源",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
       "id": "i068",
       "title": "IPTV 神器 Pro",
       "cat": "",
-      "desc": "直播源检索",
+      "desc": "最新酒店源、组播源IP",
       "url": "https://iptv.cqshushu.com/",
       "tag": "直播源",
       "sec": "dalao",
@@ -1211,9 +1105,9 @@
     },
     {
       "id": "i067",
-      "title": "全球优质 IPTV 直播源搜索",
+      "title": "IPTV 直播源搜索",
       "cat": "",
-      "desc": "按国家 / 语言筛选",
+      "desc": "基于 iptv-org 公开数据索引全球频道与直播源",
       "url": "https://iptvs.hacks.tools/",
       "tag": "直播源",
       "sec": "dalao",
@@ -1224,7 +1118,7 @@
       "id": "i066",
       "title": "YanG-1989",
       "cat": "",
-      "desc": "直播源聚合站",
+      "desc": "佛系收集，免费分享",
       "url": "https://yang-1989.eu.org/",
       "tag": "直播源",
       "sec": "dalao",
@@ -1265,33 +1159,10 @@
       "plats": []
     },
     {
-      "id": "i061",
-      "title": "lubin776",
-      "cat": "",
-      "desc": "大佬分享",
-      "url": "https://0.12yue.de5.net/",
-      "tag": "",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
-      "id": "i060",
-      "title": "艾先生 直播源",
-      "cat": "",
-      "desc": "大佬分享 · 常用直播源合集",
-      "url": "https://www.aixiansheng.top/live.html",
-      "tag": "直播源",
-      "sec": "dalao",
-      "cats": [],
-      "plats": [],
-      "value": ""
-    },
-    {
       "id": "i092",
       "title": "qist/tvbox",
       "cat": "",
-      "desc": "GitHub 接口仓库",
+      "desc": "TVBox / OK影视 配置文件",
       "url": "https://github.com/qist/tvbox",
       "tag": "点播接口",
       "sec": "dalao",
@@ -1299,15 +1170,13 @@
       "plats": []
     },
     {
-      "id": "i082",
-      "title": "艾先生软件商店",
-      "cat": "",
-      "desc": "免费、亲测的电视、电脑、手机软件及AI工具",
-      "url": "https://www.aixiansheng.top/",
-      "tag": "",
+      "id": "i121",
+      "title": "MVCAT",
+      "cat": null,
+      "desc": "有趣的灵魂 + 丰富的标签",
+      "url": "https://www.mvcat.com/",
       "sec": "dalao",
-      "cats": [],
-      "plats": []
+      "tag": "资讯"
     },
     {
       "id": "i122",
@@ -1315,7 +1184,8 @@
       "cat": null,
       "desc": "电影票房 / 网播热度 / 电视收视",
       "url": "https://piaofang.maoyan.com/dashboard/web-heat",
-      "sec": "dalao"
+      "sec": "dalao",
+      "tag": "资讯"
     },
     {
       "id": "i123",
@@ -1323,7 +1193,8 @@
       "cat": null,
       "desc": "影视数据库",
       "url": "https://www.themoviedb.org/",
-      "sec": "dalao"
+      "sec": "dalao",
+      "tag": "资讯"
     },
     {
       "id": "i124",
@@ -1331,23 +1202,26 @@
       "cat": null,
       "desc": "影视数据库",
       "url": "https://www.imdb.com/",
-      "sec": "dalao"
+      "sec": "dalao",
+      "tag": "资讯"
     },
     {
       "id": "i125",
-      "title": "灯塔",
+      "title": "灯塔专业版",
       "cat": null,
       "desc": "微博发布 · 票房数据",
       "url": "https://weibo.com/u/6858267513",
-      "sec": "dalao"
+      "sec": "dalao",
+      "tag": "资讯"
     },
     {
       "id": "i126",
-      "title": "德塔文",
+      "title": "德塔文影视观察",
       "cat": null,
       "desc": "微博发布 · 剧集景气",
       "url": "https://weibo.com/u/1104220301",
-      "sec": "dalao"
+      "sec": "dalao",
+      "tag": "资讯"
     },
     {
       "id": "i127",
@@ -1355,15 +1229,17 @@
       "cat": null,
       "desc": "微博发布 · 网播指数",
       "url": "https://weibo.com/vlink",
-      "sec": "dalao"
+      "sec": "dalao",
+      "tag": "资讯"
     },
     {
       "id": "i128",
       "title": "小盒子工具箱",
       "cat": null,
-      "desc": "电视盒子工具合集",
+      "desc": "高效、稳定、易用的 TV 工具集合",
       "url": "https://xhztv.pro/",
-      "sec": "dalao"
+      "sec": "dalao",
+      "tag": "软件"
     },
     {
       "id": "i129",
@@ -1371,23 +1247,28 @@
       "cat": null,
       "desc": "TVAPP 分享站",
       "url": "https://app.iyouhun.com/",
-      "sec": "dalao"
+      "sec": "dalao",
+      "tag": "软件"
+    },
+    {
+      "id": "i082",
+      "title": "艾先生软件商店",
+      "cat": "",
+      "desc": "免费、亲测的电视、电脑、手机软件及AI工具",
+      "url": "https://www.aixiansheng.top/",
+      "tag": "软件",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
     },
     {
       "id": "i130",
       "title": "优质电视盒子应用 · GitHub",
       "cat": null,
-      "desc": "TVAPP 仓库",
+      "desc": "TVAPP 优质应用 TVBox点播直播源收集",
       "url": "https://github.com/youhunwl/TVAPP",
-      "sec": "dalao"
-    },
-    {
-      "id": "i131",
-      "title": "太阳云盘",
-      "cat": null,
-      "desc": "个人云盘分享",
-      "url": "https://pan.teyonds.com/",
-      "sec": "dalao"
+      "sec": "dalao",
+      "tag": "软件"
     },
     {
       "id": "i132",
@@ -1395,31 +1276,17 @@
       "cat": null,
       "desc": "盒子资源站",
       "url": "http://www.wmsio.cn/",
-      "sec": "dalao"
-    },
-    {
-      "id": "i133",
-      "title": "小白的私藏分享",
-      "cat": null,
-      "desc": "资源导航",
-      "url": "https://link3.cc/690479666",
-      "sec": "dalao"
-    },
-    {
-      "id": "i134",
-      "title": "423Down",
-      "cat": null,
-      "desc": "软件分享 · 蓝奏",
-      "url": "https://423down.lanzouo.com/b0f1944aj",
-      "sec": "dalao"
+      "sec": "dalao",
+      "tag": "软件"
     },
     {
       "id": "i135",
-      "title": "烈火手机",
+      "title": "烈火手机版应用",
       "cat": null,
       "desc": "软件合集 · 密码 a08l",
       "url": "https://www.lanzoui.com/b481564/",
-      "sec": "dalao"
+      "sec": "dalao",
+      "tag": "软件"
     }
   ]
 }
