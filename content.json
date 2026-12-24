@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-24T12:24:59.848Z",
+      "updated": "2026-12-24T12:51:16.999Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -717,15 +717,6 @@
       "sec": "online"
     },
     {
-      "id": "i049",
-      "title": "一万影视",
-      "cat": "vod",
-      "desc": "多线路点播",
-      "url": "https://tv.910501.xyz/",
-      "tag": "",
-      "sec": "online"
-    },
-    {
       "id": "i050",
       "title": "好好看",
       "cat": "vod",
@@ -745,12 +736,15 @@
     },
     {
       "id": "i052",
-      "title": "虎牙轮播频道",
+      "title": "虎牙直播",
       "cat": "vod",
-      "desc": "虎牙影视轮播",
+      "desc": "影视轮播",
       "url": "https://www.huya.com/g/2135",
       "tag": "",
-      "sec": "online"
+      "sec": "online",
+      "cats": [
+        "vod"
+      ]
     },
     {
       "id": "i053",
@@ -771,29 +765,11 @@
       "sec": "online"
     },
     {
-      "id": "i055",
-      "title": "观影",
-      "cat": "vod",
-      "desc": "需注册",
-      "url": "https://www.gyg.la/",
-      "tag": "",
-      "sec": "online"
-    },
-    {
       "id": "i056",
       "title": "HDmoli",
       "cat": "vod",
       "desc": "影视点播站",
       "url": "https://www.hdmoli.pro/",
-      "tag": "",
-      "sec": "online"
-    },
-    {
-      "id": "i057",
-      "title": "火车太堵",
-      "cat": "vod",
-      "desc": "影视点播站",
-      "url": "https://www.tdgo.shop/",
       "tag": "",
       "sec": "online"
     },
@@ -817,35 +793,39 @@
     },
     {
       "id": "i096",
-      "title": "4K 影视屋",
+      "title": "4K影视屋(分屋）-蓝光无损电影",
       "cat": "tg",
-      "desc": "Telegram 频道",
+      "desc": "",
       "url": "https://t.me/dianying4K",
-      "sec": "online"
+      "sec": "online",
+      "cats": [
+        "tg"
+      ],
+      "tag": ""
     },
     {
       "id": "i097",
-      "title": "阿里云盘",
+      "title": "阿里云盘发布频道",
       "cat": "tg",
-      "desc": "Telegram 分享频道",
+      "desc": "",
       "url": "https://t.me/shareAliyun",
-      "sec": "online"
+      "sec": "online",
+      "cats": [
+        "tg"
+      ],
+      "tag": ""
     },
     {
       "id": "i098",
-      "title": "阿里云盘资源",
+      "title": "🎬 阿里云盘资源 🆙 🚦",
       "cat": "tg",
-      "desc": "Telegram 资源频道",
+      "desc": "",
       "url": "https://t.me/zaihuayun",
-      "sec": "online"
-    },
-    {
-      "id": "i099",
-      "title": "茅台资源",
-      "cat": "collect",
-      "desc": "采集站",
-      "url": "http://mtzy.me/",
-      "sec": "online"
+      "sec": "online",
+      "cats": [
+        "tg"
+      ],
+      "tag": ""
     },
     {
       "id": "i100",
@@ -888,6 +868,14 @@
       "sec": "online"
     },
     {
+      "id": "i108",
+      "title": "云盘 4K",
+      "cat": "netdisk",
+      "desc": "4K 资源网盘",
+      "url": "https://www.codelicence.cn/",
+      "sec": "online"
+    },
+    {
       "id": "i105",
       "title": "SeedHub",
       "cat": "netdisk",
@@ -896,27 +884,11 @@
       "sec": "online"
     },
     {
-      "id": "i106",
-      "title": "Grab4K",
-      "cat": "netdisk",
-      "desc": "4K 影视网盘",
-      "url": "https://grab4k.com/",
-      "sec": "online"
-    },
-    {
       "id": "i107",
       "title": "PanSou 盘搜",
       "cat": "netdisk",
       "desc": "网盘搜索",
       "url": "https://so.252035.xyz/",
-      "sec": "online"
-    },
-    {
-      "id": "i108",
-      "title": "云盘 4K",
-      "cat": "netdisk",
-      "desc": "4K 资源网盘",
-      "url": "https://www.codelicence.cn/",
       "sec": "online"
     },
     {
@@ -945,11 +917,15 @@
     },
     {
       "id": "i112",
-      "title": "SOSO 云盘",
+      "title": "搜BaiDu盘",
       "cat": "netdisk",
       "desc": "网盘搜索",
-      "url": "https://www.sosoyunpan.com/",
-      "sec": "online"
+      "url": "https://www.sobaidupan.com/",
+      "sec": "online",
+      "cats": [
+        "netdisk"
+      ],
+      "tag": ""
     },
     {
       "id": "i113",
@@ -968,14 +944,6 @@
       "sec": "online"
     },
     {
-      "id": "i115",
-      "title": "盘搜联盟",
-      "cat": "netdisk",
-      "desc": "网盘搜索",
-      "url": "http://www.de56.com/",
-      "sec": "online"
-    },
-    {
       "id": "i116",
       "title": "猫狸盘搜",
       "cat": "netdisk",
@@ -984,35 +952,11 @@
       "sec": "online"
     },
     {
-      "id": "i117",
-      "title": "搜BaiDu盘",
-      "cat": "netdisk",
-      "desc": "仅搜百度盘",
-      "url": "https://www.sobaidupan.com/",
-      "sec": "online"
-    },
-    {
-      "id": "i118",
-      "title": "V 盘搜",
-      "cat": "netdisk",
-      "desc": "仅搜百度盘",
-      "url": "http://www.vpansou.com/",
-      "sec": "online"
-    },
-    {
       "id": "i119",
       "title": "超能搜",
       "cat": "netdisk",
       "desc": "网盘聚合搜索",
       "url": "https://www.chaonengsou.com/",
-      "sec": "online"
-    },
-    {
-      "id": "i120",
-      "title": "淘花场",
-      "cat": "netdisk",
-      "desc": "网盘聚合搜索",
-      "url": "https://www.taohuachang.com/",
       "sec": "online"
     },
     {
