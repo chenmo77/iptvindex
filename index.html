@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>IPTVindex · 简洁好用的安卓娱乐应用索引</title>
-<meta name="description" content="IPTVindex 收录直播、点播、音乐等安卓应用，以及可直接复制的直播源、EPG 与点播接口。">
+<title>IPTVindex · 想看就看</title>
+<meta name="description" content="IPTVindex · 想看就看：直播、点播、音乐等安卓应用，可直接复制的直播源、EPG 与点播接口，以及在线影视站点。">
 <meta name="theme-color" content="#ff6a00">
 <link rel="icon" id="favicon" href="" type="image/png">
 <link rel="apple-touch-icon" id="appleIcon" href="">
@@ -48,8 +48,7 @@ img{display:block;max-width:100%}
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
 .brand-icon{width:46px;height:46px;flex:none;object-fit:contain}
 .brand-text{min-width:0}
-.brand-kicker{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--brand);white-space:nowrap}
-.brand-title{display:block;font-size:21px;font-weight:800;letter-spacing:.2px;line-height:1.25;margin-top:2px;white-space:nowrap}
+.brand-title{display:block;font-size:21px;font-weight:800;letter-spacing:.2px;line-height:1.25;white-space:nowrap}
 .brand-sub{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;white-space:nowrap}
 .bar-right{display:flex;align-items:center;gap:8px;flex:none}
 .pill-brand{display:inline-flex;align-items:center;height:36px;padding:0 16px;border-radius:999px;border:1px solid var(--brand);color:var(--brand);background:var(--card);font-weight:700;font-size:14px;white-space:nowrap}
@@ -76,12 +75,14 @@ img{display:block;max-width:100%}
 .sbtn{flex:none;height:50px;padding:0 26px;border-radius:999px;background:var(--brand);color:#fff;font-weight:700;font-size:15px;box-shadow:0 6px 18px rgba(255,106,0,.24)}
 .sbtn:active{transform:translateY(1px)}
 
-/* 标题与筛选 */
-.listhead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:24px 0 6px}
-.listhead h1{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:.2px}
-.listhead .count{font-size:14px;color:var(--muted);font-weight:400}
-.filters{margin-top:14px}
-.frow{display:flex;align-items:center;gap:12px;padding:7px 0;flex-wrap:wrap}
+/* 分区标题与筛选 */
+.sec{margin-top:30px}
+.sec+.sec{margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
+.sechead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.stitle{font-size:clamp(18px,2.2vw,23px);font-weight:800;letter-spacing:.2px}
+.stitle .snum{color:var(--brand);font-variant-numeric:tabular-nums}
+.sechead .gadd{margin-left:auto}
+.frow{display:flex;align-items:center;gap:12px;padding:6px 0;flex-wrap:wrap}
 .flabel{flex:none;width:34px;font-size:12.5px;color:var(--dim);letter-spacing:.12em}
 .pills{display:flex;flex-wrap:wrap;gap:8px;min-width:0}
 .pill{display:inline-flex;align-items:center;gap:6px;padding:6px 15px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px;color:var(--text);white-space:nowrap}
@@ -116,17 +117,20 @@ img{display:block;max-width:100%}
 .cname{min-width:0;display:flex;flex-direction:column;line-height:1.32}
 .cname b{font-size:15.5px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cname small{font-size:11px;color:var(--dim);margin-top:1px}
-.dl{flex:none;margin-left:auto;border:1.5px solid var(--brand);color:var(--brand);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:600;white-space:nowrap;transition:background .15s,color .15s}
+.dl{flex:1;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--brand);color:var(--brand);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:700;white-space:nowrap;transition:background .15s,color .15s}
 .dl:hover{background:var(--brand);color:#fff}
 .cdesc{margin-top:9px;font-size:12.5px;color:var(--dim);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.cfoot{display:flex;align-items:center;gap:8px;margin-top:10px}
-.ctags{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0;flex:1}
-.tag{font-size:11.5px;padding:2px 9px;border-radius:999px;background:var(--blue-soft);color:var(--blue);white-space:nowrap}
+.ctags{display:flex;flex-wrap:nowrap;align-items:center;gap:4px;margin-top:10px;min-width:0;overflow:hidden}
+.cact{display:flex;margin-top:10px}
+.clinks{display:flex;flex-wrap:wrap;gap:2px 9px;margin-top:7px;font-size:11.5px;color:var(--dim)}
+.clinks a{color:var(--brand)}
+.clinks a:hover{text-decoration:underline}
+.tag{font-size:11px;padding:1px 8px;border-radius:999px;background:var(--blue-soft);color:var(--blue);white-space:nowrap;line-height:1.55}
 .tag.plat{background:var(--brand-soft);color:var(--brand)}
 .tag.plain{background:transparent;color:var(--dim);padding-left:0}
 
 /* 接口复制块 */
-.apigrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:12px}
+.apigrid{display:grid;grid-template-columns:1fr;gap:12px}
 .api{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 14px;min-width:0}
 .apihead{display:flex;align-items:center;gap:8px;min-width:0;flex-wrap:wrap}
 .aidx{font-size:11.5px;color:var(--dim);font-variant-numeric:tabular-nums}
@@ -223,11 +227,10 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
 .toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%) translateY(8px);z-index:300;padding:9px 16px;border-radius:999px;background:#1f2430;color:#fff;font-size:13px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;max-width:86vw;text-align:center}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
-@media (min-width:760px){ .rows{grid-template-columns:1fr 1fr} }
+@media (min-width:760px){ .rows{grid-template-columns:1fr 1fr} .apigrid{grid-template-columns:1fr 1fr} }
 @media (min-width:760px) and (max-width:1000px){ .row .tag.plain{display:none} }
 @media (max-width:760px){
   .brand-icon{width:38px;height:38px}
-  .brand-kicker{font-size:10px;letter-spacing:.16em}
   .brand-title{font-size:16.5px}
   .brand-sub{font-size:11px;white-space:normal}
   .pill-brand{height:33px;padding:0 13px;font-size:13px}
@@ -236,12 +239,27 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
   .sbtn{height:46px;padding:0 18px;font-size:14px}
   .searchbox kbd{display:none}
   .grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:10px}
+}
+
+@media (min-width:601px) and (max-width:760px){
+  .grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+}
+
+@media (max-width:760px){
+  .ctags{flex-wrap:wrap;gap:4px}
+}
+
+@media (max-width:600px){
+  .ctags{gap:3px}
+  .tag{font-size:10px;padding:1px 6px}
   .clogo{width:34px;height:34px;border-radius:9px}
   .cname b{font-size:13.5px}
   .cbody{padding:10px 11px 12px}
   .cdesc{font-size:11.5px}
-  .dl{padding:4px 10px;font-size:12px}
-  .apigrid{grid-template-columns:1fr}
+  .dl{padding:6px 10px;font-size:12.5px}
+  .tag{font-size:10.5px;padding:1px 7px}
+  .ctags{gap:3px}
+  .sec+.sec{padding-top:22px;margin-top:26px}
   .adm-bar{left:10px;right:10px;transform:none;border-radius:14px;max-width:none}
   body.admin{padding-bottom:112px}
   .edit .erow{grid-template-columns:1fr;gap:3px}
@@ -256,8 +274,7 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
     <a class="brand" href="#top" aria-label="IPTVindex">
       <img class="brand-icon" id="brandIcon" alt="IPTVindex">
       <span class="brand-text">
-        <span class="brand-kicker" id="brandKicker">IPTVindex · 想看就看</span>
-        <span class="brand-title" id="brandTitle">IPTVindex.com</span>
+        <span class="brand-title" id="brandTitle">IPTVindex · 想看就看</span>
         <span class="brand-sub" id="brandSub">简洁好用的安卓娱乐应用索引</span>
       </span>
     </a>
@@ -275,20 +292,10 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
   <div class="searchrow">
     <div class="searchbox">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="搜索应用、接口，比如 影视仓 / 直播源" autocomplete="off" spellcheck="false">
+      <input id="q" type="search" placeholder="搜索应用、接口、在线，比如 影视仓 / 直播源" autocomplete="off" spellcheck="false">
       <kbd>/</kbd>
     </div>
     <button type="button" class="sbtn" id="searchBtn">搜索</button>
-  </div>
-
-  <div class="listhead">
-    <h1 id="listTitle">直播 · 点播 · 音乐等安卓应用</h1>
-    <span class="count" id="listCount">共 0 款</span>
-  </div>
-
-  <div class="filters">
-    <div class="frow"><span class="flabel">分类</span><div class="pills" id="catPills"></div></div>
-    <div class="frow"><span class="flabel">平台</span><div class="pills" id="platPills"></div></div>
   </div>
 
   <main id="content"></main>
@@ -317,7 +324,7 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
     </div>
     <ol class="howto">
       <li>填好仓库与 Token，点「连接并进入编辑」</li>
-      <li>进入后就在本页直接改：条目上点 ✎ 原地展开表单，✕ 删除，拖卡片可排序；顶部链接、分类、平台都能增删</li>
+      <li>进入后就在本页直接改：条目上点 ✎ 原地展开表单，✕ 删除，拖卡片可排序；每个区下面的分类、平台都能增删</li>
       <li>改完点底部「发布」才会上线；没发布就关掉不会丢，下次打开自动接着改</li>
     </ol>
     <div class="fld"><span>仓库所有者</span><input id="cOwner" placeholder="chenmo77" autocomplete="off"></div>
@@ -338,17 +345,15 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
 <div class="modal" id="siteModal" hidden>
   <div class="mbox">
     <div class="mhead">
-      <div><strong>站点设置</strong><small>品牌三行 / 联系我们 / 页脚 / 统计</small></div>
+      <div><strong>站点设置</strong><small>品牌两行 / 联系我们 / 页脚 / 统计</small></div>
       <button type="button" class="xbtn" data-close="siteModal">✕</button>
     </div>
-    <label class="fld"><span>顶栏第 1 行</span><input id="sKicker"></label>
-    <label class="fld"><span>顶栏第 2 行</span><input id="sTitle"></label>
-    <label class="fld"><span>顶栏第 3 行</span><input id="sSub"></label>
+    <label class="fld"><span>顶栏第 1 行（大字）</span><input id="sTitle"></label>
+    <label class="fld"><span>顶栏第 2 行（小字）</span><input id="sSub"></label>
     <div class="two">
       <label class="fld"><span>按钮文字</span><input id="sContactLabel" placeholder="联系我们"></label>
       <label class="fld"><span>按钮链接</span><input id="sContactUrl" placeholder="https://…"></label>
     </div>
-    <label class="fld"><span>列表标题</span><input id="sHeading" placeholder="直播 · 点播 · 音乐等安卓应用"></label>
     <label class="fld"><span>Logo 图片链接（1:1）</span><input id="sLogo"></label>
     <label class="fld"><span>Google Analytics 衡量 ID 或整段统计代码</span><input id="sGa" placeholder="G-XXXXXXX"></label>
     <div class="fld"><span>页脚（可增删行）</span><div id="footEdit"></div>
@@ -366,7 +371,6 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
 (function () {
   'use strict';
 
-  /* ===== 工具 ===== */
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
   function esc(s) {
@@ -392,8 +396,8 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
   }
 
   var CFG_KEY = 'iptvx.gh.v2';
-  var DRAFT_KEY = 'iptvx.draft.v2';
-  var CACHE_KEY = 'iptvx.cache.v2';
+  var DRAFT_KEY = 'iptvx.draft.v3';
+  var CACHE_KEY = 'iptvx.cache.v3';
   var THEME_KEY = 'iptvx.theme.v1';
 
   function loadCfg() {
@@ -403,7 +407,7 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
 
   var state = {
     content: null, cfg: loadCfg(), sha: '', mode: 'view',
-    cat: 'all', plat: 'all', q: '', editing: null, base: '',
+    f: {}, q: '', editing: null, base: '',
     offline: false, themeMode: 'auto', connected: false
   };
 
@@ -419,7 +423,7 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
         .then(function (txt) {
           var j = JSON.parse(txt);
-          if (!j || !Array.isArray(j.items)) throw new Error('格式不符');
+          if (!j || !Array.isArray(j.items) || !Array.isArray(j.sections)) throw new Error('格式不符');
           return j;
         });
     }
@@ -473,7 +477,7 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
         state.sha = j.sha || '';
         var txt = j.content ? b64dec(j.content) : '';
         var data = txt ? JSON.parse(txt) : null;
-        if (data && !Array.isArray(data.items)) throw new Error('content.json 结构不对');
+        if (data && (!Array.isArray(data.items) || !Array.isArray(data.sections))) throw new Error('content.json 还是旧结构，请先替换为新版');
         return data;
       });
   }
@@ -495,45 +499,66 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
 
   /* ===== 数据结构 ===== */
   var STRUCT = {
-    version: 2,
+    version: 3,
     site: {
       name: 'IPTVindex',
-      brand: { kicker: 'IPTVindex · 想看就看', title: 'IPTVindex.com', sub: '简洁好用的安卓娱乐应用索引' },
+      brand: { title: 'IPTVindex · 想看就看', sub: '简洁好用的安卓娱乐应用索引' },
       logo: 'https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CT6ubQJy7owwNUxZT7FcU1UanPh',
       contact: { label: '联系我们', url: 'https://t.me/tansuo' },
-      heading: '直播 · 点播 · 音乐等安卓应用',
       ga: '',
       notice: { updated: '', links: [] },
       foot: { rows: [] }
     },
-    cats: [{ id: 'live', label: '直播' }, { id: 'vod', label: '点播' }, { id: 'music', label: '音乐' }, { id: 'other', label: '其他' }],
-    plats: [
-      { id: 'tv', label: '电视' }, { id: 'pad', label: '平板' }, { id: 'phone', label: '手机' },
-      { id: 'box', label: '盒子' }, { id: 'api', label: '接口', form: 'code' }, { id: 'online', label: '在线', form: 'text' }
+    sections: [
+      {
+        id: 'apps', label: '应用', unit: '款',
+        cats: [{ id: 'live', label: '直播' }, { id: 'vod', label: '点播' }, { id: 'music', label: '音乐' }, { id: 'other', label: '其他' }],
+        plats: [{ id: 'tv', label: '电视' }, { id: 'pad', label: '平板' }, { id: 'phone', label: '手机' }, { id: 'box', label: '盒子' }]
+      },
+      {
+        id: 'api', label: '接口', unit: '条',
+        cats: [{ id: 'live', label: '直播' }, { id: 'epg', label: 'EPG' }, { id: 'vod', label: '点播' }, { id: 'music', label: '音乐' }]
+      },
+      {
+        id: 'online', label: '在线', unit: '个',
+        cats: [{ id: 'live', label: '直播' }, { id: 'vod', label: '点播' }, { id: 'music', label: '音乐' },
+          { id: 'netdisk', label: '网盘' }, { id: 'collect', label: '采集' }, { id: 'tg', label: '电报群' }]
+      },
+      { id: 'dalao', label: '大佬', unit: '个', cats: [] }
     ],
     items: []
   };
 
   function content() { return state.content || (state.content = clone(STRUCT)); }
   function site() { var c = content(); c.site = c.site || clone(STRUCT.site); return c.site; }
+  function secs() {
+    var c = content();
+    if (!Array.isArray(c.sections) || !c.sections.length) c.sections = clone(STRUCT.sections);
+    return c.sections;
+  }
   function items() { var c = content(); if (!Array.isArray(c.items)) c.items = []; return c.items; }
-  function cats() { var c = content(); if (!Array.isArray(c.cats) || !c.cats.length) c.cats = clone(STRUCT.cats); return c.cats; }
-  function plats() { var c = content(); if (!Array.isArray(c.plats) || !c.plats.length) c.plats = clone(STRUCT.plats); return c.plats; }
-  function catLabel(id) { var f = cats().filter(function (c) { return c.id === id; })[0]; return f ? f.label : (id || ''); }
-  function platLabel(id) { var f = plats().filter(function (p) { return p.id === id; })[0]; return f ? f.label : (id || ''); }
-  function formOf(it) {
-    if (it.form === 'card' || it.form === 'code' || it.form === 'text') return it.form;
-    var ps = it.plats || [];
-    if (ps.indexOf('api') > -1) return 'code';
-    if (ps.indexOf('online') > -1) return 'text';
-    return 'card';
+  function secById(id) { return secs().filter(function (s) { return s.id === id; })[0] || null; }
+  function catsOf(sec) { return (sec && sec.cats) || []; }
+  function platsOf(sec) { return (sec && sec.plats) || []; }
+  function catLabel(sec, id) {
+    var f = catsOf(sec).filter(function (c) { return c.id === id; })[0];
+    return f ? f.label : (id || '');
+  }
+  function platLabel(sec, id) {
+    var f = platsOf(sec).filter(function (p) { return p.id === id; })[0];
+    return f ? f.label : (id || '');
+  }
+  function fOf(secId) {
+    if (!state.f[secId]) state.f[secId] = { cat: 'all', plat: 'all' };
+    return state.f[secId];
   }
   function isAdmin() { return state.mode === 'admin'; }
 
   /* ===== 主题 ===== */
   function applyTheme() {
     var mode = state.themeMode;
-    var t = (mode === 'light' || mode === 'dark') ? mode : ((new Date().getHours() >= 7 && new Date().getHours() < 18) ? 'light' : 'dark');
+    var h = new Date().getHours();
+    var t = (mode === 'light' || mode === 'dark') ? mode : ((h >= 7 && h < 18) ? 'light' : 'dark');
     document.documentElement.setAttribute('data-theme', t);
     var btn = $('#themeBtn');
     if (btn) btn.textContent = mode === 'auto' ? '自动' : (mode === 'light' ? '浅色' : '深色');
@@ -552,9 +577,8 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
 
   /* ===== 渲染 ===== */
   function renderBrand() {
-    var s = site(), b = s.brand || STRUCT.site.brand;
-    $('#brandKicker').textContent = b.kicker || '';
-    $('#brandTitle').textContent = b.title || '';
+    var s = site(), b = s.brand || {};
+    $('#brandTitle').textContent = b.title || 'IPTVindex · 想看就看';
     $('#brandSub').textContent = b.sub || '';
     var logo = s.logo || STRUCT.site.logo;
     $('#brandIcon').src = logo;
@@ -565,7 +589,6 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
     cb.textContent = ct.label || '联系我们';
     cb.href = ct.url || '#';
     cb.style.display = ct.url ? '' : 'none';
-    $('#listTitle').textContent = s.heading || STRUCT.site.heading;
   }
 
   function renderNotice() {
@@ -585,29 +608,27 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
     $('#notice').innerHTML = html;
   }
 
-  function pillsHTML(kind) {
-    var list = kind === 'cat' ? cats() : plats();
-    var active = kind === 'cat' ? state.cat : state.plat;
-    var out = '<button type="button" class="pill' + (active === 'all' ? ' active' : '') + '" data-' + kind + '="all">全部</button>';
+  function pillsHTML(sec, kind) {
+    var list = kind === 'cat' ? catsOf(sec) : platsOf(sec);
+    var cur = fOf(sec.id)[kind];
+    var out = '<button type="button" class="pill' + (cur === 'all' ? ' active' : '') + '" data-' + kind + '="all" data-sec="' + esc(sec.id) + '">全部</button>';
     list.forEach(function (o) {
-      out += '<button type="button" class="pill' + (active === o.id ? ' active' : '') + '" data-' + kind + '="' + esc(o.id) + '">' + esc(o.label);
+      out += '<button type="button" class="pill' + (cur === o.id ? ' active' : '') + '" data-' + kind + '="' + esc(o.id) + '" data-sec="' + esc(sec.id) + '">' + esc(o.label);
       if (isAdmin()) {
-        out += '<span class="pe" data-' + kind + '-edit="' + esc(o.id) + '" title="改名">✎</span>'
-             + '<span class="px" data-' + kind + '-del="' + esc(o.id) + '" title="删除">✕</span>';
+        out += '<span class="pe" data-' + kind + '-edit="' + esc(o.id) + '" data-sec="' + esc(sec.id) + '" title="改名">✎</span>'
+             + '<span class="px" data-' + kind + '-del="' + esc(o.id) + '" data-sec="' + esc(sec.id) + '" title="删除">✕</span>';
       }
       out += '</button>';
     });
-    if (isAdmin()) out += '<button type="button" class="pill pill-add" data-' + kind + '-add="1">＋ 新增</button>';
+    if (isAdmin()) out += '<button type="button" class="pill pill-add" data-' + kind + '-add="1" data-sec="' + esc(sec.id) + '">＋ 新增</button>';
     return out;
   }
-  function renderPills() {
-    $('#catPills').innerHTML = pillsHTML('cat');
-    $('#platPills').innerHTML = pillsHTML('plat');
-  }
 
-  function matches(it) {
-    if (state.cat !== 'all' && it.cat !== state.cat) return false;
-    if (state.plat !== 'all' && (it.plats || []).indexOf(state.plat) < 0) return false;
+  function matches(sec, it) {
+    if (it.sec !== sec.id) return false;
+    var f = fOf(sec.id);
+    if (f.cat !== 'all' && it.cat !== f.cat) return false;
+    if (platsOf(sec).length && f.plat !== 'all' && (it.plats || []).indexOf(f.plat) < 0) return false;
     if (state.q) {
       var hay = [it.title, it.desc, it.remark, it.value, it.tag, it.url].join(' ').toLowerCase();
       if (hay.indexOf(state.q) < 0) return false;
@@ -626,15 +647,21 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
       + '<button type="button" data-op="del" data-id="' + esc(it.id) + '" title="删除">✕</button></span>';
   }
 
-  function cardHTML(it) {
+  function cardHTML(it, sec) {
     var cover = it.cover
       ? '<img src="' + esc(it.cover) + '" alt="' + esc(it.title) + '" loading="lazy">'
       : '<div class="ph"><span>' + esc((it.title || '?').slice(0, 1)) + '</span></div>';
     var logo = it.logo
       ? '<img class="clogo" src="' + esc(it.logo) + '" alt="" loading="lazy">'
       : '<span class="clogo ph">' + esc((it.title || '?').slice(0, 1)) + '</span>';
-    var tags = '<span class="tag">' + esc(catLabel(it.cat)) + '</span>';
-    (it.plats || []).forEach(function (p) { tags += '<span class="tag plat">' + esc(platLabel(p)) + '</span>'; });
+    var tags = it.cat ? '<span class="tag">' + esc(catLabel(sec, it.cat)) + '</span>' : '';
+    (it.plats || []).forEach(function (p) { tags += '<span class="tag plat">' + esc(platLabel(sec, p)) + '</span>'; });
+    var links = (it.links || []).filter(function (l) { return l && l.u; });
+    var more = links.length
+      ? '<div class="clinks">' + links.map(function (l) {
+          return '<a href="' + esc(l.u) + '" target="_blank" rel="noopener nofollow">' + esc(l.t || '链接') + '</a>';
+        }).join('') + '</div>'
+      : '';
     return '<article class="card"' + (isAdmin() ? ' draggable="true"' : '') + ' data-card="' + esc(it.id) + '">'
       + opsHTML(it)
       + '<div class="cover">' + cover + (it.badge ? '<span class="badgepill">' + esc(it.badge) + '</span>' : '') + '</div>'
@@ -643,17 +670,17 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
       +     '<span class="cname"><b>' + esc(it.title) + '</b>' + (it.version ? '<small>' + esc(it.version) + '</small>' : '') + '</span>'
       +   '</div>'
       +   (it.desc ? '<p class="cdesc">' + esc(it.desc) + '</p>' : '')
-      +   '<div class="cfoot"><div class="ctags">' + tags + '</div>'
-      +     (it.url ? '<a class="dl" href="' + esc(it.url) + '" target="_blank" rel="noopener nofollow">' + esc(it.cta || '下载') + '</a>' : '')
-      +   '</div>'
+      +   more
+      +   (tags ? '<div class="ctags">' + tags + '</div>' : '')
+      +   (it.url ? '<div class="cact"><a class="dl" href="' + esc(it.url) + '" target="_blank" rel="noopener nofollow">' + esc(it.cta || '下载') + '</a></div>' : '')
       + '</div></article>';
   }
 
-  function codeHTML(it, idx) {
+  function codeHTML(it, idx, sec) {
     return '<div class="api" data-code="' + esc(it.id) + '">'
       + '<div class="apihead"><span class="aidx">' + pad2(idx + 1) + '</span>'
       +   '<span class="aname">' + esc(it.title) + '</span>'
-      +   '<span class="tag">' + esc(catLabel(it.cat)) + '</span>'
+      +   (it.cat ? '<span class="tag">' + esc(catLabel(sec, it.cat)) + '</span>' : '')
       +   (it.remark ? '<span class="anote">' + esc(it.remark) + '</span>' : '')
       +   ropsHTML(it)
       +   '<button type="button" class="copy" data-copy="' + esc(it.value || '') + '">复制</button>'
@@ -662,35 +689,34 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
       + '</div>';
   }
 
-  function rowHTML(it, idx) {
+  function rowHTML(it, idx, sec) {
     var inner = '<span class="ridx">' + pad2(idx + 1) + '</span>'
       + '<span class="rmain"><span class="rname">' + esc(it.title) + '</span>'
       + (it.desc ? '<span class="rdesc">' + esc(it.desc) + '</span>' : '') + '</span>'
       + (it.tag ? '<span class="tag plain">' + esc(it.tag) + '</span>' : '')
-      + '<span class="tag">' + esc(catLabel(it.cat)) + '</span>'
+      + (it.cat ? '<span class="tag">' + esc(catLabel(sec, it.cat)) + '</span>' : '')
       + ropsHTML(it)
       + (it.url ? '<span class="rgo">访问 →</span>' : '');
     if (it.url) return '<a class="row" href="' + esc(it.url) + '" target="_blank" rel="noopener nofollow">' + inner + '</a>';
     return '<div class="row">' + inner + '</div>';
   }
 
-  function catOptions(sel) {
-    return cats().map(function (c) {
+  function catOptions(sec, sel) {
+    return catsOf(sec).map(function (c) {
       return '<option value="' + esc(c.id) + '"' + (c.id === sel ? ' selected' : '') + '>' + esc(c.label) + '</option>';
     }).join('');
   }
-  function platChecks(it) {
+  function platChecks(sec, it) {
     var has = it.plats || [];
-    return plats().map(function (p) {
+    return platsOf(sec).map(function (p) {
       return '<label><input type="checkbox" data-plat="' + esc(p.id) + '"' + (has.indexOf(p.id) > -1 ? ' checked' : '') + '>' + esc(p.label) + '</label>';
     }).join('');
   }
 
-  function editorHTML(it) {
-    var f = formOf(it);
+  function editorHTML(it, sec) {
     var h = '<div class="edit" data-edit="' + esc(it.id) + '">';
     h += '<div class="erow"><label class="el">名称</label><input data-f="title" value="' + esc(it.title || '') + '"></div>';
-    if (f === 'card') {
+    if (sec.id === 'apps') {
       h += '<div class="erow"><label class="el">封面 16:9</label><input data-f="cover" placeholder="https://…（16:9 截图）" value="' + esc(it.cover || '') + '"></div>';
       h += '<div class="erow"><label class="el">Logo 1:1</label><input data-f="logo" placeholder="https://…（正方形图标）" value="' + esc(it.logo || '') + '"></div>';
       h += '<div class="erow"><label class="el">简介</label><textarea data-f="desc">' + esc(it.desc || '') + '</textarea></div>';
@@ -698,22 +724,18 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
       h += '<div class="erow"><label class="el">按钮文字</label><input data-f="cta" placeholder="下载 / 访问" value="' + esc(it.cta || '') + '"></div>';
       h += '<div class="erow"><label class="el">封面角标</label><input data-f="badge" placeholder="推荐 / 最新，可空" value="' + esc(it.badge || '') + '"></div>';
       h += '<div class="erow"><label class="el">版本</label><input data-f="version" placeholder="如 1.2.3" value="' + esc(it.version || '') + '"></div>';
-    } else if (f === 'code') {
+      h += '<div class="erow"><label class="el">更多链接</label><textarea data-f="links" placeholder="每行一条：名称 | https://…" style="min-height:56px">'
+        + esc((it.links || []).map(function (l) { return (l.t || '') + ' | ' + (l.u || ''); }).join('\n')) + '</textarea></div>';
+    } else if (sec.id === 'api') {
       h += '<div class="erow"><label class="el">内容</label><textarea data-f="value" style="min-height:78px">' + esc(it.value || '') + '</textarea></div>';
       h += '<div class="erow"><label class="el">备注</label><input data-f="remark" placeholder="如 m3u / txt" value="' + esc(it.remark || '') + '"></div>';
     } else {
       h += '<div class="erow"><label class="el">简介</label><textarea data-f="desc">' + esc(it.desc || '') + '</textarea></div>';
       h += '<div class="erow"><label class="el">链接</label><input data-f="url" placeholder="https://…" value="' + esc(it.url || '') + '"></div>';
-      h += '<div class="erow"><label class="el">补充标签</label><input data-f="tag" placeholder="如 网盘 / 大佬合集，可空" value="' + esc(it.tag || '') + '"></div>';
+      h += '<div class="erow"><label class="el">补充标签</label><input data-f="tag" placeholder="如 直播源 / 大佬合集，可空" value="' + esc(it.tag || '') + '"></div>';
     }
-    h += '<div class="erow"><label class="el">分类</label><select data-f="cat">' + catOptions(it.cat) + '</select></div>';
-    h += '<div class="erow"><label class="el">平台</label><div class="plats">' + platChecks(it) + '</div></div>';
-    h += '<div class="erow"><label class="el">展示形式</label><select data-f="form">'
-      + '<option value=""' + (!it.form ? ' selected' : '') + '>自动（按平台判断）</option>'
-      + '<option value="card"' + (it.form === 'card' ? ' selected' : '') + '>应用卡片</option>'
-      + '<option value="code"' + (it.form === 'code' ? ' selected' : '') + '>接口复制块</option>'
-      + '<option value="text"' + (it.form === 'text' ? ' selected' : '') + '>在线文字行</option>'
-      + '</select></div>';
+    if (catsOf(sec).length) h += '<div class="erow"><label class="el">分类</label><select data-f="cat">' + catOptions(sec, it.cat) + '</select></div>';
+    if (platsOf(sec).length) h += '<div class="erow"><label class="el">平台</label><div class="plats">' + platChecks(sec, it) + '</div></div>';
     h += '<div class="eacts"><button type="button" class="btn-sm primary" data-save="' + esc(it.id) + '">保存</button>'
       + '<button type="button" class="btn-sm" data-cancel="1">取消</button>'
       + '<button type="button" class="btn-sm danger" data-op="del" data-id="' + esc(it.id) + '">删除此条</button></div>';
@@ -721,33 +743,43 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
     return h + '</div>';
   }
 
-  function groupHTML(title, form, list) {
-    if (!list.length && !isAdmin()) return '';
-    var h = '<section class="group"><div class="ghead"><h2>' + esc(title) + '</h2><span class="gnum">' + list.length + '</span>';
-    if (isAdmin()) h += '<button type="button" class="gadd" data-add="' + form + '">＋ 新增</button>';
-    h += '</div>';
-    if (!list.length) return h + '<p class="empty">这一类暂时没有内容</p></section>';
-    if (form === 'card') {
-      h += '<div class="grid">' + list.map(function (it) { return state.editing === it.id ? editorHTML(it) : cardHTML(it); }).join('') + '</div>';
-    } else if (form === 'code') {
-      h += '<div class="apigrid">' + list.map(function (it, i) { return state.editing === it.id ? editorHTML(it) : codeHTML(it, i); }).join('') + '</div>';
-    } else {
-      h += '<div class="rows">' + list.map(function (it, i) { return state.editing === it.id ? editorHTML(it) : rowHTML(it, i); }).join('') + '</div>';
+  function renderItems(sec, list) {
+    if (sec.id === 'apps') {
+      return '<div class="grid">' + list.map(function (it) { return cardHTML(it, sec); }).join('') + '</div>';
     }
-    return h + '</section>';
+    if (sec.id === 'api') {
+      return '<div class="apigrid">' + list.map(function (it, i) { return codeHTML(it, i, sec); }).join('') + '</div>';
+    }
+    return '<div class="rows">' + list.map(function (it, i) { return rowHTML(it, i, sec); }).join('') + '</div>';
+  }
+
+  function sectionHTML(sec) {
+    var all = items().filter(function (it) { return it.sec === sec.id; });
+    var list = all.filter(function (it) { return matches(sec, it); });
+    if (!list.length && !isAdmin()) return '';
+    var hasFilter = catsOf(sec).length || platsOf(sec).length || state.q;
+    var h = '<section class="sec" id="sec-' + esc(sec.id) + '">';
+    h += '<div class="sechead"><h2 class="stitle">' + esc(sec.label) + ' <span class="snum">'
+      + (hasFilter ? list.length : all.length) + '</span> ' + esc(sec.unit || '') + '</h2>';
+    if (isAdmin()) h += '<button type="button" class="gadd" data-add="' + esc(sec.id) + '">＋ 新增</button>';
+    h += '</div>';
+    if (catsOf(sec).length) h += '<div class="frow"><span class="flabel">分类</span><div class="pills">' + pillsHTML(sec, 'cat') + '</div></div>';
+    if (platsOf(sec).length) h += '<div class="frow"><span class="flabel">平台</span><div class="pills">' + pillsHTML(sec, 'plat') + '</div></div>';
+    h += '<div class="sbody">';
+    var editing = list.filter(function (it) { return state.editing === it.id; })[0];
+    if (editing) {
+      h += '<div class="' + (sec.id === 'apps' ? 'grid' : sec.id === 'api' ? 'apigrid' : 'rows') + '">' + editorHTML(editing, sec) + '</div>';
+    }
+    if (!list.length) h += '<p class="empty">' + (all.length ? '这一类没有匹配的内容' : '这一类暂时没有内容') + '</p>';
+    else h += renderItems(sec, list.filter(function (it) { return state.editing !== it.id; }));
+    h += '</div></section>';
+    return h;
   }
 
   function renderList() {
-    var arr = items().filter(matches);
-    var cards = [], codes = [], texts = [];
-    arr.forEach(function (it) {
-      var f = formOf(it);
-      if (f === 'card') cards.push(it); else if (f === 'code') codes.push(it); else texts.push(it);
-    });
-    var html = groupHTML('应用', 'card', cards) + groupHTML('接口 · 可直接复制', 'code', codes) + groupHTML('在线 · 网页直达', 'text', texts);
-    if (!arr.length) html = '<p class="empty">没有匹配的内容，换个关键词或筛选试试。</p>';
+    var html = secs().map(sectionHTML).join('');
+    if (!html) html = '<p class="empty">暂时没有内容</p>';
     $('#content').innerHTML = html;
-    $('#listCount').textContent = '共 ' + arr.length + ' 款';
   }
 
   function renderFoot() {
@@ -779,7 +811,6 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
   function renderAll() {
     renderBrand();
     renderNotice();
-    renderPills();
     renderList();
     renderFoot();
     renderBar();
@@ -798,7 +829,7 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
   function loadDraft() {
     try {
       var d = JSON.parse(localStorage.getItem(DRAFT_KEY) || 'null');
-      if (d && Array.isArray(d.items)) return d;
+      if (d && Array.isArray(d.items) && Array.isArray(d.sections)) return d;
     } catch (e) {}
     return null;
   }
@@ -808,13 +839,20 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
   function findItem(id) { return items().filter(function (it) { return it.id === id; })[0] || null; }
   function newId() { return 'i' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5); }
 
-  function addItem(form) {
-    var it = { id: newId(), title: '', cat: state.cat === 'all' ? cats()[0].id : state.cat, plats: [], form: form };
-    if (form === 'code') { it.plats = ['api']; it.value = ''; }
-    else if (form === 'text') { it.plats = ['online']; it.url = ''; }
-    else {
-      it.plats = (state.plat !== 'all' && state.plat !== 'api' && state.plat !== 'online') ? [state.plat] : ['tv'];
-      it.cover = ''; it.logo = ''; it.desc = ''; it.url = ''; it.cta = '下载'; it.badge = ''; it.version = '';
+  function addItem(secId) {
+    var sec = secById(secId);
+    if (!sec) return;
+    var f = fOf(sec.id);
+    var cs = catsOf(sec);
+    var it = { id: newId(), sec: sec.id, title: '', cat: cs.length ? (f.cat !== 'all' ? f.cat : cs[0].id) : '', plats: [] };
+    if (sec.id === 'apps') {
+      var ps = platsOf(sec);
+      it.plats = (f.plat !== 'all') ? [f.plat] : (ps.length ? [ps[0].id] : []);
+      it.cover = ''; it.logo = ''; it.desc = ''; it.url = ''; it.cta = '下载'; it.badge = ''; it.version = ''; it.links = [];
+    } else if (sec.id === 'api') {
+      it.value = ''; it.remark = '';
+    } else {
+      it.desc = ''; it.url = ''; it.tag = '';
     }
     items().unshift(it);
     state.editing = it.id;
@@ -841,17 +879,26 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
     if (!box) return;
     var it = findItem(id);
     if (!it) return;
+    var sec = secById(it.sec) || secs()[0];
     function val(f) { var el = box.querySelector('[data-f="' + f + '"]'); return el ? el.value.trim() : null; }
     var t = val('title'); if (t !== null) it.title = t;
     var c = val('cat'); if (c) it.cat = c;
-    var fm = val('form'); if (fm !== null) it.form = fm;
     var ps = $all('[data-plat]', box).filter(function (x) { return x.checked; }).map(function (x) { return x.getAttribute('data-plat'); });
-    if (ps.length) it.plats = ps;
+    if (platsOf(sec).length) it.plats = ps;
     ['cover', 'logo', 'desc', 'url', 'badge', 'version', 'value', 'remark', 'tag'].forEach(function (f) {
       var v = val(f);
       if (v !== null) it[f] = v;
     });
     var cta = val('cta'); if (cta !== null) it.cta = cta || '下载';
+    var lk = val('links');
+    if (lk !== null) {
+      it.links = lk.split('\n').map(function (line) {
+        var p = line.split('|');
+        if (p.length < 2) return null;
+        var name = p[0].trim(), url = p.slice(1).join('|').trim();
+        return url ? { t: name, u: url } : null;
+      }).filter(Boolean);
+    }
     if (!it.title) it.title = '未命名条目';
     state.editing = null;
     renderAll();
@@ -1027,13 +1074,16 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
 
   function bindFilters() {
     document.addEventListener('click', function (e) {
-      /* 分类 / 平台 的改名、删除、新增，优先于选中 */
+      /* 分类 / 平台 的改名、删除、新增 */
       var ce = e.target.closest('[data-cat-edit],[data-plat-edit]');
       if (ce) {
         e.preventDefault(); e.stopPropagation();
-        var k = ce.hasAttribute('data-cat-edit') ? 'cats' : 'plats';
-        var id = ce.getAttribute(k === 'cats' ? 'data-cat-edit' : 'data-plat-edit');
-        var obj = content()[k].filter(function (o) { return o.id === id; })[0];
+        var isCat = ce.hasAttribute('data-cat-edit');
+        var sec = secById(ce.getAttribute('data-sec'));
+        if (!sec) return;
+        var key = isCat ? 'cats' : 'plats';
+        var id = ce.getAttribute(isCat ? 'data-cat-edit' : 'data-plat-edit');
+        var obj = (sec[key] || []).filter(function (o) { return o.id === id; })[0];
         if (!obj) return;
         var nv = prompt('修改名称', obj.label);
         if (nv === null || !nv.trim()) return;
@@ -1044,35 +1094,52 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
       var cd = e.target.closest('[data-cat-del],[data-plat-del]');
       if (cd) {
         e.preventDefault(); e.stopPropagation();
-        var isCat = cd.hasAttribute('data-cat-del');
-        var k2 = isCat ? 'cats' : 'plats';
-        var id2 = cd.getAttribute(isCat ? 'data-cat-del' : 'data-plat-del');
+        var isCat2 = cd.hasAttribute('data-cat-del');
+        var sec2 = secById(cd.getAttribute('data-sec'));
+        if (!sec2) return;
+        var key2 = isCat2 ? 'cats' : 'plats';
+        var id2 = cd.getAttribute(isCat2 ? 'data-cat-del' : 'data-plat-del');
         var used = items().filter(function (it) {
-          return isCat ? it.cat === id2 : (it.plats || []).indexOf(id2) > -1;
+          if (it.sec !== sec2.id) return false;
+          return isCat2 ? it.cat === id2 : (it.plats || []).indexOf(id2) > -1;
         }).length;
         if (used) { toast('还有 ' + used + ' 条内容在用它，请先改掉再删'); return; }
-        if (!confirm('删除这个' + (isCat ? '分类' : '平台') + '？')) return;
-        content()[k2] = content()[k2].filter(function (o) { return o.id !== id2; });
-        if (isCat && state.cat === id2) state.cat = 'all';
-        if (!isCat && state.plat === id2) state.plat = 'all';
+        if (!confirm('删除这个' + (isCat2 ? '分类' : '平台') + '？')) return;
+        sec2[key2] = (sec2[key2] || []).filter(function (o) { return o.id !== id2; });
+        var f = fOf(sec2.id);
+        if (isCat2 && f.cat === id2) f.cat = 'all';
+        if (!isCat2 && f.plat === id2) f.plat = 'all';
         renderAll(); saveDraft();
         return;
       }
       var ca = e.target.closest('[data-cat-add],[data-plat-add]');
       if (ca) {
         e.preventDefault(); e.stopPropagation();
-        var isCat2 = ca.hasAttribute('data-cat-add');
-        var nm = prompt('新增' + (isCat2 ? '分类' : '平台') + '名称');
+        var isCat3 = ca.hasAttribute('data-cat-add');
+        var sec3 = secById(ca.getAttribute('data-sec'));
+        if (!sec3) return;
+        var nm = prompt('新增' + (isCat3 ? '分类' : '平台') + '名称');
         if (nm === null || !nm.trim()) return;
-        content()[isCat2 ? 'cats' : 'plats'].push({ id: (isCat2 ? 'c' : 'p') + Date.now().toString(36), label: nm.trim() });
+        var arr = sec3[isCat3 ? 'cats' : 'plats'] = sec3[isCat3 ? 'cats' : 'plats'] || [];
+        arr.push({ id: (isCat3 ? 'c' : 'p') + Date.now().toString(36), label: nm.trim() });
         renderAll(); saveDraft();
         return;
       }
       /* 选中筛选 */
-      var cat = e.target.closest('[data-cat]');
-      if (cat) { state.cat = cat.getAttribute('data-cat'); state.editing = null; renderPills(); renderList(); return; }
+      var cat = e.target.closest('button[data-cat]');
+      if (cat) {
+        fOf(cat.getAttribute('data-sec')).cat = cat.getAttribute('data-cat');
+        state.editing = null;
+        renderList();
+        return;
+      }
       var plat = e.target.closest('button[data-plat]');
-      if (plat) { state.plat = plat.getAttribute('data-plat'); state.editing = null; renderPills(); renderList(); return; }
+      if (plat) {
+        fOf(plat.getAttribute('data-sec')).plat = plat.getAttribute('data-plat');
+        state.editing = null;
+        renderList();
+        return;
+      }
 
       /* 更新条链接 */
       var nl = e.target.closest('[data-nlink-del]');
@@ -1177,12 +1244,10 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
   }
   function openSiteModal() {
     var s = site();
-    $('#sKicker').value = (s.brand || {}).kicker || '';
     $('#sTitle').value = (s.brand || {}).title || '';
     $('#sSub').value = (s.brand || {}).sub || '';
     $('#sContactLabel').value = (s.contact || {}).label || '';
     $('#sContactUrl').value = (s.contact || {}).url || '';
-    $('#sHeading').value = s.heading || '';
     $('#sLogo').value = s.logo || '';
     $('#sGa').value = s.ga || '';
     renderFootEdit();
@@ -1235,9 +1300,8 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
     });
     $('#siteSave').addEventListener('click', function () {
       var s = site();
-      s.brand = { kicker: $('#sKicker').value.trim(), title: $('#sTitle').value.trim(), sub: $('#sSub').value.trim() };
+      s.brand = { title: $('#sTitle').value.trim(), sub: $('#sSub').value.trim() };
       s.contact = { label: $('#sContactLabel').value.trim(), url: $('#sContactUrl').value.trim() };
-      s.heading = $('#sHeading').value.trim();
       s.logo = $('#sLogo').value.trim();
       s.ga = $('#sGa').value.trim();
       s.foot = { rows: readFootFromDOM() };
@@ -1304,7 +1368,7 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
       state.offline = true;
       var c = null;
       try { c = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null'); } catch (e) {}
-      if (c && Array.isArray(c.items) && state.mode !== 'admin') {
+      if (c && Array.isArray(c.items) && Array.isArray(c.sections) && state.mode !== 'admin') {
         state.content = c;
         renderAll();
         applyGA(site().ga);
@@ -1332,12 +1396,11 @@ html[data-theme="dark"] .ab-state.warn{color:#f0b46a}
 <script>
 /*DATA_START*/
 var DEFAULT_CONTENT = {
-  "version": 2,
+  "version": 3,
   "site": {
     "name": "IPTVindex",
     "brand": {
-      "kicker": "IPTVindex · 想看就看",
-      "title": "IPTVindex.com",
+      "title": "IPTVindex · 想看就看",
       "sub": "简洁好用的安卓娱乐应用索引"
     },
     "logo": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CT6ubQJy7owwNUxZT7FcU1UanPh",
@@ -1345,7 +1408,6 @@ var DEFAULT_CONTENT = {
       "label": "联系我们",
       "url": "https://t.me/tansuo"
     },
-    "heading": "直播 · 点播 · 音乐等安卓应用",
     "ga": "",
     "notice": {
       "updated": "2026-12-23T06:59:13.223Z",
@@ -1394,50 +1456,107 @@ var DEFAULT_CONTENT = {
       ]
     }
   },
-  "cats": [
+  "sections": [
     {
-      "id": "live",
-      "label": "直播"
-    },
-    {
-      "id": "vod",
-      "label": "点播"
-    },
-    {
-      "id": "music",
-      "label": "音乐"
-    },
-    {
-      "id": "other",
-      "label": "其他"
-    }
-  ],
-  "plats": [
-    {
-      "id": "tv",
-      "label": "电视"
-    },
-    {
-      "id": "pad",
-      "label": "平板"
-    },
-    {
-      "id": "phone",
-      "label": "手机"
-    },
-    {
-      "id": "box",
-      "label": "盒子"
+      "id": "apps",
+      "label": "应用",
+      "unit": "款",
+      "cats": [
+        {
+          "id": "live",
+          "label": "直播"
+        },
+        {
+          "id": "vod",
+          "label": "点播"
+        },
+        {
+          "id": "music",
+          "label": "音乐"
+        },
+        {
+          "id": "other",
+          "label": "其他"
+        }
+      ],
+      "plats": [
+        {
+          "id": "tv",
+          "label": "电视"
+        },
+        {
+          "id": "pad",
+          "label": "平板"
+        },
+        {
+          "id": "phone",
+          "label": "手机"
+        },
+        {
+          "id": "box",
+          "label": "盒子"
+        }
+      ]
     },
     {
       "id": "api",
       "label": "接口",
-      "form": "code"
+      "unit": "条",
+      "cats": [
+        {
+          "id": "live",
+          "label": "直播"
+        },
+        {
+          "id": "epg",
+          "label": "EPG"
+        },
+        {
+          "id": "vod",
+          "label": "点播"
+        },
+        {
+          "id": "music",
+          "label": "音乐"
+        }
+      ]
     },
     {
       "id": "online",
       "label": "在线",
-      "form": "text"
+      "unit": "个",
+      "cats": [
+        {
+          "id": "live",
+          "label": "直播"
+        },
+        {
+          "id": "vod",
+          "label": "点播"
+        },
+        {
+          "id": "music",
+          "label": "音乐"
+        },
+        {
+          "id": "netdisk",
+          "label": "网盘"
+        },
+        {
+          "id": "collect",
+          "label": "采集"
+        },
+        {
+          "id": "tg",
+          "label": "电报群"
+        }
+      ]
+    },
+    {
+      "id": "dalao",
+      "label": "大佬",
+      "unit": "个",
+      "cats": []
     }
   ],
   "items": [
@@ -1445,1833 +1564,1340 @@ var DEFAULT_CONTENT = {
       "id": "i001",
       "title": "LX TV 央视频魔改版",
       "cat": "live",
+      "desc": "安卓电视 / 平板 / 手机 / 盒子 · 安装即看",
+      "url": "https://iptvindex.lanzn.com/ilV344aulu4f",
+      "cover": "https://iptvindex.com/img/lxtvjiemian.jpg",
+      "logo": "https://iptvindex.com/img/lxtv.png",
+      "cta": "下载 密码6666",
+      "badge": "推荐",
+      "version": "V1.1",
       "plats": [
         "tv",
         "pad",
         "phone",
         "box"
       ],
-      "cover": "https://iptvindex.com/img/lxtvjiemian.jpg",
-      "logo": "https://iptvindex.com/img/lxtv.png",
-      "desc": "安卓电视 / 平板 / 手机 / 盒子 · 安装即看",
-      "url": "https://iptvindex.lanzn.com/ilV344aulu4f",
-      "badge": "推荐",
-      "cta": "下载 密码6666",
-      "version": "V1.1",
-      "size": "",
-      "links": []
+      "sec": "apps"
     },
     {
       "id": "i002",
       "title": "酷9",
       "cat": "live",
+      "desc": "需填直播源才能观看，源去接口找",
+      "url": "https://iptvindex.lanzn.com/b00zxnqked",
+      "cover": "https://iptvindex.com/img/ku9jiemian.png",
+      "logo": "https://iptvindex.com/img/ku9.png",
+      "cta": "下载 密码6666",
+      "badge": "",
+      "version": "V2.2.3.1",
       "plats": [
         "tv",
         "box"
       ],
-      "cover": "https://iptvindex.com/img/ku9jiemian.png",
-      "logo": "https://iptvindex.com/img/ku9.png",
-      "desc": "需填直播源才能观看，源去接口找",
-      "url": "https://iptvindex.lanzn.com/b00zxnqked",
-      "badge": "",
-      "cta": "下载 密码6666",
-      "version": "V2.2.3.1",
-      "size": "",
-      "links": [
-        {
-          "t": "使用说明",
-          "u": "https://www.right.com.cn/FORUM/thread-8427797-1-1.html"
-        },
-        {
-          "t": "小白上手",
-          "u": "https://www.right.com.cn/forum/forum.php?mod=viewthread&tid=8409021"
-        },
-        {
-          "t": "夸克A",
-          "u": "https://pan.quark.cn/s/d398871f282a"
-        },
-        {
-          "t": "夸克B",
-          "u": "https://pan.quark.cn/s/18ad2dc4c4b2"
-        },
-        {
-          "t": "UC",
-          "u": "https://drive.uc.cn/s/0998c0b0e09d4"
-        },
-        {
-          "t": "蓝奏 密123456",
-          "u": "https://wfy.lanzout.com/b0izqfjwb"
-        }
-      ]
+      "sec": "apps"
     },
     {
       "id": "i003",
       "title": "影视仓 TV 版",
       "cat": "vod",
+      "desc": "安卓电视 / 盒子 · 需填接口",
+      "url": "https://iptvindex.lanzn.com/b00zxnqked",
+      "cover": "",
+      "logo": "",
+      "cta": "下载 密码6666",
+      "badge": "推荐",
+      "version": "6.2.9",
       "plats": [
         "tv",
         "box"
       ],
-      "cover": "",
-      "logo": "",
-      "desc": "安卓电视 / 盒子 · 需填接口",
-      "url": "https://iptvindex.lanzn.com/b00zxnqked",
-      "badge": "推荐",
-      "cta": "下载 密码6666",
-      "version": "6.2.9",
-      "size": "",
-      "links": [
-        {
-          "t": "使用说明",
-          "u": "https://app.iyouhun.com/help/detail-2.html"
-        },
-        {
-          "t": "夸克",
-          "u": "https://pan.quark.cn/s/5b22c647669d"
-        },
-        {
-          "t": "夸克×",
-          "u": "https://pan.quark.cn/s/61d324167c07"
-        },
-        {
-          "t": "百度 密a6g7",
-          "u": "https://pan.baidu.com/s/11RcWwauUQiWt_Ids_zs5Qw?pwd=a6g7"
-        },
-        {
-          "t": "UC",
-          "u": "https://drive.uc.cn/s/b437317346a14"
-        }
-      ]
+      "sec": "apps"
     },
     {
       "id": "i004",
       "title": "影视仓 手机平板版",
       "cat": "vod",
+      "desc": "安卓平板 / 手机 · 需填接口",
+      "url": "https://iptvindex.lanzn.com/iAX7z4inftmh",
+      "cover": "",
+      "logo": "",
+      "cta": "下载 密码6666",
+      "badge": "",
+      "version": "3.3.9",
       "plats": [
         "pad",
         "phone"
       ],
-      "cover": "",
-      "logo": "",
-      "desc": "安卓平板 / 手机 · 需填接口",
-      "url": "https://iptvindex.lanzn.com/iAX7z4inftmh",
-      "badge": "",
-      "cta": "下载 密码6666",
-      "version": "3.3.9",
-      "size": "",
-      "links": []
+      "sec": "apps"
     },
     {
       "id": "i005",
       "title": "青听音乐",
       "cat": "music",
+      "desc": "安卓平板 / 手机 · 需填音源",
+      "url": "https://iptvindex.lanzn.com/icXVq3ej8c2j",
+      "cover": "",
+      "logo": "",
+      "cta": "下载 密码6666",
+      "badge": "",
+      "version": "",
       "plats": [
         "pad",
         "phone"
       ],
-      "cover": "",
-      "logo": "",
-      "desc": "安卓平板 / 手机 · 需填音源",
-      "url": "https://iptvindex.lanzn.com/icXVq3ej8c2j",
-      "badge": "",
-      "cta": "下载 密码6666",
-      "version": "",
-      "size": "",
-      "links": [
-        {
-          "t": "Github",
-          "u": "https://github.com/kejichangqing/QingMusic"
-        },
-        {
-          "t": "更多音源",
-          "u": "https://awaw.cc/post/lx-music-source"
-        }
-      ]
+      "sec": "apps"
     },
     {
       "id": "i006",
       "title": "洛雪音乐",
       "cat": "music",
+      "desc": "安卓平板 / 手机 · 需填音源",
+      "url": "https://iptvindex.lanzn.com/ihfio3ej8bri",
+      "cover": "",
+      "logo": "",
+      "cta": "下载 密码6666",
+      "badge": "",
+      "version": "",
       "plats": [
         "pad",
         "phone"
       ],
-      "cover": "",
-      "logo": "",
-      "desc": "安卓平板 / 手机 · 需填音源",
-      "url": "https://iptvindex.lanzn.com/ihfio3ej8bri",
-      "badge": "",
-      "cta": "下载 密码6666",
-      "version": "",
-      "size": "",
-      "links": [
-        {
-          "t": "Github",
-          "u": "https://github.com/pdone/lx-music-source"
-        },
-        {
-          "t": "音源1",
-          "u": "https://awaw.cc/post/lx-music-source"
-        },
-        {
-          "t": "音源2",
-          "u": "https://github.com/Macrohard0001/lx-ikun-music-sources"
-        },
-        {
-          "t": "iKun Music",
-          "u": "https://github.com/ikunshare/ikun-music-desktop/releases"
-        }
-      ]
+      "sec": "apps"
     },
     {
       "id": "i007",
       "title": "酷我音乐 VIP 畅享版",
       "cat": "music",
+      "desc": "含酷狗音乐概念版（自动领 VIP）",
+      "url": "https://pan.quark.cn/s/a228fc0a940a",
+      "cover": "",
+      "logo": "",
+      "cta": "下载",
+      "badge": "",
+      "version": "",
       "plats": [
         "pad",
         "phone"
       ],
-      "cover": "",
-      "logo": "",
-      "desc": "含酷狗音乐概念版（自动领 VIP）",
-      "url": "https://pan.quark.cn/s/a228fc0a940a",
-      "badge": "",
-      "cta": "下载",
-      "version": "",
-      "size": "",
-      "links": []
+      "sec": "apps"
     },
     {
       "id": "i008",
       "title": "HellYell 电台",
       "cat": "music",
-      "plats": [
-        "online"
-      ],
-      "cover": "",
-      "logo": "",
       "desc": "无需安装，浏览器直达 · 让美好发声",
       "url": "https://radio.hellyell.com/",
-      "badge": "在线",
+      "cover": "",
+      "logo": "",
       "cta": "访问",
+      "badge": "在线",
       "version": "",
-      "size": "",
-      "links": [],
-      "form": "card"
+      "plats": [],
+      "sec": "apps"
     },
     {
       "id": "i009",
       "title": "GD 音乐台",
       "cat": "music",
-      "plats": [
-        "online"
-      ],
-      "cover": "",
-      "logo": "",
       "desc": "在线音乐平台",
       "url": "https://music.gdstudio.org/",
-      "badge": "在线",
+      "cover": "",
+      "logo": "",
       "cta": "访问",
+      "badge": "在线",
       "version": "",
-      "size": "",
-      "links": [],
-      "form": "card"
+      "plats": [],
+      "sec": "apps"
+    },
+    {
+      "id": "iintl1",
+      "sec": "apps",
+      "title": "Brave 浏览器",
+      "cat": "other",
+      "plats": [
+        "tv",
+        "pad",
+        "phone",
+        "box"
+      ],
+      "desc": "内置广告拦截的开源隐私浏览器 · 官网 / GitHub / Google Play 均可下载",
+      "url": "https://www.brave.com/zh/download/",
+      "cta": "官网下载",
+      "badge": "",
+      "version": "",
+      "cover": "",
+      "logo": "",
+      "links": [
+        {
+          "t": "官网",
+          "u": "https://www.brave.com/zh/download/"
+        },
+        {
+          "t": "GitHub",
+          "u": "https://github.com/brave/brave-browser"
+        },
+        {
+          "t": "Google Play",
+          "u": "https://play.google.com/store/apps/details?id=com.brave.browser&hl=zh"
+        }
+      ]
+    },
+    {
+      "id": "iintl2",
+      "sec": "apps",
+      "title": "NewPipe",
+      "cat": "other",
+      "plats": [
+        "phone",
+        "pad"
+      ],
+      "desc": "轻量开源 YouTube 客户端，支持后台播放与下载",
+      "url": "https://newpipe.net/",
+      "cta": "官网下载",
+      "badge": "",
+      "version": "",
+      "cover": "",
+      "logo": "",
+      "links": [
+        {
+          "t": "官网",
+          "u": "https://newpipe.net/"
+        },
+        {
+          "t": "GitHub",
+          "u": "https://github.com/TeamNewPipe/NewPipe"
+        }
+      ]
+    },
+    {
+      "id": "iintl3",
+      "sec": "apps",
+      "title": "Youtube Vanced Official",
+      "cat": "other",
+      "plats": [
+        "phone",
+        "pad"
+      ],
+      "desc": "去广告版 YouTube 客户端 · APK 下载",
+      "url": "https://apkfab.com/zh/vanced-official-block-all-ads-for-tube-vanced/com.biomes.vanced",
+      "cta": "APK 下载",
+      "badge": "",
+      "version": "",
+      "cover": "",
+      "logo": "",
+      "links": []
+    },
+    {
+      "id": "iintl4",
+      "sec": "apps",
+      "title": "YouTube ReVanced",
+      "cat": "other",
+      "plats": [
+        "phone",
+        "pad"
+      ],
+      "desc": "可自定义补丁的 YouTube 客户端 · APK 下载",
+      "url": "https://liteapks.com/youtube-revanced.html",
+      "cta": "APK 下载",
+      "badge": "",
+      "version": "",
+      "cover": "",
+      "logo": "",
+      "links": []
     },
     {
       "id": "i010",
       "title": "HRTV 代理源",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://hrtv.118138.xyz/tv_proxy.m3u",
       "remark": "m3u",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i011",
       "title": "影视资源 txt",
       "cat": "vod",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt",
       "remark": "txt",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i012",
       "title": "饭太硬 tv",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "http://www.饭太硬.cc/tv",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i013",
       "title": "肥猫 tv",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "http://肥猫.net/tv",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i014",
       "title": "游轮轮播",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/yylunbo.m3u",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i015",
       "title": "B 站直播",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/bililive.m3u",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i016",
       "title": "虎牙一起看",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/huyayqk.m3u",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i017",
       "title": "斗鱼一起看",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/douyuyqk.m3u",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i018",
       "title": "YueChan Live 全球",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/Global.m3u",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i019",
       "title": "咪咕视频接口",
       "cat": "vod",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
       "remark": "",
-      "tag": "接口"
+      "tag": "接口",
+      "sec": "api"
     },
     {
       "id": "i020",
       "title": "mytv iptv-api 结果",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://gitee.com/mytv-android/iptv-api/raw/master/output/result.m3u",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i021",
       "title": "Guovin iptv-api（txt）",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i022",
       "title": "Guovin iptv-api（m3u）",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i023",
       "title": "饭太硬 txt",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://d.h6room.com/frjzb.txt",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i024",
       "title": "博讯 TV",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "http://bxtv.3a.ink/live.m3u",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i025",
       "title": "直播电视 iptv4",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://live.zbds.org/tv/iptv4.txt",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i026",
       "title": "范明明 IPv6",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i027",
       "title": "cai23511 源 ①",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/cai23511/yex/master/TVlist/20210808384.m3u",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i028",
       "title": "cai23511 源 ②",
       "cat": "live",
-      "plats": [
-        "api"
-      ],
-      "form": "code",
       "value": "https://gh-proxy.com/https://raw.githubusercontent.com/cai23511/yex/master/TVlist/20210808226.m3u",
       "remark": "",
-      "tag": "直链"
+      "tag": "直链",
+      "sec": "api"
     },
     {
       "id": "i029",
       "title": "央视网 CCTV 全频道直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "央视各频道官网信号",
       "url": "https://tv.cctv.com/live",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i030",
       "title": "北京电视直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "北京卫视 / 文艺 / 纪实科教 / 影视 / 财经 / 体育休闲 / i生活 / 新闻 / 卡酷少儿",
       "url": "https://www.btime.com/btv/btvsy_index",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i031",
       "title": "BRTV 北京时间直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "北京广播电视台多路信号",
       "url": "https://www.btime.com/live",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i032",
       "title": "重庆新闻频道直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "重庆广电官网",
       "url": "https://www.cbg.cn/web/list/4918/1.html",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i033",
       "title": "深圳卫视直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "深圳广电官网",
       "url": "https://www.sztv.com.cn/dianshi.shtml?id=7867",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i034",
       "title": "上海看看新闻直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "东方卫视 / 新闻综合 / 第一财经 / 五星体育 / 都市 / 哈哈炫动",
       "url": "http://live.kankanews.com/huikan/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i035",
       "title": "上海第一财经直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "第一财经 / 东方财经",
       "url": "https://www.yicai.com/tv/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i036",
       "title": "湖南芒果 TV 直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "金鹰卡通 / 经视 / 娱乐 / 电影 / 都市 / 电视剧 / 纪实 / 爱晚",
       "url": "http://live.mgtv.com/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i037",
       "title": "浙江新蓝网直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "浙江卫视 / 钱江都市 / 经济生活 / 教科影视 / 民生休闲 / 新闻 / 少儿 / 国际 / 之江纪录",
       "url": "https://www.cztv.com/liveTV",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i038",
       "title": "江苏广电直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "江苏卫视 / 城市 / 公共新闻 / 综艺 / 影视",
       "url": "https://live.jstv.com/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i039",
       "title": "江西网络台直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "江西卫视 / 都市 / 经济生活 / 影视旅游 / 公共农业 / 少儿 / 新闻 / 移动电视 / 陶瓷",
       "url": "http://www.jxntv.cn/live/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i040",
       "title": "福建网络台直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "福建广电各频道",
       "url": "http://live.fjtv.net/zhpd/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i041",
       "title": "广东广播电视台直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "广东各频道",
       "url": "https://www.gdtv.cn/tvChannelDetail/43",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i042",
       "title": "海南网络台直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "海南广电各频道",
       "url": "https://www.hnntv.cn/live.html?playType=livePlay",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i043",
       "title": "香港无线新闻台",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "TVB 无线新闻 24 小时",
       "url": "https://news.tvb.com/tc/live/83",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i044",
       "title": "皮克直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "多路新闻资讯直播",
       "url": "https://piko.live/c/news",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i045",
       "title": "YouTube 新闻直播",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "需科学上网",
       "url": "https://www.youtube.com/results?search_query=%E6%96%B0%E9%97%BB+%E7%9B%B4%E6%92%AD&sp=EgJAAQ%253D%253D",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i046",
       "title": "IPTV 电视直播 ①",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "网络电视直播入口",
       "url": "http://m.iptv234.com/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i047",
       "title": "IPTV 电视直播 ②",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "网络电视直播入口",
       "url": "https://iptv345.com/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i048",
       "title": "开心影院",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "免费影视在线看",
       "url": "https://www.kxyyhd.com/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i049",
       "title": "一万影视",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "多线路点播",
       "url": "https://tv.910501.xyz/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i050",
       "title": "好好看",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "影视点播站",
       "url": "https://www.hhkan0.com/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i051",
       "title": "可可影视",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "影视点播站",
       "url": "https://www.kkys01.com/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i052",
       "title": "虎牙轮播频道",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "虎牙影视轮播",
       "url": "https://www.huya.com/g/2135",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i053",
       "title": "LIBVIO",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "影视点播站",
       "url": "https://www.libvio.app/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i054",
       "title": "看片狂人",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "网盘分享型片单",
       "url": "https://sway.cloud.microsoft/I7shpE33Fu3XIxb6?ref=Link",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i055",
       "title": "观影",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "需注册",
       "url": "https://www.gyg.la/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i056",
       "title": "HDmoli",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "影视点播站",
       "url": "https://www.hdmoli.pro/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i057",
       "title": "火车太堵",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "影视点播站",
       "url": "https://www.tdgo.shop/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i058",
       "title": "厂长资源",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "影视资源站",
       "url": "https://cz01.tv/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i059",
       "title": "麦田影院",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "影视点播站",
       "url": "https://mtyy.tv/",
-      "tag": ""
+      "tag": "",
+      "sec": "online"
     },
     {
       "id": "i060",
       "title": "艾先生 直播源",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "大佬分享 · 常用直播源合集",
       "url": "https://www.aixiansheng.top/live.html",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i061",
       "title": "lubin776 直播源",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "大佬分享",
       "url": "https://0.12yue.de5.net/",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i062",
       "title": "范明明 live",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "GitHub 直播源仓库",
       "url": "https://github.com/fanmingming/live",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i063",
       "title": "IPTV-ORG",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "全球公开直播源总库",
       "url": "https://github.com/iptv-org/iptv",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i064",
       "title": "1888 网",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "影视直播源",
       "url": "https://www.yibababa.com/vod/",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i065",
       "title": "iptv-sources",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "自动更新的直播源集合",
       "url": "https://m3u.ibert.me/",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i066",
       "title": "YanG-1989",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "直播源聚合站",
       "url": "https://yang-1989.eu.org/",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i067",
       "title": "全球优质 IPTV 直播源搜索",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "按国家 / 语言筛选",
       "url": "https://iptvs.hacks.tools/",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i068",
       "title": "IPTV 神器 Pro",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "直播源检索",
       "url": "https://iptv.cqshushu.com/",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i069",
       "title": "IPTV Link Search",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "按频道名搜源",
       "url": "https://www.foodieguide.com/iptvsearch/",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i070",
       "title": "IPTV 频道搜索",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "多语言频道检索",
       "url": "https://iptv-search.com/",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i071",
       "title": "电视直播源搜索引擎",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "tonkiang 源搜索",
       "url": "https://tonkiang.us/",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i072",
       "title": "Streamtest",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "直播源可用性测速",
       "url": "https://streamtest.in/logs",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i073",
       "title": "恩山无线论坛 · IPTV 版块",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "玩家源与教程",
       "url": "https://www.right.com.cn/forum/forum-182-1.html",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i074",
       "title": "狸云直播源社区",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "社区维护的源",
       "url": "https://lysvc.cc/",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i075",
       "title": "iptv365",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "直播源目录",
       "url": "https://iptv365.org/",
-      "tag": "直播源"
+      "tag": "直播源",
+      "sec": "online"
     },
     {
       "id": "i076",
       "title": "Crestekk EPG",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "节目单订阅",
       "url": "https://tv.mxdyeah.top/epgphp/epgphp.html",
-      "tag": "EPG源"
+      "tag": "EPG源",
+      "sec": "online"
     },
     {
       "id": "i077",
       "title": "taksssss 镜像",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "Gitee 节目单镜像",
       "url": "https://gitee.com/taksssss/tv",
-      "tag": "EPG源"
+      "tag": "EPG源",
+      "sec": "online"
     },
     {
       "id": "i078",
       "title": "EPG.PW",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "多国节目单",
       "url": "https://epg.pw/xmltv.html?lang=zh-hant",
-      "tag": "EPG源"
+      "tag": "EPG源",
+      "sec": "online"
     },
     {
       "id": "i079",
       "title": "ERW.CC EPG",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "节目单站",
       "url": "https://e.erw.cc/",
-      "tag": "EPG源"
+      "tag": "EPG源",
+      "sec": "online"
     },
     {
       "id": "i080",
       "title": "136605 EPG",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "节目单订阅",
       "url": "https://epg.136605.xyz/",
-      "tag": "EPG源"
+      "tag": "EPG源",
+      "sec": "online"
     },
     {
       "id": "i081",
       "title": "112114 EPG",
       "cat": "live",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "DIYP 节目单",
       "url": "https://diyp.112114.xyz/",
-      "tag": "EPG源"
+      "tag": "EPG源",
+      "sec": "online"
     },
     {
       "id": "i082",
       "title": "艾先生 接口",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "TVBox 接口合集",
       "url": "https://www.aixiansheng.top/api.html",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i083",
       "title": "lubin776 接口",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "接口站",
       "url": "https://0.12yue.de5.net/",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i084",
       "title": "lubin776/tvbox-api-backup",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "GitHub 接口备份",
       "url": "https://github.com/lubin776/tvbox-api-backup",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i085",
       "title": "电视喵",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "接口站",
       "url": "https://tv.dqtx.cc/",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i086",
       "title": "fish2018",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "CNB 接口仓库",
       "url": "https://cnb.cool/fish2018",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i087",
       "title": "Catvod",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "接口与解析",
       "url": "https://www.catvod.com/",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i088",
       "title": "FongMi",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "接口站",
       "url": "https://dao.fongmi.eu.org/",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i089",
       "title": "饭太硬",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "接口站",
       "url": "https://www.xn--sss604efuw.com/",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i090",
       "title": "王二小放牛娃",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "接口站",
       "url": "https://www.xn--4kq62z5rby2qupq9ub.top/",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i091",
       "title": "欧歌 tvAPI",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "接口站",
       "url": "https://tv.nxog.top/",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i092",
       "title": "qist/tvbox",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "GitHub 接口仓库",
       "url": "https://github.com/qist/tvbox",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i093",
       "title": "TVbox-interface",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "GitHub 接口仓库",
       "url": "https://github.com/dlgt7/TVbox-interface",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i094",
       "title": "LR 接口",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "接口站",
       "url": "https://yuanzl77.github.io/",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i095",
       "title": "TVBOX 接口地址编辑器",
       "cat": "vod",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
       "desc": "在线编辑接口",
       "url": "https://www.tvbox.fit/",
-      "tag": "点播接口"
+      "tag": "点播接口",
+      "sec": "online"
     },
     {
       "id": "i096",
       "title": "4K 影视屋",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "tg",
       "desc": "Telegram 频道",
       "url": "https://t.me/dianying4K",
-      "tag": "电报群"
+      "sec": "online"
     },
     {
       "id": "i097",
       "title": "阿里云盘",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "tg",
       "desc": "Telegram 分享频道",
       "url": "https://t.me/shareAliyun",
-      "tag": "电报群"
+      "sec": "online"
     },
     {
       "id": "i098",
       "title": "阿里云盘资源",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "tg",
       "desc": "Telegram 资源频道",
       "url": "https://t.me/zaihuayun",
-      "tag": "电报群"
+      "sec": "online"
     },
     {
       "id": "i099",
       "title": "茅台资源",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "collect",
       "desc": "采集站",
       "url": "http://mtzy.me/",
-      "tag": "采集站"
+      "sec": "online"
     },
     {
       "id": "i100",
       "title": "金鹰资源",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "collect",
       "desc": "采集站",
       "url": "https://jinyingzy.com/",
-      "tag": "采集站"
+      "sec": "online"
     },
     {
       "id": "i101",
       "title": "360 资源",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "collect",
       "desc": "采集站",
       "url": "https://360zy.com/",
-      "tag": "采集站"
+      "sec": "online"
     },
     {
       "id": "i102",
       "title": "极速资源",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "collect",
       "desc": "采集站",
       "url": "http://www.jisuzy.com/",
-      "tag": "采集站"
+      "sec": "online"
     },
     {
       "id": "i103",
       "title": "红牛资源",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "collect",
       "desc": "采集站",
       "url": "https://hongniuziyuan.com/",
-      "tag": "采集站"
+      "sec": "online"
     },
     {
       "id": "i104",
       "title": "无尽资源",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "collect",
       "desc": "采集站",
       "url": "https://www.wujinzy.com/",
-      "tag": "采集站"
+      "sec": "online"
     },
     {
       "id": "i105",
       "title": "SeedHub",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "影视种子聚合",
       "url": "https://www.seedhub.cc/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i106",
       "title": "Grab4K",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "4K 影视网盘",
       "url": "https://grab4k.com/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i107",
       "title": "PanSou 盘搜",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "网盘搜索",
       "url": "https://so.252035.xyz/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i108",
       "title": "云盘 4K",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "4K 资源网盘",
       "url": "https://www.codelicence.cn/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i109",
       "title": "秒搜",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "网盘搜索",
       "url": "https://miaosou.fun/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i110",
       "title": "易搜",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "网盘搜索",
       "url": "https://yiso.eu.org/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i111",
       "title": "千帆搜索",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "网盘搜索",
       "url": "https://pan.qianfan.app/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i112",
       "title": "SOSO 云盘",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "网盘搜索",
       "url": "https://www.sosoyunpan.com/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i113",
       "title": "大圣盘",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "网盘搜索",
       "url": "https://www.dashengpan.com/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i114",
       "title": "飞猪盘",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "网盘搜索",
       "url": "https://www.feizhupan.com/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i115",
       "title": "盘搜联盟",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "网盘搜索",
       "url": "http://www.de56.com/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i116",
       "title": "猫狸盘搜",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "阿里云盘搜索",
       "url": "https://www.alipansou.com/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i117",
       "title": "搜BaiDu盘",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "仅搜百度盘",
       "url": "https://www.sobaidupan.com/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i118",
       "title": "V 盘搜",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "仅搜百度盘",
       "url": "http://www.vpansou.com/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i119",
       "title": "超能搜",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "网盘聚合搜索",
       "url": "https://www.chaonengsou.com/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i120",
       "title": "淘花场",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": "netdisk",
       "desc": "网盘聚合搜索",
       "url": "https://www.taohuachang.com/",
-      "tag": "网盘"
+      "sec": "online"
     },
     {
       "id": "i121",
       "title": "影猫",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "有趣的灵魂 + 丰富的标签",
       "url": "https://www.mvcat.com/",
-      "tag": "不知看啥"
+      "sec": "dalao"
     },
     {
       "id": "i122",
       "title": "猫眼专业版 · 热度榜",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "电影票房 / 网播热度 / 电视收视",
       "url": "https://piaofang.maoyan.com/dashboard/web-heat",
-      "tag": "不知看啥"
+      "sec": "dalao"
     },
     {
       "id": "i123",
       "title": "TMDB",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "影视数据库",
       "url": "https://www.themoviedb.org/",
-      "tag": "不知看啥"
+      "sec": "dalao"
     },
     {
       "id": "i124",
       "title": "IMDB",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "影视数据库",
       "url": "https://www.imdb.com/",
-      "tag": "不知看啥"
+      "sec": "dalao"
     },
     {
       "id": "i125",
       "title": "灯塔",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "微博发布 · 票房数据",
       "url": "https://weibo.com/u/6858267513",
-      "tag": "不知看啥"
+      "sec": "dalao"
     },
     {
       "id": "i126",
       "title": "德塔文",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "微博发布 · 剧集景气",
       "url": "https://weibo.com/u/1104220301",
-      "tag": "不知看啥"
+      "sec": "dalao"
     },
     {
       "id": "i127",
       "title": "Vlinkage",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "微博发布 · 网播指数",
       "url": "https://weibo.com/vlink",
-      "tag": "不知看啥"
+      "sec": "dalao"
     },
     {
       "id": "i128",
       "title": "小盒子工具箱",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "电视盒子工具合集",
       "url": "https://xhztv.pro/",
-      "tag": "大佬合集"
+      "sec": "dalao"
     },
     {
       "id": "i129",
       "title": "优质电视盒子应用分享",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "TVAPP 分享站",
       "url": "https://app.iyouhun.com/",
-      "tag": "大佬合集"
+      "sec": "dalao"
     },
     {
       "id": "i130",
       "title": "优质电视盒子应用 · GitHub",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "TVAPP 仓库",
       "url": "https://github.com/youhunwl/TVAPP",
-      "tag": "大佬合集"
+      "sec": "dalao"
     },
     {
       "id": "i131",
       "title": "太阳云盘",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "个人云盘分享",
       "url": "https://pan.teyonds.com/",
-      "tag": "大佬合集"
+      "sec": "dalao"
     },
     {
       "id": "i132",
       "title": "盒子地窖",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "盒子资源站",
       "url": "http://www.wmsio.cn/",
-      "tag": "大佬合集"
+      "sec": "dalao"
     },
     {
       "id": "i133",
       "title": "小白的私藏分享",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "资源导航",
       "url": "https://link3.cc/690479666",
-      "tag": "大佬合集"
+      "sec": "dalao"
     },
     {
       "id": "i134",
       "title": "423Down",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "软件分享 · 蓝奏",
       "url": "https://423down.lanzouo.com/b0f1944aj",
-      "tag": "大佬合集"
+      "sec": "dalao"
     },
     {
       "id": "i135",
       "title": "烈火手机",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
+      "cat": null,
       "desc": "软件合集 · 密码 a08l",
       "url": "https://www.lanzoui.com/b481564/",
-      "tag": "大佬合集"
-    },
-    {
-      "id": "i136",
-      "title": "Brave 浏览器",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
-      "desc": "官网下载",
-      "url": "https://www.brave.com/zh/download/",
-      "tag": "国际APP"
-    },
-    {
-      "id": "i137",
-      "title": "Brave 浏览器 · GitHub",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
-      "desc": "开源仓库",
-      "url": "https://github.com/brave/brave-browser",
-      "tag": "国际APP"
-    },
-    {
-      "id": "i138",
-      "title": "Brave 浏览器 · Google Play",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
-      "desc": "商店页",
-      "url": "https://play.google.com/store/apps/details?id=com.brave.browser&hl=zh",
-      "tag": "国际APP"
-    },
-    {
-      "id": "i139",
-      "title": "NewPipe",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
-      "desc": "官网下载",
-      "url": "https://newpipe.net/",
-      "tag": "国际APP"
-    },
-    {
-      "id": "i140",
-      "title": "NewPipe · GitHub",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
-      "desc": "开源仓库",
-      "url": "https://github.com/TeamNewPipe/NewPipe",
-      "tag": "国际APP"
-    },
-    {
-      "id": "i141",
-      "title": "Youtube Vanced Official",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
-      "desc": "APK 下载",
-      "url": "https://apkfab.com/zh/vanced-official-block-all-ads-for-tube-vanced/com.biomes.vanced",
-      "tag": "国际APP"
-    },
-    {
-      "id": "i142",
-      "title": "YouTube ReVanced APK",
-      "cat": "other",
-      "plats": [
-        "online"
-      ],
-      "form": "text",
-      "desc": "APK 下载",
-      "url": "https://liteapks.com/youtube-revanced.html",
-      "tag": "国际APP"
+      "sec": "dalao"
     }
   ]
 };
