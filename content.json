@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-24T11:41:45.710Z",
+      "updated": "2026-12-24T12:06:29.133Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -315,6 +315,29 @@
       "links": []
     },
     {
+      "id": "iintl1",
+      "sec": "apps",
+      "title": "Brave 浏览器",
+      "cat": "other",
+      "plats": [
+        "tv",
+        "pad",
+        "phone",
+        "box"
+      ],
+      "desc": "内置广告拦截的开源隐私浏览器",
+      "url": "https://www.brave.com/zh/download/",
+      "cta": "官网下载",
+      "badge": "",
+      "version": "",
+      "cover": "/img/bravejiemian.png",
+      "logo": "/img/brave.png",
+      "links": [],
+      "cats": [
+        "other"
+      ]
+    },
+    {
       "id": "i008",
       "title": "HellYell 电台",
       "cat": "music",
@@ -361,27 +384,27 @@
       "links": []
     },
     {
-      "id": "iintl1",
+      "id": "imy1ihsya578",
       "sec": "apps",
-      "title": "Brave 浏览器",
-      "cat": "other",
+      "title": "Catvod音乐",
+      "cats": [
+        "music"
+      ],
       "plats": [
         "tv",
         "pad",
         "phone",
         "box"
       ],
-      "desc": "内置广告拦截的开源隐私浏览器",
-      "url": "https://www.brave.com/zh/download/",
-      "cta": "官网下载",
-      "badge": "",
+      "cover": "/img/catvodjiemian.png",
+      "logo": "/img/gd.png",
+      "desc": "在线高品质音乐",
+      "url": "https://music.catvod.com/",
+      "cta": "访问",
+      "badge": "在线",
       "version": "",
-      "cover": "/img/bravejiemian.png",
-      "logo": "/img/brave.png",
       "links": [],
-      "cats": [
-        "other"
-      ]
+      "cat": "music"
     },
     {
       "id": "i010",
@@ -1004,17 +1027,18 @@
     },
     {
       "id": "i121",
-      "title": "影猫",
+      "title": "MVCAT",
       "cat": null,
       "desc": "有趣的灵魂 + 丰富的标签",
       "url": "https://www.mvcat.com/",
-      "sec": "dalao"
+      "sec": "dalao",
+      "tag": "资讯"
     },
     {
       "id": "i064",
       "title": "1888 网",
       "cat": "",
-      "desc": "影视直播源",
+      "desc": "直播源分享",
       "url": "https://www.yibababa.com/vod/",
       "tag": "直播源",
       "sec": "dalao",
@@ -1022,21 +1046,10 @@
       "plats": []
     },
     {
-      "id": "i091",
-      "title": "欧歌 tvAPI",
-      "cat": "",
-      "desc": "接口站",
-      "url": "https://tv.nxog.top/",
-      "tag": "点播接口",
-      "sec": "dalao",
-      "cats": [],
-      "plats": []
-    },
-    {
       "id": "i090",
-      "title": "王二小放牛娃",
+      "title": "唐三接口导航",
       "cat": "",
-      "desc": "接口站",
+      "desc": "唐门安卓、iOS、鸿蒙及多款播放器专用接口，统一整理、一键复制。",
       "url": "https://www.xn--4kq62z5rby2qupq9ub.top/",
       "tag": "点播接口",
       "sec": "dalao",
@@ -1047,8 +1060,8 @@
       "id": "i089",
       "title": "饭太硬",
       "cat": "",
-      "desc": "接口站",
-      "url": "https://www.xn--sss604efuw.com/",
+      "desc": "",
+      "url": "https://www.xn--sss604efuw.cc/",
       "tag": "点播接口",
       "sec": "dalao",
       "cats": [],
@@ -1058,7 +1071,7 @@
       "id": "i088",
       "title": "FongMi",
       "cat": "",
-      "desc": "接口站",
+      "desc": "",
       "url": "https://dao.fongmi.eu.org/",
       "tag": "点播接口",
       "sec": "dalao",
