@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-24T12:06:29.133Z",
+      "updated": "2026-12-24T12:18:28.961Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -163,6 +163,70 @@
     }
   ],
   "items": [
+    {
+      "id": "imy1j06l9en8",
+      "sec": "api",
+      "title": "IPTVindex",
+      "cats": [
+        "vod"
+      ],
+      "plats": [],
+      "value": "https://db.iptvindex.com",
+      "remark": "汇总稳定好用接口 用这一个就够了 适配影视仓",
+      "cat": "vod"
+    },
+    {
+      "id": "imy1ipgweffc",
+      "sec": "online",
+      "title": "HellYell电台",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "desc": "让美好发声",
+      "url": "https://radio.hellyell.com",
+      "tag": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1iwvbtlq4",
+      "sec": "online",
+      "title": "Catvod音乐",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "desc": "在线高品质音乐",
+      "url": "https://music.catvod.com/",
+      "tag": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1iv7lll44",
+      "sec": "online",
+      "title": "GD音乐台 - 国内版（残血直连）",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "desc": "全网曲库最全&音质最高的听歌工具",
+      "url": "https://music.gdstudio.org",
+      "tag": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1iqt05m0m",
+      "sec": "online",
+      "title": "GD音乐台 - 国际版（满血完整）",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "desc": "在线音乐 自备梯子",
+      "url": "https://music.gdstudio.xyz/",
+      "tag": "",
+      "cat": "music"
+    },
     {
       "id": "i001",
       "title": "LX TV 央视频魔改版",
@@ -338,88 +402,10 @@
       ]
     },
     {
-      "id": "i008",
-      "title": "HellYell 电台",
-      "cat": "music",
-      "desc": "让美好发声",
-      "url": "https://radio.hellyell.com/",
-      "cover": "/img/hellyelljiemian.png",
-      "logo": "/img/hellyell.png",
-      "cta": "官网直达",
-      "badge": "在线",
-      "version": "",
-      "plats": [
-        "tv",
-        "pad",
-        "phone",
-        "box"
-      ],
-      "sec": "apps",
-      "cats": [
-        "music"
-      ],
-      "links": []
-    },
-    {
-      "id": "i009",
-      "title": "GD 音乐台",
-      "cat": "music",
-      "desc": "在线音乐平台 请自带梯子",
-      "url": "https://music.gdstudio.xyz/",
-      "cover": "/img/gdjiemian.png",
-      "logo": "/img/gd.png",
-      "cta": "国际版（满血完整）",
-      "badge": "在线",
-      "version": "",
-      "plats": [
-        "tv",
-        "pad",
-        "phone",
-        "box"
-      ],
-      "sec": "apps",
-      "cats": [
-        "music"
-      ],
-      "links": []
-    },
-    {
-      "id": "imy1ihsya578",
-      "sec": "apps",
-      "title": "Catvod音乐",
-      "cats": [
-        "music"
-      ],
-      "plats": [
-        "tv",
-        "pad",
-        "phone",
-        "box"
-      ],
-      "cover": "/img/catvodjiemian.png",
-      "logo": "/img/gd.png",
-      "desc": "在线高品质音乐",
-      "url": "https://music.catvod.com/",
-      "cta": "访问",
-      "badge": "在线",
-      "version": "",
-      "links": [],
-      "cat": "music"
-    },
-    {
       "id": "i010",
       "title": "HRTV 代理源",
       "cat": "live",
       "value": "https://hrtv.118138.xyz/tv_proxy.m3u",
-      "remark": "",
-      "tag": "直链",
-      "sec": "api"
-    },
-    {
-      "id": "i011",
-      "title": "影视资源 txt",
-      "cat": "vod",
-      "value": "https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt",
       "remark": "",
       "tag": "直链",
       "sec": "api"
@@ -442,6 +428,19 @@
       "title": "肥猫",
       "cat": "live",
       "value": "http://肥猫.net/tv",
+      "remark": "",
+      "tag": "直链",
+      "sec": "api",
+      "cats": [
+        "live",
+        "vod"
+      ]
+    },
+    {
+      "id": "i011",
+      "title": "影视资源",
+      "cat": "live",
+      "value": "https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt",
       "remark": "",
       "tag": "直链",
       "sec": "api",
