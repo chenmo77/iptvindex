@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-24T13:37:00.045Z",
+      "updated": "2026-12-24T13:47:23.701Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -167,6 +167,254 @@
     }
   ],
   "items": [
+    {
+      "id": "imy1m7yylukb",
+      "sec": "dalao",
+      "title": "LX-IKUN音乐源 - Github",
+      "cats": [],
+      "plats": [],
+      "desc": "",
+      "url": "https://github.com/Macrohard0001/lx-ikun-music-sources",
+      "tag": "音乐源"
+    },
+    {
+      "id": "imy1m6fq6j6d",
+      "sec": "api",
+      "title": "洛雪音乐源",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/lx/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1m5jdxt64",
+      "sec": "api",
+      "title": "青听音乐源",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://13413.kstore.space/QingMusic/music.json",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1m403xfek",
+      "sec": "dalao",
+      "title": "洛雪音乐源 - Pdone's Blog",
+      "cats": [],
+      "plats": [],
+      "desc": "",
+      "url": "https://awaw.cc/post/lx-music-source",
+      "tag": "音乐源"
+    },
+    {
+      "id": "imy1m32me881",
+      "sec": "api",
+      "title": "YuNingXi",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/yuningxi/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1m2qvp0mu",
+      "sec": "api",
+      "title": "XingLan",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/xinglan/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1m2h11zuq",
+      "sec": "api",
+      "title": "XingHai",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/xinghai/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1m254lqft",
+      "sec": "api",
+      "title": "SuYin",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/suyin/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1m1sednfh",
+      "sec": "api",
+      "title": "QingLiang",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/qingliang/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1m1hwduiy",
+      "sec": "api",
+      "title": "QDY",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/qdy/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1m17ctv23",
+      "sec": "api",
+      "title": "JuheApi",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/juhe/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1m0xtiodk",
+      "sec": "api",
+      "title": "JieXiang",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1m0nhx6gx",
+      "sec": "api",
+      "title": "HYW",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/hyw/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1m0dm5fp7",
+      "sec": "api",
+      "title": "Huibq",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/huibq/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1m02855bv",
+      "sec": "api",
+      "title": "HuanYin",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/huanyin/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1lzo9pp92",
+      "sec": "api",
+      "title": "HelloWorld",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/helloworld/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1lzdvxryl",
+      "sec": "api",
+      "title": "Grass",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/grass/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1lz6ut1i8",
+      "sec": "api",
+      "title": "Flower",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/flower/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1lyw3plzx",
+      "sec": "api",
+      "title": "Fish",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/fish/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1lykt9v64",
+      "sec": "api",
+      "title": "FeiChangDao",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/feichangdao/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
+    {
+      "id": "imy1ly0odrz0",
+      "sec": "api",
+      "title": "ChangQing",
+      "cats": [
+        "music"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/changqing/latest.js",
+      "remark": "",
+      "cat": "music"
+    },
     {
       "id": "imy1lty45t1h",
       "sec": "api",
