@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-24T09:12:49.222Z",
+      "updated": "2026-12-24T09:34:44.909Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -171,7 +171,7 @@
       "url": "https://iptvindex.lanzn.com/ilV344aulu4f",
       "cover": "https://iptvindex.com/img/lxtvjiemian.jpg",
       "logo": "https://iptvindex.com/img/lxtv.png",
-      "cta": "下载 密码6666",
+      "cta": "蓝奏网盘下载 密码6666",
       "badge": "推荐",
       "version": "V1.1",
       "plats": [
@@ -180,24 +180,32 @@
         "phone",
         "box"
       ],
-      "sec": "apps"
+      "sec": "apps",
+      "cats": [
+        "live"
+      ],
+      "links": []
     },
     {
       "id": "i002",
       "title": "酷9",
       "cat": "live",
-      "desc": "需填直播源才能观看，源去接口找",
+      "desc": "填入接口 见证奇迹",
       "url": "https://iptvindex.lanzn.com/b00zxnqked",
       "cover": "https://iptvindex.com/img/ku9jiemian.png",
       "logo": "https://iptvindex.com/img/ku9.png",
-      "cta": "下载 密码6666",
+      "cta": "蓝奏网盘下载 密码6666",
       "badge": "",
       "version": "V2.2.3.1",
       "plats": [
         "tv",
         "box"
       ],
-      "sec": "apps"
+      "sec": "apps",
+      "cats": [
+        "live"
+      ],
+      "links": []
     },
     {
       "id": "i003",
@@ -207,7 +215,7 @@
       "url": "https://iptvindex.lanzn.com/b00zxnqked",
       "cover": "/img/ysctvjiemian.jpg",
       "logo": "/img/ysctv.png",
-      "cta": "下载 密码6666",
+      "cta": "蓝奏网盘下载 密码6666",
       "badge": "推荐",
       "version": "V6.2.9",
       "plats": [
@@ -229,7 +237,7 @@
       "url": "https://iptvindex.lanzn.com/iAX7z4inftmh",
       "cover": "/img/yscsjjiemian.png",
       "logo": "/img/yscsj.png",
-      "cta": "下载 密码6666",
+      "cta": "蓝奏网盘下载 密码6666",
       "badge": "",
       "version": "V3.3.9",
       "plats": [
@@ -291,44 +299,61 @@
       "cat": "music",
       "desc": "含酷狗音乐概念版（自动领 VIP）",
       "url": "https://pan.quark.cn/s/a228fc0a940a",
-      "cover": "",
-      "logo": "",
-      "cta": "下载",
+      "cover": "/img/kuwojiemian.png",
+      "logo": "/img/kuwo.png",
+      "cta": "夸克网盘下载",
       "badge": "",
       "version": "",
       "plats": [
         "pad",
         "phone"
       ],
-      "sec": "apps"
+      "sec": "apps",
+      "cats": [
+        "music"
+      ],
+      "links": []
     },
     {
       "id": "i008",
       "title": "HellYell 电台",
       "cat": "music",
-      "desc": "无需安装，浏览器直达 · 让美好发声",
+      "desc": "让美好发声",
       "url": "https://radio.hellyell.com/",
-      "cover": "",
-      "logo": "",
-      "cta": "访问",
+      "cover": "/img/hellyelljiemian.png",
+      "logo": "/img/hellyell.png",
+      "cta": "官网直达",
       "badge": "在线",
       "version": "",
-      "plats": [],
-      "sec": "apps"
+      "plats": [
+        "tv",
+        "pad",
+        "phone",
+        "box"
+      ],
+      "sec": "apps",
+      "cats": [
+        "music"
+      ],
+      "links": []
     },
     {
       "id": "i009",
       "title": "GD 音乐台",
       "cat": "music",
       "desc": "在线音乐平台",
-      "url": "https://music.gdstudio.org/",
-      "cover": "",
-      "logo": "",
-      "cta": "访问",
+      "url": "https://music.gdstudio.xyz/",
+      "cover": "/img/gdjiemian.png",
+      "logo": "/img/gd.png",
+      "cta": "海外满血版",
       "badge": "在线",
       "version": "",
       "plats": [],
-      "sec": "apps"
+      "sec": "apps",
+      "cats": [
+        "music"
+      ],
+      "links": []
     },
     {
       "id": "iintl1",
