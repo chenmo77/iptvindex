@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-24T08:55:04.391Z",
+      "updated": "2026-12-24T09:12:49.222Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -247,35 +247,43 @@
       "id": "i005",
       "title": "青听音乐",
       "cat": "music",
-      "desc": "安卓平板 / 手机 · 需填音源",
-      "url": "https://iptvindex.lanzn.com/icXVq3ej8c2j",
-      "cover": "",
-      "logo": "",
-      "cta": "下载 密码6666",
+      "desc": "填入音源 见证奇迹",
+      "url": "https://www.qingmusic.cn/#download",
+      "cover": "/img/qingtingjiemian.png",
+      "logo": "/img/qingting.png",
+      "cta": "官网下载",
       "badge": "",
       "version": "",
       "plats": [
         "pad",
         "phone"
       ],
-      "sec": "apps"
+      "sec": "apps",
+      "cats": [
+        "music"
+      ],
+      "links": []
     },
     {
       "id": "i006",
       "title": "洛雪音乐",
       "cat": "music",
-      "desc": "安卓平板 / 手机 · 需填音源",
-      "url": "https://iptvindex.lanzn.com/ihfio3ej8bri",
-      "cover": "",
-      "logo": "",
-      "cta": "下载 密码6666",
+      "desc": "填入音源 见证奇迹",
+      "url": "https://www.lxmusic.cn/download/",
+      "cover": "/img/luoxuejiemian.png",
+      "logo": "/img/luoxue.png",
+      "cta": "官网下载",
       "badge": "",
       "version": "",
       "plats": [
         "pad",
         "phone"
       ],
-      "sec": "apps"
+      "sec": "apps",
+      "cats": [
+        "music"
+      ],
+      "links": []
     },
     {
       "id": "i007",
@@ -328,95 +336,20 @@
       "title": "Brave 浏览器",
       "cat": "other",
       "plats": [
-        "tv",
         "pad",
-        "phone",
-        "box"
+        "phone"
       ],
-      "desc": "内置广告拦截的开源隐私浏览器 · 官网 / GitHub / Google Play 均可下载",
+      "desc": "内置广告拦截的开源隐私浏览器",
       "url": "https://www.brave.com/zh/download/",
       "cta": "官网下载",
       "badge": "",
       "version": "",
-      "cover": "",
-      "logo": "",
-      "links": [
-        {
-          "t": "官网",
-          "u": "https://www.brave.com/zh/download/"
-        },
-        {
-          "t": "GitHub",
-          "u": "https://github.com/brave/brave-browser"
-        },
-        {
-          "t": "Google Play",
-          "u": "https://play.google.com/store/apps/details?id=com.brave.browser&hl=zh"
-        }
+      "cover": "/img/bravejiemian.png",
+      "logo": "/img/brave.png",
+      "links": [],
+      "cats": [
+        "other"
       ]
-    },
-    {
-      "id": "iintl2",
-      "sec": "apps",
-      "title": "NewPipe",
-      "cat": "other",
-      "plats": [
-        "phone",
-        "pad"
-      ],
-      "desc": "轻量开源 YouTube 客户端，支持后台播放与下载",
-      "url": "https://newpipe.net/",
-      "cta": "官网下载",
-      "badge": "",
-      "version": "",
-      "cover": "",
-      "logo": "",
-      "links": [
-        {
-          "t": "官网",
-          "u": "https://newpipe.net/"
-        },
-        {
-          "t": "GitHub",
-          "u": "https://github.com/TeamNewPipe/NewPipe"
-        }
-      ]
-    },
-    {
-      "id": "iintl3",
-      "sec": "apps",
-      "title": "Youtube Vanced Official",
-      "cat": "other",
-      "plats": [
-        "phone",
-        "pad"
-      ],
-      "desc": "去广告版 YouTube 客户端 · APK 下载",
-      "url": "https://apkfab.com/zh/vanced-official-block-all-ads-for-tube-vanced/com.biomes.vanced",
-      "cta": "APK 下载",
-      "badge": "",
-      "version": "",
-      "cover": "",
-      "logo": "",
-      "links": []
-    },
-    {
-      "id": "iintl4",
-      "sec": "apps",
-      "title": "YouTube ReVanced",
-      "cat": "other",
-      "plats": [
-        "phone",
-        "pad"
-      ],
-      "desc": "可自定义补丁的 YouTube 客户端 · APK 下载",
-      "url": "https://liteapks.com/youtube-revanced.html",
-      "cta": "APK 下载",
-      "badge": "",
-      "version": "",
-      "cover": "",
-      "logo": "",
-      "links": []
     },
     {
       "id": "i010",
