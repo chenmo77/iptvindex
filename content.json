@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-24T10:55:32.889Z",
+      "updated": "2026-12-24T11:41:45.710Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -803,294 +803,6 @@
       "sec": "online"
     },
     {
-      "id": "i060",
-      "title": "艾先生 直播源",
-      "cat": "live",
-      "desc": "大佬分享 · 常用直播源合集",
-      "url": "https://www.aixiansheng.top/live.html",
-      "tag": "直播源",
-      "sec": "online",
-      "cats": [
-        "live"
-      ],
-      "plats": [],
-      "value": ""
-    },
-    {
-      "id": "i061",
-      "title": "lubin776",
-      "cat": "live",
-      "desc": "大佬分享",
-      "url": "https://0.12yue.de5.net/",
-      "tag": "",
-      "sec": "online",
-      "cats": [
-        "live",
-        "vod"
-      ]
-    },
-    {
-      "id": "i062",
-      "title": "范明明 live",
-      "cat": "live",
-      "desc": "GitHub 直播源仓库",
-      "url": "https://github.com/fanmingming/live",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i063",
-      "title": "IPTV-ORG",
-      "cat": "live",
-      "desc": "全球公开直播源总库",
-      "url": "https://github.com/iptv-org/iptv",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i064",
-      "title": "1888 网",
-      "cat": "vod",
-      "desc": "影视直播源",
-      "url": "https://www.yibababa.com/vod/",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i065",
-      "title": "iptv-sources",
-      "cat": "live",
-      "desc": "自动更新的直播源集合",
-      "url": "https://m3u.ibert.me/",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i066",
-      "title": "YanG-1989",
-      "cat": "live",
-      "desc": "直播源聚合站",
-      "url": "https://yang-1989.eu.org/",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i067",
-      "title": "全球优质 IPTV 直播源搜索",
-      "cat": "live",
-      "desc": "按国家 / 语言筛选",
-      "url": "https://iptvs.hacks.tools/",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i068",
-      "title": "IPTV 神器 Pro",
-      "cat": "live",
-      "desc": "直播源检索",
-      "url": "https://iptv.cqshushu.com/",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i069",
-      "title": "IPTV Link Search",
-      "cat": "live",
-      "desc": "按频道名搜源",
-      "url": "https://www.foodieguide.com/iptvsearch/",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i070",
-      "title": "IPTV 频道搜索",
-      "cat": "live",
-      "desc": "多语言频道检索",
-      "url": "https://iptv-search.com/",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i071",
-      "title": "电视直播源搜索引擎",
-      "cat": "live",
-      "desc": "tonkiang 源搜索",
-      "url": "https://tonkiang.us/",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i072",
-      "title": "Streamtest",
-      "cat": "live",
-      "desc": "直播源可用性测速",
-      "url": "https://streamtest.in/logs",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i073",
-      "title": "恩山无线论坛 · IPTV 版块",
-      "cat": "live",
-      "desc": "玩家源与教程",
-      "url": "https://www.right.com.cn/forum/forum-182-1.html",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i074",
-      "title": "狸云直播源社区",
-      "cat": "live",
-      "desc": "社区维护的源",
-      "url": "https://lysvc.cc/",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i075",
-      "title": "iptv365",
-      "cat": "live",
-      "desc": "直播源目录",
-      "url": "https://iptv365.org/",
-      "tag": "直播源",
-      "sec": "online"
-    },
-    {
-      "id": "i076",
-      "title": "Crestekk EPG",
-      "cat": "live",
-      "desc": "节目单订阅",
-      "url": "https://tv.mxdyeah.top/epgphp/epgphp.html",
-      "tag": "EPG源",
-      "sec": "online"
-    },
-    {
-      "id": "i077",
-      "title": "taksssss 镜像",
-      "cat": "live",
-      "desc": "Gitee 节目单镜像",
-      "url": "https://gitee.com/taksssss/tv",
-      "tag": "EPG源",
-      "sec": "online"
-    },
-    {
-      "id": "i078",
-      "title": "EPG.PW",
-      "cat": "live",
-      "desc": "多国节目单",
-      "url": "https://epg.pw/xmltv.html?lang=zh-hant",
-      "tag": "EPG源",
-      "sec": "online"
-    },
-    {
-      "id": "i079",
-      "title": "ERW.CC EPG",
-      "cat": "live",
-      "desc": "节目单站",
-      "url": "https://e.erw.cc/",
-      "tag": "EPG源",
-      "sec": "online"
-    },
-    {
-      "id": "i080",
-      "title": "136605 EPG",
-      "cat": "live",
-      "desc": "节目单订阅",
-      "url": "https://epg.136605.xyz/",
-      "tag": "EPG源",
-      "sec": "online"
-    },
-    {
-      "id": "i081",
-      "title": "112114 EPG",
-      "cat": "live",
-      "desc": "DIYP 节目单",
-      "url": "https://diyp.112114.xyz/",
-      "tag": "EPG源",
-      "sec": "online"
-    },
-    {
-      "id": "i083",
-      "title": "lubin776 接口",
-      "cat": "vod",
-      "desc": "接口站",
-      "url": "https://0.12yue.de5.net/",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
-      "id": "i084",
-      "title": "lubin776/tvbox-api-backup",
-      "cat": "vod",
-      "desc": "GitHub 接口备份",
-      "url": "https://github.com/lubin776/tvbox-api-backup",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
-      "id": "i085",
-      "title": "电视喵",
-      "cat": "vod",
-      "desc": "接口站",
-      "url": "https://tv.dqtx.cc/",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
-      "id": "i086",
-      "title": "fish2018",
-      "cat": "vod",
-      "desc": "CNB 接口仓库",
-      "url": "https://cnb.cool/fish2018",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
-      "id": "i087",
-      "title": "Catvod",
-      "cat": "vod",
-      "desc": "接口与解析",
-      "url": "https://www.catvod.com/",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
-      "id": "i088",
-      "title": "FongMi",
-      "cat": "vod",
-      "desc": "接口站",
-      "url": "https://dao.fongmi.eu.org/",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
-      "id": "i089",
-      "title": "饭太硬",
-      "cat": "vod",
-      "desc": "接口站",
-      "url": "https://www.xn--sss604efuw.com/",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
-      "id": "i090",
-      "title": "王二小放牛娃",
-      "cat": "vod",
-      "desc": "接口站",
-      "url": "https://www.xn--4kq62z5rby2qupq9ub.top/",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
-      "id": "i091",
-      "title": "欧歌 tvAPI",
-      "cat": "vod",
-      "desc": "接口站",
-      "url": "https://tv.nxog.top/",
-      "tag": "点播接口",
-      "sec": "online"
-    },
-    {
       "id": "i096",
       "title": "4K 影视屋",
       "cat": "tg",
@@ -1297,6 +1009,348 @@
       "desc": "有趣的灵魂 + 丰富的标签",
       "url": "https://www.mvcat.com/",
       "sec": "dalao"
+    },
+    {
+      "id": "i064",
+      "title": "1888 网",
+      "cat": "",
+      "desc": "影视直播源",
+      "url": "https://www.yibababa.com/vod/",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i091",
+      "title": "欧歌 tvAPI",
+      "cat": "",
+      "desc": "接口站",
+      "url": "https://tv.nxog.top/",
+      "tag": "点播接口",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i090",
+      "title": "王二小放牛娃",
+      "cat": "",
+      "desc": "接口站",
+      "url": "https://www.xn--4kq62z5rby2qupq9ub.top/",
+      "tag": "点播接口",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i089",
+      "title": "饭太硬",
+      "cat": "",
+      "desc": "接口站",
+      "url": "https://www.xn--sss604efuw.com/",
+      "tag": "点播接口",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i088",
+      "title": "FongMi",
+      "cat": "",
+      "desc": "接口站",
+      "url": "https://dao.fongmi.eu.org/",
+      "tag": "点播接口",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i087",
+      "title": "Catvod",
+      "cat": "",
+      "desc": "接口与解析",
+      "url": "https://www.catvod.com/",
+      "tag": "点播接口",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i086",
+      "title": "fish2018",
+      "cat": "",
+      "desc": "CNB 接口仓库",
+      "url": "https://cnb.cool/fish2018",
+      "tag": "点播接口",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i085",
+      "title": "电视喵",
+      "cat": "",
+      "desc": "接口站",
+      "url": "https://tv.dqtx.cc/",
+      "tag": "点播接口",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i084",
+      "title": "lubin776/tvbox-api-backup",
+      "cat": "",
+      "desc": "GitHub 接口备份",
+      "url": "https://github.com/lubin776/tvbox-api-backup",
+      "tag": "点播接口",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i083",
+      "title": "lubin776 接口",
+      "cat": "",
+      "desc": "接口站",
+      "url": "https://0.12yue.de5.net/",
+      "tag": "点播接口",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i081",
+      "title": "112114 EPG",
+      "cat": "",
+      "desc": "DIYP 节目单",
+      "url": "https://diyp.112114.xyz/",
+      "tag": "EPG源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i080",
+      "title": "136605 EPG",
+      "cat": "",
+      "desc": "节目单订阅",
+      "url": "https://epg.136605.xyz/",
+      "tag": "EPG源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i079",
+      "title": "ERW.CC EPG",
+      "cat": "",
+      "desc": "节目单站",
+      "url": "https://e.erw.cc/",
+      "tag": "EPG源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i078",
+      "title": "EPG.PW",
+      "cat": "",
+      "desc": "多国节目单",
+      "url": "https://epg.pw/xmltv.html?lang=zh-hant",
+      "tag": "EPG源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i077",
+      "title": "taksssss 镜像",
+      "cat": "",
+      "desc": "Gitee 节目单镜像",
+      "url": "https://gitee.com/taksssss/tv",
+      "tag": "EPG源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i076",
+      "title": "Crestekk EPG",
+      "cat": "",
+      "desc": "节目单订阅",
+      "url": "https://tv.mxdyeah.top/epgphp/epgphp.html",
+      "tag": "EPG源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i072",
+      "title": "Streamtest",
+      "cat": "",
+      "desc": "直播源可用性测速",
+      "url": "https://streamtest.in/logs",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i071",
+      "title": "电视直播源搜索引擎",
+      "cat": "",
+      "desc": "tonkiang 源搜索",
+      "url": "https://tonkiang.us/",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i075",
+      "title": "iptv365",
+      "cat": "",
+      "desc": "直播源目录",
+      "url": "https://iptv365.org/",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i074",
+      "title": "狸云直播源社区",
+      "cat": "",
+      "desc": "社区维护的源",
+      "url": "https://lysvc.cc/",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i073",
+      "title": "恩山无线论坛 · IPTV 版块",
+      "cat": "",
+      "desc": "玩家源与教程",
+      "url": "https://www.right.com.cn/forum/forum-182-1.html",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i070",
+      "title": "IPTV 频道搜索",
+      "cat": "",
+      "desc": "多语言频道检索",
+      "url": "https://iptv-search.com/",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i069",
+      "title": "IPTV Link Search",
+      "cat": "",
+      "desc": "按频道名搜源",
+      "url": "https://www.foodieguide.com/iptvsearch/",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i068",
+      "title": "IPTV 神器 Pro",
+      "cat": "",
+      "desc": "直播源检索",
+      "url": "https://iptv.cqshushu.com/",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i067",
+      "title": "全球优质 IPTV 直播源搜索",
+      "cat": "",
+      "desc": "按国家 / 语言筛选",
+      "url": "https://iptvs.hacks.tools/",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i066",
+      "title": "YanG-1989",
+      "cat": "",
+      "desc": "直播源聚合站",
+      "url": "https://yang-1989.eu.org/",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i065",
+      "title": "iptv-sources",
+      "cat": "",
+      "desc": "自动更新的直播源集合",
+      "url": "https://m3u.ibert.me/",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i063",
+      "title": "IPTV-ORG",
+      "cat": "",
+      "desc": "全球公开直播源总库",
+      "url": "https://github.com/iptv-org/iptv",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i062",
+      "title": "范明明 live",
+      "cat": "",
+      "desc": "GitHub 直播源仓库",
+      "url": "https://github.com/fanmingming/live",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i061",
+      "title": "lubin776",
+      "cat": "",
+      "desc": "大佬分享",
+      "url": "https://0.12yue.de5.net/",
+      "tag": "",
+      "sec": "dalao",
+      "cats": [],
+      "plats": []
+    },
+    {
+      "id": "i060",
+      "title": "艾先生 直播源",
+      "cat": "",
+      "desc": "大佬分享 · 常用直播源合集",
+      "url": "https://www.aixiansheng.top/live.html",
+      "tag": "直播源",
+      "sec": "dalao",
+      "cats": [],
+      "plats": [],
+      "value": ""
     },
     {
       "id": "i092",
