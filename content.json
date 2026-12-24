@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-24T13:19:18.447Z",
+      "updated": "2026-12-24T13:22:12.650Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -163,6 +163,78 @@
     }
   ],
   "items": [
+    {
+      "id": "imy1lcc9iszv",
+      "sec": "api",
+      "title": "Crestekk",
+      "cats": [
+        "epg"
+      ],
+      "plats": [],
+      "value": "https://tv.mxdyeah.top/epgphp/epgphp.html",
+      "remark": "",
+      "cat": "epg"
+    },
+    {
+      "id": "imy1lbi6ue3b",
+      "sec": "api",
+      "title": "taksssss",
+      "cats": [
+        "epg"
+      ],
+      "plats": [],
+      "value": "https://gitee.com/taksssss/tv",
+      "remark": "镜像站",
+      "cat": "epg"
+    },
+    {
+      "id": "imy1laus2x26",
+      "sec": "api",
+      "title": "EPG.PW",
+      "cats": [
+        "epg"
+      ],
+      "plats": [],
+      "value": "https://epg.pw/xmltv.html?lang=zh-hant",
+      "remark": "多国节目单",
+      "cat": "epg"
+    },
+    {
+      "id": "imy1lah9exgb",
+      "sec": "api",
+      "title": "ERW.CC",
+      "cats": [
+        "epg"
+      ],
+      "plats": [],
+      "value": "https://e.erw.cc/",
+      "remark": "",
+      "cat": "epg"
+    },
+    {
+      "id": "imy1la812njy",
+      "sec": "api",
+      "title": "136605",
+      "cats": [
+        "epg"
+      ],
+      "plats": [],
+      "value": "https://epg.136605.xyz/",
+      "remark": "",
+      "cat": "epg"
+    },
+    {
+      "id": "imy1l9hp6r1h",
+      "sec": "api",
+      "title": "112114",
+      "cats": [
+        "epg"
+      ],
+      "plats": [],
+      "value": "https://diyp.112114.xyz/",
+      "remark": "DIYP节目单",
+      "cat": "epg"
+    },
     {
       "id": "imy1ipgweffc",
       "sec": "online",
