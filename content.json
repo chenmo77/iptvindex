@@ -15,7 +15,7 @@
     "heading": "直播 · 点播 · 音乐等安卓应用",
     "ga": "",
     "notice": {
-      "updated": "2026-12-23T06:59:13.223Z",
+      "updated": "2026-12-24T07:46:49.042Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -173,7 +173,7 @@
     },
     {
       "id": "i003",
-      "title": "影视仓 TV 版",
+      "title": "影视仓",
       "cat": "vod",
       "plats": [
         "tv",
@@ -181,11 +181,11 @@
       ],
       "cover": "",
       "logo": "",
-      "desc": "安卓电视 / 盒子 · 需填接口",
+      "desc": "需填接口",
       "url": "https://iptvindex.lanzn.com/b00zxnqked",
       "badge": "推荐",
       "cta": "下载 密码6666",
-      "version": "6.2.9",
+      "version": "V6.2.9",
       "size": "",
       "links": [
         {
@@ -208,11 +208,12 @@
           "t": "UC",
           "u": "https://drive.uc.cn/s/b437317346a14"
         }
-      ]
+      ],
+      "form": ""
     },
     {
       "id": "i004",
-      "title": "影视仓 手机平板版",
+      "title": "影视仓",
       "cat": "vod",
       "plats": [
         "pad",
@@ -220,13 +221,14 @@
       ],
       "cover": "",
       "logo": "",
-      "desc": "安卓平板 / 手机 · 需填接口",
+      "desc": "需填接口",
       "url": "https://iptvindex.lanzn.com/iAX7z4inftmh",
       "badge": "",
       "cta": "下载 密码6666",
       "version": "3.3.9",
       "size": "",
-      "links": []
+      "links": [],
+      "form": ""
     },
     {
       "id": "i005",
