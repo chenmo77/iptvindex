@@ -1,12 +1,21 @@
 {
-  "version": 1,
+  "version": 2,
   "site": {
     "name": "IPTVindex",
-    "tagline": "想看就看",
-    "desc": "直播 · 点播 · 音乐 安卓全端应用索引",
-    "logo": "https://iptvindex.com/img/logox.png",
+    "brand": {
+      "kicker": "IPTVindex · 想看就看",
+      "title": "IPTVindex.com",
+      "sub": "简洁好用的安卓娱乐应用索引"
+    },
+    "logo": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CT6ubQJy7owwNUxZT7FcU1UanPh",
+    "contact": {
+      "label": "联系我们",
+      "url": "https://t.me/tansuo"
+    },
+    "heading": "直播 · 点播 · 音乐等安卓应用",
+    "ga": "",
     "notice": {
-      "updated": "2026-12-23T12:45:06.562Z",
+      "updated": "2026-12-23T06:59:13.223Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -22,7 +31,6 @@
         }
       ]
     },
-    "ga": "",
     "foot": {
       "rows": [
         {
@@ -53,1116 +61,1884 @@
       ]
     }
   },
-  "sections": [
+  "cats": [
     {
       "id": "live",
-      "label": "直播",
-      "kicker": "LIVE",
-      "type": "app",
-      "desc": "免源即装即看，或填入直播源后再观看。",
-      "items": [
-        {
-          "cover": "https://iptvindex.com/img/lxtvjiemian.jpg",
-          "logo": "https://iptvindex.com/img/lxtv.png",
-          "title": "LX TV 央视频魔改版",
-          "remark": "安卓电视 / 平板 / 手机 / 盒子 · 安装即看",
-          "version": "V1.1",
-          "size": "",
-          "url": "https://iptvindex.lanzn.com/ilV344aulu4f",
-          "badge": "",
-          "cta": "下载 密码6666",
-          "links": []
-        },
-        {
-          "cover": "https://iptvindex.com/img/ku9jiemian.png",
-          "logo": "https://iptvindex.com/img/ku9.png",
-          "title": "酷9",
-          "remark": "需填直播源才能观看，源去接口找",
-          "version": "V2.2.3.1",
-          "size": "",
-          "url": "https://iptvindex.lanzn.com/b00zxnqked",
-          "badge": "",
-          "cta": "下载 密码6666",
-          "links": [
-            {
-              "t": "使用说明",
-              "u": "https://www.right.com.cn/FORUM/thread-8427797-1-1.html"
-            },
-            {
-              "t": "小白上手",
-              "u": "https://www.right.com.cn/forum/forum.php?mod=viewthread&tid=8409021"
-            },
-            {
-              "t": "夸克A",
-              "u": "https://pan.quark.cn/s/d398871f282a"
-            },
-            {
-              "t": "夸克B",
-              "u": "https://pan.quark.cn/s/18ad2dc4c4b2"
-            },
-            {
-              "t": "UC",
-              "u": "https://drive.uc.cn/s/0998c0b0e09d4"
-            },
-            {
-              "t": "蓝奏 密123456",
-              "u": "https://wfy.lanzout.com/b0izqfjwb"
-            }
-          ]
-        }
-      ]
+      "label": "直播"
     },
     {
       "id": "vod",
-      "label": "点播",
-      "kicker": "VOD",
-      "type": "app",
-      "desc": "影视仓等点播客户端，填入接口即可。",
-      "items": [
-        {
-          "cover": "/img/ysctvjiemian.jpg",
-          "logo": "/img/ysctv.png",
-          "title": "影视仓 TV 版",
-          "remark": "安卓电视 / 盒子 · 需填接口",
-          "version": "v6.2.9",
-          "size": "",
-          "url": "https://iptvindex.lanzn.com/b00zxnqked",
-          "badge": "",
-          "cta": "下载 密码6666",
-          "links": [
-            {
-              "t": "使用说明",
-              "u": "https://app.iyouhun.com/help/detail-2.html"
-            },
-            {
-              "t": "夸克",
-              "u": "https://pan.quark.cn/s/5b22c647669d"
-            },
-            {
-              "t": "夸克×",
-              "u": "https://pan.quark.cn/s/61d324167c07"
-            },
-            {
-              "t": "百度 密a6g7",
-              "u": "https://pan.baidu.com/s/11RcWwauUQiWt_Ids_zs5Qw?pwd=a6g7"
-            },
-            {
-              "t": "UC",
-              "u": "https://drive.uc.cn/s/b437317346a14"
-            }
-          ]
-        },
-        {
-          "cover": "/img/yscsjjiemian.png",
-          "logo": "/img/yscsj.png",
-          "title": "影视仓 手机平板版",
-          "remark": "安卓平板 / 手机 · 需填接口",
-          "version": "v3.3.9",
-          "size": "",
-          "url": "https://iptvindex.lanzn.com/iAX7z4inftmh",
-          "badge": "",
-          "cta": "下载 密码6666",
-          "links": []
-        }
-      ]
+      "label": "点播"
     },
     {
       "id": "music",
-      "label": "音乐",
-      "kicker": "MUSIC",
-      "type": "app",
-      "desc": "本地音乐与在线电台，可自建音源。",
-      "items": [
-        {
-          "cover": "",
-          "logo": "",
-          "title": "青听音乐",
-          "remark": "安卓平板 / 手机 · 需填音源",
-          "version": "",
-          "size": "",
-          "url": "https://iptvindex.lanzn.com/icXVq3ej8c2j",
-          "badge": "",
-          "cta": "下载 密码6666",
-          "links": [
-            {
-              "t": "Github",
-              "u": "https://github.com/kejichangqing/QingMusic"
-            },
-            {
-              "t": "更多音源",
-              "u": "https://awaw.cc/post/lx-music-source"
-            }
-          ]
-        },
-        {
-          "cover": "",
-          "logo": "",
-          "title": "洛雪音乐",
-          "remark": "安卓平板 / 手机 · 需填音源",
-          "version": "",
-          "size": "",
-          "url": "https://iptvindex.lanzn.com/ihfio3ej8bri",
-          "badge": "",
-          "cta": "下载 密码6666",
-          "links": [
-            {
-              "t": "Github",
-              "u": "https://github.com/pdone/lx-music-source"
-            },
-            {
-              "t": "音源1",
-              "u": "https://awaw.cc/post/lx-music-source"
-            },
-            {
-              "t": "音源2",
-              "u": "https://github.com/Macrohard0001/lx-ikun-music-sources"
-            },
-            {
-              "t": "iKun Music",
-              "u": "https://github.com/ikunshare/ikun-music-desktop/releases"
-            }
-          ]
-        },
-        {
-          "cover": "",
-          "logo": "",
-          "title": "酷我音乐 VIP 畅享版",
-          "remark": "含酷狗音乐概念版（自动领 VIP）",
-          "version": "",
-          "size": "",
-          "url": "https://pan.quark.cn/s/a228fc0a940a",
-          "badge": "",
-          "cta": "",
-          "links": []
-        },
-        {
-          "cover": "",
-          "logo": "",
-          "title": "HellYell 电台",
-          "remark": "无需安装，浏览器直达 · 让美好发声",
-          "version": "",
-          "size": "",
-          "url": "https://radio.hellyell.com/",
-          "badge": "在线",
-          "cta": "访问",
-          "links": []
-        },
-        {
-          "cover": "",
-          "logo": "",
-          "title": "GD 音乐台",
-          "remark": "在线音乐平台",
-          "version": "",
-          "size": "",
-          "url": "https://music.gdstudio.org/",
-          "badge": "在线",
-          "cta": "访问",
-          "links": []
-        }
-      ]
+      "label": "音乐"
+    },
+    {
+      "id": "other",
+      "label": "其他"
+    }
+  ],
+  "plats": [
+    {
+      "id": "tv",
+      "label": "电视"
+    },
+    {
+      "id": "pad",
+      "label": "平板"
+    },
+    {
+      "id": "phone",
+      "label": "手机"
+    },
+    {
+      "id": "box",
+      "label": "盒子"
     },
     {
       "id": "api",
       "label": "接口",
-      "kicker": "API",
-      "type": "code",
-      "desc": "直播源、EPG 与点播接口地址，点右侧复制即可粘贴使用。",
-      "items": [
-        {
-          "title": "HRTV 代理源",
-          "remark": "m3u",
-          "tag": "直链",
-          "value": "https://hrtv.118138.xyz/tv_proxy.m3u"
-        },
-        {
-          "title": "影视资源 txt",
-          "remark": "txt",
-          "tag": "直链",
-          "value": "https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt"
-        },
-        {
-          "title": "饭太硬 tv",
-          "remark": "",
-          "tag": "直链",
-          "value": "http://www.饭太硬.cc/tv"
-        },
-        {
-          "title": "肥猫 tv",
-          "remark": "",
-          "tag": "直链",
-          "value": "http://肥猫.net/tv"
-        },
-        {
-          "title": "游轮轮播",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://gh-proxy.com/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/yylunbo.m3u"
-        },
-        {
-          "title": "B 站直播",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://gh-proxy.com/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/bililive.m3u"
-        },
-        {
-          "title": "虎牙一起看",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://gh-proxy.com/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/huyayqk.m3u"
-        },
-        {
-          "title": "斗鱼一起看",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://gh-proxy.com/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/douyuyqk.m3u"
-        },
-        {
-          "title": "YueChan Live 全球",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://gh-proxy.com/https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/Global.m3u"
-        },
-        {
-          "title": "咪咕视频接口",
-          "remark": "",
-          "tag": "接口",
-          "value": "https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt"
-        },
-        {
-          "title": "mytv iptv-api 结果",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://gitee.com/mytv-android/iptv-api/raw/master/output/result.m3u"
-        },
-        {
-          "title": "Guovin iptv-api（txt）",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt"
-        },
-        {
-          "title": "Guovin iptv-api（m3u）",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
-        },
-        {
-          "title": "饭太硬 txt",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://d.h6room.com/frjzb.txt"
-        },
-        {
-          "title": "博讯 TV",
-          "remark": "",
-          "tag": "直链",
-          "value": "http://bxtv.3a.ink/live.m3u"
-        },
-        {
-          "title": "直播电视 iptv4",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://live.zbds.org/tv/iptv4.txt"
-        },
-        {
-          "title": "范明明 IPv6",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u"
-        },
-        {
-          "title": "cai23511 源 ①",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://gh-proxy.com/https://raw.githubusercontent.com/cai23511/yex/master/TVlist/20210808384.m3u"
-        },
-        {
-          "title": "cai23511 源 ②",
-          "remark": "",
-          "tag": "直链",
-          "value": "https://gh-proxy.com/https://raw.githubusercontent.com/cai23511/yex/master/TVlist/20210808226.m3u"
-        },
-        {
-          "title": "艾先生 直播源",
-          "remark": "大佬分享 · 常用直播源合集",
-          "tag": "直播源",
-          "value": "https://www.aixiansheng.top/live.html"
-        },
-        {
-          "title": "lubin776 直播源",
-          "remark": "大佬分享",
-          "tag": "直播源",
-          "value": "https://0.12yue.de5.net/"
-        },
-        {
-          "title": "范明明 live",
-          "remark": "GitHub 直播源仓库",
-          "tag": "直播源",
-          "value": "https://github.com/fanmingming/live"
-        },
-        {
-          "title": "IPTV-ORG",
-          "remark": "全球公开直播源总库",
-          "tag": "直播源",
-          "value": "https://github.com/iptv-org/iptv"
-        },
-        {
-          "title": "1888 网",
-          "remark": "影视直播源",
-          "tag": "直播源",
-          "value": "https://www.yibababa.com/vod/"
-        },
-        {
-          "title": "iptv-sources",
-          "remark": "自动更新的直播源集合",
-          "tag": "直播源",
-          "value": "https://m3u.ibert.me/"
-        },
-        {
-          "title": "YanG-1989",
-          "remark": "直播源聚合站",
-          "tag": "直播源",
-          "value": "https://yang-1989.eu.org/"
-        },
-        {
-          "title": "全球优质 IPTV 直播源搜索",
-          "remark": "按国家 / 语言筛选",
-          "tag": "直播源",
-          "value": "https://iptvs.hacks.tools/"
-        },
-        {
-          "title": "IPTV 神器 Pro",
-          "remark": "直播源检索",
-          "tag": "直播源",
-          "value": "https://iptv.cqshushu.com/"
-        },
-        {
-          "title": "IPTV Link Search",
-          "remark": "按频道名搜源",
-          "tag": "直播源",
-          "value": "https://www.foodieguide.com/iptvsearch/"
-        },
-        {
-          "title": "IPTV 频道搜索",
-          "remark": "多语言频道检索",
-          "tag": "直播源",
-          "value": "https://iptv-search.com/"
-        },
-        {
-          "title": "电视直播源搜索引擎",
-          "remark": "tonkiang 源搜索",
-          "tag": "直播源",
-          "value": "https://tonkiang.us/"
-        },
-        {
-          "title": "Streamtest",
-          "remark": "直播源可用性测速",
-          "tag": "直播源",
-          "value": "https://streamtest.in/logs"
-        },
-        {
-          "title": "恩山无线论坛 · IPTV 版块",
-          "remark": "玩家源与教程",
-          "tag": "直播源",
-          "value": "https://www.right.com.cn/forum/forum-182-1.html"
-        },
-        {
-          "title": "狸云直播源社区",
-          "remark": "社区维护的源",
-          "tag": "直播源",
-          "value": "https://lysvc.cc/"
-        },
-        {
-          "title": "iptv365",
-          "remark": "直播源目录",
-          "tag": "直播源",
-          "value": "https://iptv365.org/"
-        },
-        {
-          "title": "Crestekk EPG",
-          "remark": "节目单订阅",
-          "tag": "EPG源",
-          "value": "https://tv.mxdyeah.top/epgphp/epgphp.html"
-        },
-        {
-          "title": "taksssss 镜像",
-          "remark": "Gitee 节目单镜像",
-          "tag": "EPG源",
-          "value": "https://gitee.com/taksssss/tv"
-        },
-        {
-          "title": "EPG.PW",
-          "remark": "多国节目单",
-          "tag": "EPG源",
-          "value": "https://epg.pw/xmltv.html?lang=zh-hant"
-        },
-        {
-          "title": "ERW.CC EPG",
-          "remark": "节目单站",
-          "tag": "EPG源",
-          "value": "https://e.erw.cc/"
-        },
-        {
-          "title": "136605 EPG",
-          "remark": "节目单订阅",
-          "tag": "EPG源",
-          "value": "https://epg.136605.xyz/"
-        },
-        {
-          "title": "112114 EPG",
-          "remark": "DIYP 节目单",
-          "tag": "EPG源",
-          "value": "https://diyp.112114.xyz/"
-        },
-        {
-          "title": "艾先生 接口",
-          "remark": "TVBox 接口合集",
-          "tag": "点播接口",
-          "value": "https://www.aixiansheng.top/api.html"
-        },
-        {
-          "title": "lubin776 接口",
-          "remark": "接口站",
-          "tag": "点播接口",
-          "value": "https://0.12yue.de5.net/"
-        },
-        {
-          "title": "lubin776/tvbox-api-backup",
-          "remark": "GitHub 接口备份",
-          "tag": "点播接口",
-          "value": "https://github.com/lubin776/tvbox-api-backup"
-        },
-        {
-          "title": "电视喵",
-          "remark": "接口站",
-          "tag": "点播接口",
-          "value": "https://tv.dqtx.cc/"
-        },
-        {
-          "title": "fish2018",
-          "remark": "CNB 接口仓库",
-          "tag": "点播接口",
-          "value": "https://cnb.cool/fish2018"
-        },
-        {
-          "title": "Catvod",
-          "remark": "接口与解析",
-          "tag": "点播接口",
-          "value": "https://www.catvod.com/"
-        },
-        {
-          "title": "FongMi",
-          "remark": "接口站",
-          "tag": "点播接口",
-          "value": "https://dao.fongmi.eu.org/"
-        },
-        {
-          "title": "饭太硬",
-          "remark": "接口站",
-          "tag": "点播接口",
-          "value": "https://www.xn--sss604efuw.com/"
-        },
-        {
-          "title": "王二小放牛娃",
-          "remark": "接口站",
-          "tag": "点播接口",
-          "value": "https://www.xn--4kq62z5rby2qupq9ub.top/"
-        },
-        {
-          "title": "欧歌 tvAPI",
-          "remark": "接口站",
-          "tag": "点播接口",
-          "value": "https://tv.nxog.top/"
-        },
-        {
-          "title": "qist/tvbox",
-          "remark": "GitHub 接口仓库",
-          "tag": "点播接口",
-          "value": "https://github.com/qist/tvbox"
-        },
-        {
-          "title": "TVbox-interface",
-          "remark": "GitHub 接口仓库",
-          "tag": "点播接口",
-          "value": "https://github.com/dlgt7/TVbox-interface"
-        },
-        {
-          "title": "LR 接口",
-          "remark": "接口站",
-          "tag": "点播接口",
-          "value": "https://yuanzl77.github.io/"
-        },
-        {
-          "title": "TVBOX 接口地址编辑器",
-          "remark": "在线编辑接口",
-          "tag": "点播接口",
-          "value": "https://www.tvbox.fit/"
-        }
-      ]
+      "form": "code"
     },
     {
       "id": "online",
       "label": "在线",
-      "kicker": "ONLINE",
-      "type": "text",
-      "desc": "浏览器直接打开的官网直播与点播站。",
-      "items": [
+      "form": "text"
+    }
+  ],
+  "items": [
+    {
+      "id": "i001",
+      "title": "LX TV 央视频魔改版",
+      "cat": "live",
+      "plats": [
+        "tv",
+        "pad",
+        "phone",
+        "box"
+      ],
+      "cover": "https://iptvindex.com/img/lxtvjiemian.jpg",
+      "logo": "https://iptvindex.com/img/lxtv.png",
+      "desc": "安卓电视 / 平板 / 手机 / 盒子 · 安装即看",
+      "url": "https://iptvindex.lanzn.com/ilV344aulu4f",
+      "badge": "推荐",
+      "cta": "下载 密码6666",
+      "version": "V1.1",
+      "size": "",
+      "links": []
+    },
+    {
+      "id": "i002",
+      "title": "酷9",
+      "cat": "live",
+      "plats": [
+        "tv",
+        "box"
+      ],
+      "cover": "https://iptvindex.com/img/ku9jiemian.png",
+      "logo": "https://iptvindex.com/img/ku9.png",
+      "desc": "需填直播源才能观看，源去接口找",
+      "url": "https://iptvindex.lanzn.com/b00zxnqked",
+      "badge": "",
+      "cta": "下载 密码6666",
+      "version": "V2.2.3.1",
+      "size": "",
+      "links": [
         {
-          "title": "央视网 CCTV 全频道直播",
-          "remark": "央视各频道官网信号",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://tv.cctv.com/live"
+          "t": "使用说明",
+          "u": "https://www.right.com.cn/FORUM/thread-8427797-1-1.html"
         },
         {
-          "title": "北京电视直播",
-          "remark": "北京卫视 / 文艺 / 纪实科教 / 影视 / 财经 / 体育休闲 / i生活 / 新闻 / 卡酷少儿",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://www.btime.com/btv/btvsy_index"
+          "t": "小白上手",
+          "u": "https://www.right.com.cn/forum/forum.php?mod=viewthread&tid=8409021"
         },
         {
-          "title": "BRTV 北京时间直播",
-          "remark": "北京广播电视台多路信号",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://www.btime.com/live"
+          "t": "夸克A",
+          "u": "https://pan.quark.cn/s/d398871f282a"
         },
         {
-          "title": "重庆新闻频道直播",
-          "remark": "重庆广电官网",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://www.cbg.cn/web/list/4918/1.html"
+          "t": "夸克B",
+          "u": "https://pan.quark.cn/s/18ad2dc4c4b2"
         },
         {
-          "title": "深圳卫视直播",
-          "remark": "深圳广电官网",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://www.sztv.com.cn/dianshi.shtml?id=7867"
+          "t": "UC",
+          "u": "https://drive.uc.cn/s/0998c0b0e09d4"
         },
         {
-          "title": "上海看看新闻直播",
-          "remark": "东方卫视 / 新闻综合 / 第一财经 / 五星体育 / 都市 / 哈哈炫动",
-          "tag": "在线直播",
-          "date": "",
-          "url": "http://live.kankanews.com/huikan/"
-        },
-        {
-          "title": "上海第一财经直播",
-          "remark": "第一财经 / 东方财经",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://www.yicai.com/tv/"
-        },
-        {
-          "title": "湖南芒果 TV 直播",
-          "remark": "金鹰卡通 / 经视 / 娱乐 / 电影 / 都市 / 电视剧 / 纪实 / 爱晚",
-          "tag": "在线直播",
-          "date": "",
-          "url": "http://live.mgtv.com/"
-        },
-        {
-          "title": "浙江新蓝网直播",
-          "remark": "浙江卫视 / 钱江都市 / 经济生活 / 教科影视 / 民生休闲 / 新闻 / 少儿 / 国际 / 之江纪录",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://www.cztv.com/liveTV"
-        },
-        {
-          "title": "江苏广电直播",
-          "remark": "江苏卫视 / 城市 / 公共新闻 / 综艺 / 影视",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://live.jstv.com/"
-        },
-        {
-          "title": "江西网络台直播",
-          "remark": "江西卫视 / 都市 / 经济生活 / 影视旅游 / 公共农业 / 少儿 / 新闻 / 移动电视 / 陶瓷",
-          "tag": "在线直播",
-          "date": "",
-          "url": "http://www.jxntv.cn/live/"
-        },
-        {
-          "title": "福建网络台直播",
-          "remark": "福建广电各频道",
-          "tag": "在线直播",
-          "date": "",
-          "url": "http://live.fjtv.net/zhpd/"
-        },
-        {
-          "title": "广东广播电视台直播",
-          "remark": "广东各频道",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://www.gdtv.cn/tvChannelDetail/43"
-        },
-        {
-          "title": "海南网络台直播",
-          "remark": "海南广电各频道",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://www.hnntv.cn/live.html?playType=livePlay"
-        },
-        {
-          "title": "香港无线新闻台",
-          "remark": "TVB 无线新闻 24 小时",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://news.tvb.com/tc/live/83"
-        },
-        {
-          "title": "皮克直播",
-          "remark": "多路新闻资讯直播",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://piko.live/c/news"
-        },
-        {
-          "title": "YouTube 新闻直播",
-          "remark": "需科学上网",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://www.youtube.com/results?search_query=%E6%96%B0%E9%97%BB+%E7%9B%B4%E6%92%AD&sp=EgJAAQ%253D%253D"
-        },
-        {
-          "title": "IPTV 电视直播 ①",
-          "remark": "网络电视直播入口",
-          "tag": "在线直播",
-          "date": "",
-          "url": "http://m.iptv234.com/"
-        },
-        {
-          "title": "IPTV 电视直播 ②",
-          "remark": "网络电视直播入口",
-          "tag": "在线直播",
-          "date": "",
-          "url": "https://iptv345.com/"
-        },
-        {
-          "title": "开心影院",
-          "remark": "免费影视在线看",
-          "tag": "在线点播",
-          "date": "",
-          "url": "https://www.kxyyhd.com/"
-        },
-        {
-          "title": "一万影视",
-          "remark": "多线路点播",
-          "tag": "在线点播",
-          "date": "",
-          "url": "https://tv.910501.xyz/"
-        },
-        {
-          "title": "好好看",
-          "remark": "影视点播站",
-          "tag": "在线点播",
-          "date": "",
-          "url": "https://www.hhkan0.com/"
-        },
-        {
-          "title": "可可影视",
-          "remark": "影视点播站",
-          "tag": "在线点播",
-          "date": "",
-          "url": "https://www.kkys01.com/"
-        },
-        {
-          "title": "虎牙轮播频道",
-          "remark": "虎牙影视轮播",
-          "tag": "在线点播",
-          "date": "",
-          "url": "https://www.huya.com/g/2135"
-        },
-        {
-          "title": "LIBVIO",
-          "remark": "影视点播站",
-          "tag": "在线点播",
-          "date": "",
-          "url": "https://www.libvio.app/"
-        },
-        {
-          "title": "看片狂人",
-          "remark": "网盘分享型片单",
-          "tag": "在线点播",
-          "date": "",
-          "url": "https://sway.cloud.microsoft/I7shpE33Fu3XIxb6?ref=Link"
-        },
-        {
-          "title": "观影",
-          "remark": "需注册",
-          "tag": "在线点播",
-          "date": "",
-          "url": "https://www.gyg.la/"
-        },
-        {
-          "title": "HDmoli",
-          "remark": "影视点播站",
-          "tag": "在线点播",
-          "date": "",
-          "url": "https://www.hdmoli.pro/"
-        },
-        {
-          "title": "火车太堵",
-          "remark": "影视点播站",
-          "tag": "在线点播",
-          "date": "",
-          "url": "https://www.tdgo.shop/"
-        },
-        {
-          "title": "厂长资源",
-          "remark": "影视资源站",
-          "tag": "在线点播",
-          "date": "",
-          "url": "https://cz01.tv/"
-        },
-        {
-          "title": "麦田影院",
-          "remark": "影视点播站",
-          "tag": "在线点播",
-          "date": "",
-          "url": "https://mtyy.tv/"
+          "t": "蓝奏 密123456",
+          "u": "https://wfy.lanzout.com/b0izqfjwb"
         }
       ]
     },
     {
-      "id": "other",
-      "label": "其他",
-      "kicker": "MORE",
-      "type": "text",
-      "desc": "群组、采集站、网盘搜索、榜单与国际应用。",
-      "items": [
+      "id": "i003",
+      "title": "影视仓 TV 版",
+      "cat": "vod",
+      "plats": [
+        "tv",
+        "box"
+      ],
+      "cover": "",
+      "logo": "",
+      "desc": "安卓电视 / 盒子 · 需填接口",
+      "url": "https://iptvindex.lanzn.com/b00zxnqked",
+      "badge": "推荐",
+      "cta": "下载 密码6666",
+      "version": "6.2.9",
+      "size": "",
+      "links": [
         {
-          "title": "4K 影视屋",
-          "remark": "Telegram 频道",
-          "tag": "电报群",
-          "date": "",
-          "url": "https://t.me/dianying4K"
+          "t": "使用说明",
+          "u": "https://app.iyouhun.com/help/detail-2.html"
         },
         {
-          "title": "阿里云盘",
-          "remark": "Telegram 分享频道",
-          "tag": "电报群",
-          "date": "",
-          "url": "https://t.me/shareAliyun"
+          "t": "夸克",
+          "u": "https://pan.quark.cn/s/5b22c647669d"
         },
         {
-          "title": "阿里云盘资源",
-          "remark": "Telegram 资源频道",
-          "tag": "电报群",
-          "date": "",
-          "url": "https://t.me/zaihuayun"
+          "t": "夸克×",
+          "u": "https://pan.quark.cn/s/61d324167c07"
         },
         {
-          "title": "茅台资源",
-          "remark": "采集站",
-          "tag": "采集站",
-          "date": "",
-          "url": "http://mtzy.me/"
+          "t": "百度 密a6g7",
+          "u": "https://pan.baidu.com/s/11RcWwauUQiWt_Ids_zs5Qw?pwd=a6g7"
         },
         {
-          "title": "金鹰资源",
-          "remark": "采集站",
-          "tag": "采集站",
-          "date": "",
-          "url": "https://jinyingzy.com/"
-        },
-        {
-          "title": "360 资源",
-          "remark": "采集站",
-          "tag": "采集站",
-          "date": "",
-          "url": "https://360zy.com/"
-        },
-        {
-          "title": "极速资源",
-          "remark": "采集站",
-          "tag": "采集站",
-          "date": "",
-          "url": "http://www.jisuzy.com/"
-        },
-        {
-          "title": "红牛资源",
-          "remark": "采集站",
-          "tag": "采集站",
-          "date": "",
-          "url": "https://hongniuziyuan.com/"
-        },
-        {
-          "title": "无尽资源",
-          "remark": "采集站",
-          "tag": "采集站",
-          "date": "",
-          "url": "https://www.wujinzy.com/"
-        },
-        {
-          "title": "SeedHub",
-          "remark": "影视种子聚合",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://www.seedhub.cc/"
-        },
-        {
-          "title": "Grab4K",
-          "remark": "4K 影视网盘",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://grab4k.com/"
-        },
-        {
-          "title": "PanSou 盘搜",
-          "remark": "网盘搜索",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://so.252035.xyz/"
-        },
-        {
-          "title": "云盘 4K",
-          "remark": "4K 资源网盘",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://www.codelicence.cn/"
-        },
-        {
-          "title": "秒搜",
-          "remark": "网盘搜索",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://miaosou.fun/"
-        },
-        {
-          "title": "易搜",
-          "remark": "网盘搜索",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://yiso.eu.org/"
-        },
-        {
-          "title": "千帆搜索",
-          "remark": "网盘搜索",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://pan.qianfan.app/"
-        },
-        {
-          "title": "SOSO 云盘",
-          "remark": "网盘搜索",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://www.sosoyunpan.com/"
-        },
-        {
-          "title": "大圣盘",
-          "remark": "网盘搜索",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://www.dashengpan.com/"
-        },
-        {
-          "title": "飞猪盘",
-          "remark": "网盘搜索",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://www.feizhupan.com/"
-        },
-        {
-          "title": "盘搜联盟",
-          "remark": "网盘搜索",
-          "tag": "网盘",
-          "date": "",
-          "url": "http://www.de56.com/"
-        },
-        {
-          "title": "猫狸盘搜",
-          "remark": "阿里云盘搜索",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://www.alipansou.com/"
-        },
-        {
-          "title": "搜BaiDu盘",
-          "remark": "仅搜百度盘",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://www.sobaidupan.com/"
-        },
-        {
-          "title": "V 盘搜",
-          "remark": "仅搜百度盘",
-          "tag": "网盘",
-          "date": "",
-          "url": "http://www.vpansou.com/"
-        },
-        {
-          "title": "超能搜",
-          "remark": "网盘聚合搜索",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://www.chaonengsou.com/"
-        },
-        {
-          "title": "淘花场",
-          "remark": "网盘聚合搜索",
-          "tag": "网盘",
-          "date": "",
-          "url": "https://www.taohuachang.com/"
-        },
-        {
-          "title": "影猫",
-          "remark": "有趣的灵魂 + 丰富的标签",
-          "tag": "不知看啥",
-          "date": "",
-          "url": "https://www.mvcat.com/"
-        },
-        {
-          "title": "猫眼专业版 · 热度榜",
-          "remark": "电影票房 / 网播热度 / 电视收视",
-          "tag": "不知看啥",
-          "date": "",
-          "url": "https://piaofang.maoyan.com/dashboard/web-heat"
-        },
-        {
-          "title": "TMDB",
-          "remark": "影视数据库",
-          "tag": "不知看啥",
-          "date": "",
-          "url": "https://www.themoviedb.org/"
-        },
-        {
-          "title": "IMDB",
-          "remark": "影视数据库",
-          "tag": "不知看啥",
-          "date": "",
-          "url": "https://www.imdb.com/"
-        },
-        {
-          "title": "灯塔",
-          "remark": "微博发布 · 票房数据",
-          "tag": "不知看啥",
-          "date": "",
-          "url": "https://weibo.com/u/6858267513"
-        },
-        {
-          "title": "德塔文",
-          "remark": "微博发布 · 剧集景气",
-          "tag": "不知看啥",
-          "date": "",
-          "url": "https://weibo.com/u/1104220301"
-        },
-        {
-          "title": "Vlinkage",
-          "remark": "微博发布 · 网播指数",
-          "tag": "不知看啥",
-          "date": "",
-          "url": "https://weibo.com/vlink"
-        },
-        {
-          "title": "小盒子工具箱",
-          "remark": "电视盒子工具合集",
-          "tag": "大佬合集",
-          "date": "",
-          "url": "https://xhztv.pro/"
-        },
-        {
-          "title": "优质电视盒子应用分享",
-          "remark": "TVAPP 分享站",
-          "tag": "大佬合集",
-          "date": "",
-          "url": "https://app.iyouhun.com/"
-        },
-        {
-          "title": "优质电视盒子应用 · GitHub",
-          "remark": "TVAPP 仓库",
-          "tag": "大佬合集",
-          "date": "",
-          "url": "https://github.com/youhunwl/TVAPP"
-        },
-        {
-          "title": "太阳云盘",
-          "remark": "个人云盘分享",
-          "tag": "大佬合集",
-          "date": "",
-          "url": "https://pan.teyonds.com/"
-        },
-        {
-          "title": "盒子地窖",
-          "remark": "盒子资源站",
-          "tag": "大佬合集",
-          "date": "",
-          "url": "http://www.wmsio.cn/"
-        },
-        {
-          "title": "小白的私藏分享",
-          "remark": "资源导航",
-          "tag": "大佬合集",
-          "date": "",
-          "url": "https://link3.cc/690479666"
-        },
-        {
-          "title": "423Down",
-          "remark": "软件分享 · 蓝奏",
-          "tag": "大佬合集",
-          "date": "",
-          "url": "https://423down.lanzouo.com/b0f1944aj"
-        },
-        {
-          "title": "烈火手机",
-          "remark": "软件合集 · 密码 a08l",
-          "tag": "大佬合集",
-          "date": "",
-          "url": "https://www.lanzoui.com/b481564/"
-        },
-        {
-          "title": "Brave 浏览器",
-          "remark": "官网下载",
-          "tag": "国际APP",
-          "date": "",
-          "url": "https://www.brave.com/zh/download/"
-        },
-        {
-          "title": "Brave 浏览器 · GitHub",
-          "remark": "开源仓库",
-          "tag": "国际APP",
-          "date": "",
-          "url": "https://github.com/brave/brave-browser"
-        },
-        {
-          "title": "Brave 浏览器 · Google Play",
-          "remark": "商店页",
-          "tag": "国际APP",
-          "date": "",
-          "url": "https://play.google.com/store/apps/details?id=com.brave.browser&hl=zh"
-        },
-        {
-          "title": "NewPipe",
-          "remark": "官网下载",
-          "tag": "国际APP",
-          "date": "",
-          "url": "https://newpipe.net/"
-        },
-        {
-          "title": "NewPipe · GitHub",
-          "remark": "开源仓库",
-          "tag": "国际APP",
-          "date": "",
-          "url": "https://github.com/TeamNewPipe/NewPipe"
-        },
-        {
-          "title": "Youtube Vanced Official",
-          "remark": "APK 下载",
-          "tag": "国际APP",
-          "date": "",
-          "url": "https://apkfab.com/zh/vanced-official-block-all-ads-for-tube-vanced/com.biomes.vanced"
-        },
-        {
-          "title": "YouTube ReVanced APK",
-          "remark": "APK 下载",
-          "tag": "国际APP",
-          "date": "",
-          "url": "https://liteapks.com/youtube-revanced.html"
+          "t": "UC",
+          "u": "https://drive.uc.cn/s/b437317346a14"
         }
       ]
+    },
+    {
+      "id": "i004",
+      "title": "影视仓 手机平板版",
+      "cat": "vod",
+      "plats": [
+        "pad",
+        "phone"
+      ],
+      "cover": "",
+      "logo": "",
+      "desc": "安卓平板 / 手机 · 需填接口",
+      "url": "https://iptvindex.lanzn.com/iAX7z4inftmh",
+      "badge": "",
+      "cta": "下载 密码6666",
+      "version": "3.3.9",
+      "size": "",
+      "links": []
+    },
+    {
+      "id": "i005",
+      "title": "青听音乐",
+      "cat": "music",
+      "plats": [
+        "pad",
+        "phone"
+      ],
+      "cover": "",
+      "logo": "",
+      "desc": "安卓平板 / 手机 · 需填音源",
+      "url": "https://iptvindex.lanzn.com/icXVq3ej8c2j",
+      "badge": "",
+      "cta": "下载 密码6666",
+      "version": "",
+      "size": "",
+      "links": [
+        {
+          "t": "Github",
+          "u": "https://github.com/kejichangqing/QingMusic"
+        },
+        {
+          "t": "更多音源",
+          "u": "https://awaw.cc/post/lx-music-source"
+        }
+      ]
+    },
+    {
+      "id": "i006",
+      "title": "洛雪音乐",
+      "cat": "music",
+      "plats": [
+        "pad",
+        "phone"
+      ],
+      "cover": "",
+      "logo": "",
+      "desc": "安卓平板 / 手机 · 需填音源",
+      "url": "https://iptvindex.lanzn.com/ihfio3ej8bri",
+      "badge": "",
+      "cta": "下载 密码6666",
+      "version": "",
+      "size": "",
+      "links": [
+        {
+          "t": "Github",
+          "u": "https://github.com/pdone/lx-music-source"
+        },
+        {
+          "t": "音源1",
+          "u": "https://awaw.cc/post/lx-music-source"
+        },
+        {
+          "t": "音源2",
+          "u": "https://github.com/Macrohard0001/lx-ikun-music-sources"
+        },
+        {
+          "t": "iKun Music",
+          "u": "https://github.com/ikunshare/ikun-music-desktop/releases"
+        }
+      ]
+    },
+    {
+      "id": "i007",
+      "title": "酷我音乐 VIP 畅享版",
+      "cat": "music",
+      "plats": [
+        "pad",
+        "phone"
+      ],
+      "cover": "",
+      "logo": "",
+      "desc": "含酷狗音乐概念版（自动领 VIP）",
+      "url": "https://pan.quark.cn/s/a228fc0a940a",
+      "badge": "",
+      "cta": "下载",
+      "version": "",
+      "size": "",
+      "links": []
+    },
+    {
+      "id": "i008",
+      "title": "HellYell 电台",
+      "cat": "music",
+      "plats": [
+        "online"
+      ],
+      "cover": "",
+      "logo": "",
+      "desc": "无需安装，浏览器直达 · 让美好发声",
+      "url": "https://radio.hellyell.com/",
+      "badge": "在线",
+      "cta": "访问",
+      "version": "",
+      "size": "",
+      "links": [],
+      "form": "card"
+    },
+    {
+      "id": "i009",
+      "title": "GD 音乐台",
+      "cat": "music",
+      "plats": [
+        "online"
+      ],
+      "cover": "",
+      "logo": "",
+      "desc": "在线音乐平台",
+      "url": "https://music.gdstudio.org/",
+      "badge": "在线",
+      "cta": "访问",
+      "version": "",
+      "size": "",
+      "links": [],
+      "form": "card"
+    },
+    {
+      "id": "i010",
+      "title": "HRTV 代理源",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://hrtv.118138.xyz/tv_proxy.m3u",
+      "remark": "m3u",
+      "tag": "直链"
+    },
+    {
+      "id": "i011",
+      "title": "影视资源 txt",
+      "cat": "vod",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt",
+      "remark": "txt",
+      "tag": "直链"
+    },
+    {
+      "id": "i012",
+      "title": "饭太硬 tv",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "http://www.饭太硬.cc/tv",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i013",
+      "title": "肥猫 tv",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "http://肥猫.net/tv",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i014",
+      "title": "游轮轮播",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/yylunbo.m3u",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i015",
+      "title": "B 站直播",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/bililive.m3u",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i016",
+      "title": "虎牙一起看",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/huyayqk.m3u",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i017",
+      "title": "斗鱼一起看",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/douyuyqk.m3u",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i018",
+      "title": "YueChan Live 全球",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/Global.m3u",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i019",
+      "title": "咪咕视频接口",
+      "cat": "vod",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
+      "remark": "",
+      "tag": "接口"
+    },
+    {
+      "id": "i020",
+      "title": "mytv iptv-api 结果",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://gitee.com/mytv-android/iptv-api/raw/master/output/result.m3u",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i021",
+      "title": "Guovin iptv-api（txt）",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i022",
+      "title": "Guovin iptv-api（m3u）",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i023",
+      "title": "饭太硬 txt",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://d.h6room.com/frjzb.txt",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i024",
+      "title": "博讯 TV",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "http://bxtv.3a.ink/live.m3u",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i025",
+      "title": "直播电视 iptv4",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://live.zbds.org/tv/iptv4.txt",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i026",
+      "title": "范明明 IPv6",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i027",
+      "title": "cai23511 源 ①",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/cai23511/yex/master/TVlist/20210808384.m3u",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i028",
+      "title": "cai23511 源 ②",
+      "cat": "live",
+      "plats": [
+        "api"
+      ],
+      "form": "code",
+      "value": "https://gh-proxy.com/https://raw.githubusercontent.com/cai23511/yex/master/TVlist/20210808226.m3u",
+      "remark": "",
+      "tag": "直链"
+    },
+    {
+      "id": "i029",
+      "title": "央视网 CCTV 全频道直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "央视各频道官网信号",
+      "url": "https://tv.cctv.com/live",
+      "tag": ""
+    },
+    {
+      "id": "i030",
+      "title": "北京电视直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "北京卫视 / 文艺 / 纪实科教 / 影视 / 财经 / 体育休闲 / i生活 / 新闻 / 卡酷少儿",
+      "url": "https://www.btime.com/btv/btvsy_index",
+      "tag": ""
+    },
+    {
+      "id": "i031",
+      "title": "BRTV 北京时间直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "北京广播电视台多路信号",
+      "url": "https://www.btime.com/live",
+      "tag": ""
+    },
+    {
+      "id": "i032",
+      "title": "重庆新闻频道直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "重庆广电官网",
+      "url": "https://www.cbg.cn/web/list/4918/1.html",
+      "tag": ""
+    },
+    {
+      "id": "i033",
+      "title": "深圳卫视直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "深圳广电官网",
+      "url": "https://www.sztv.com.cn/dianshi.shtml?id=7867",
+      "tag": ""
+    },
+    {
+      "id": "i034",
+      "title": "上海看看新闻直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "东方卫视 / 新闻综合 / 第一财经 / 五星体育 / 都市 / 哈哈炫动",
+      "url": "http://live.kankanews.com/huikan/",
+      "tag": ""
+    },
+    {
+      "id": "i035",
+      "title": "上海第一财经直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "第一财经 / 东方财经",
+      "url": "https://www.yicai.com/tv/",
+      "tag": ""
+    },
+    {
+      "id": "i036",
+      "title": "湖南芒果 TV 直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "金鹰卡通 / 经视 / 娱乐 / 电影 / 都市 / 电视剧 / 纪实 / 爱晚",
+      "url": "http://live.mgtv.com/",
+      "tag": ""
+    },
+    {
+      "id": "i037",
+      "title": "浙江新蓝网直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "浙江卫视 / 钱江都市 / 经济生活 / 教科影视 / 民生休闲 / 新闻 / 少儿 / 国际 / 之江纪录",
+      "url": "https://www.cztv.com/liveTV",
+      "tag": ""
+    },
+    {
+      "id": "i038",
+      "title": "江苏广电直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "江苏卫视 / 城市 / 公共新闻 / 综艺 / 影视",
+      "url": "https://live.jstv.com/",
+      "tag": ""
+    },
+    {
+      "id": "i039",
+      "title": "江西网络台直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "江西卫视 / 都市 / 经济生活 / 影视旅游 / 公共农业 / 少儿 / 新闻 / 移动电视 / 陶瓷",
+      "url": "http://www.jxntv.cn/live/",
+      "tag": ""
+    },
+    {
+      "id": "i040",
+      "title": "福建网络台直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "福建广电各频道",
+      "url": "http://live.fjtv.net/zhpd/",
+      "tag": ""
+    },
+    {
+      "id": "i041",
+      "title": "广东广播电视台直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "广东各频道",
+      "url": "https://www.gdtv.cn/tvChannelDetail/43",
+      "tag": ""
+    },
+    {
+      "id": "i042",
+      "title": "海南网络台直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "海南广电各频道",
+      "url": "https://www.hnntv.cn/live.html?playType=livePlay",
+      "tag": ""
+    },
+    {
+      "id": "i043",
+      "title": "香港无线新闻台",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "TVB 无线新闻 24 小时",
+      "url": "https://news.tvb.com/tc/live/83",
+      "tag": ""
+    },
+    {
+      "id": "i044",
+      "title": "皮克直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "多路新闻资讯直播",
+      "url": "https://piko.live/c/news",
+      "tag": ""
+    },
+    {
+      "id": "i045",
+      "title": "YouTube 新闻直播",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "需科学上网",
+      "url": "https://www.youtube.com/results?search_query=%E6%96%B0%E9%97%BB+%E7%9B%B4%E6%92%AD&sp=EgJAAQ%253D%253D",
+      "tag": ""
+    },
+    {
+      "id": "i046",
+      "title": "IPTV 电视直播 ①",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网络电视直播入口",
+      "url": "http://m.iptv234.com/",
+      "tag": ""
+    },
+    {
+      "id": "i047",
+      "title": "IPTV 电视直播 ②",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网络电视直播入口",
+      "url": "https://iptv345.com/",
+      "tag": ""
+    },
+    {
+      "id": "i048",
+      "title": "开心影院",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "免费影视在线看",
+      "url": "https://www.kxyyhd.com/",
+      "tag": ""
+    },
+    {
+      "id": "i049",
+      "title": "一万影视",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "多线路点播",
+      "url": "https://tv.910501.xyz/",
+      "tag": ""
+    },
+    {
+      "id": "i050",
+      "title": "好好看",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "影视点播站",
+      "url": "https://www.hhkan0.com/",
+      "tag": ""
+    },
+    {
+      "id": "i051",
+      "title": "可可影视",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "影视点播站",
+      "url": "https://www.kkys01.com/",
+      "tag": ""
+    },
+    {
+      "id": "i052",
+      "title": "虎牙轮播频道",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "虎牙影视轮播",
+      "url": "https://www.huya.com/g/2135",
+      "tag": ""
+    },
+    {
+      "id": "i053",
+      "title": "LIBVIO",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "影视点播站",
+      "url": "https://www.libvio.app/",
+      "tag": ""
+    },
+    {
+      "id": "i054",
+      "title": "看片狂人",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网盘分享型片单",
+      "url": "https://sway.cloud.microsoft/I7shpE33Fu3XIxb6?ref=Link",
+      "tag": ""
+    },
+    {
+      "id": "i055",
+      "title": "观影",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "需注册",
+      "url": "https://www.gyg.la/",
+      "tag": ""
+    },
+    {
+      "id": "i056",
+      "title": "HDmoli",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "影视点播站",
+      "url": "https://www.hdmoli.pro/",
+      "tag": ""
+    },
+    {
+      "id": "i057",
+      "title": "火车太堵",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "影视点播站",
+      "url": "https://www.tdgo.shop/",
+      "tag": ""
+    },
+    {
+      "id": "i058",
+      "title": "厂长资源",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "影视资源站",
+      "url": "https://cz01.tv/",
+      "tag": ""
+    },
+    {
+      "id": "i059",
+      "title": "麦田影院",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "影视点播站",
+      "url": "https://mtyy.tv/",
+      "tag": ""
+    },
+    {
+      "id": "i060",
+      "title": "艾先生 直播源",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "大佬分享 · 常用直播源合集",
+      "url": "https://www.aixiansheng.top/live.html",
+      "tag": "直播源"
+    },
+    {
+      "id": "i061",
+      "title": "lubin776 直播源",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "大佬分享",
+      "url": "https://0.12yue.de5.net/",
+      "tag": "直播源"
+    },
+    {
+      "id": "i062",
+      "title": "范明明 live",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "GitHub 直播源仓库",
+      "url": "https://github.com/fanmingming/live",
+      "tag": "直播源"
+    },
+    {
+      "id": "i063",
+      "title": "IPTV-ORG",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "全球公开直播源总库",
+      "url": "https://github.com/iptv-org/iptv",
+      "tag": "直播源"
+    },
+    {
+      "id": "i064",
+      "title": "1888 网",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "影视直播源",
+      "url": "https://www.yibababa.com/vod/",
+      "tag": "直播源"
+    },
+    {
+      "id": "i065",
+      "title": "iptv-sources",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "自动更新的直播源集合",
+      "url": "https://m3u.ibert.me/",
+      "tag": "直播源"
+    },
+    {
+      "id": "i066",
+      "title": "YanG-1989",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "直播源聚合站",
+      "url": "https://yang-1989.eu.org/",
+      "tag": "直播源"
+    },
+    {
+      "id": "i067",
+      "title": "全球优质 IPTV 直播源搜索",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "按国家 / 语言筛选",
+      "url": "https://iptvs.hacks.tools/",
+      "tag": "直播源"
+    },
+    {
+      "id": "i068",
+      "title": "IPTV 神器 Pro",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "直播源检索",
+      "url": "https://iptv.cqshushu.com/",
+      "tag": "直播源"
+    },
+    {
+      "id": "i069",
+      "title": "IPTV Link Search",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "按频道名搜源",
+      "url": "https://www.foodieguide.com/iptvsearch/",
+      "tag": "直播源"
+    },
+    {
+      "id": "i070",
+      "title": "IPTV 频道搜索",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "多语言频道检索",
+      "url": "https://iptv-search.com/",
+      "tag": "直播源"
+    },
+    {
+      "id": "i071",
+      "title": "电视直播源搜索引擎",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "tonkiang 源搜索",
+      "url": "https://tonkiang.us/",
+      "tag": "直播源"
+    },
+    {
+      "id": "i072",
+      "title": "Streamtest",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "直播源可用性测速",
+      "url": "https://streamtest.in/logs",
+      "tag": "直播源"
+    },
+    {
+      "id": "i073",
+      "title": "恩山无线论坛 · IPTV 版块",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "玩家源与教程",
+      "url": "https://www.right.com.cn/forum/forum-182-1.html",
+      "tag": "直播源"
+    },
+    {
+      "id": "i074",
+      "title": "狸云直播源社区",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "社区维护的源",
+      "url": "https://lysvc.cc/",
+      "tag": "直播源"
+    },
+    {
+      "id": "i075",
+      "title": "iptv365",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "直播源目录",
+      "url": "https://iptv365.org/",
+      "tag": "直播源"
+    },
+    {
+      "id": "i076",
+      "title": "Crestekk EPG",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "节目单订阅",
+      "url": "https://tv.mxdyeah.top/epgphp/epgphp.html",
+      "tag": "EPG源"
+    },
+    {
+      "id": "i077",
+      "title": "taksssss 镜像",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "Gitee 节目单镜像",
+      "url": "https://gitee.com/taksssss/tv",
+      "tag": "EPG源"
+    },
+    {
+      "id": "i078",
+      "title": "EPG.PW",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "多国节目单",
+      "url": "https://epg.pw/xmltv.html?lang=zh-hant",
+      "tag": "EPG源"
+    },
+    {
+      "id": "i079",
+      "title": "ERW.CC EPG",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "节目单站",
+      "url": "https://e.erw.cc/",
+      "tag": "EPG源"
+    },
+    {
+      "id": "i080",
+      "title": "136605 EPG",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "节目单订阅",
+      "url": "https://epg.136605.xyz/",
+      "tag": "EPG源"
+    },
+    {
+      "id": "i081",
+      "title": "112114 EPG",
+      "cat": "live",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "DIYP 节目单",
+      "url": "https://diyp.112114.xyz/",
+      "tag": "EPG源"
+    },
+    {
+      "id": "i082",
+      "title": "艾先生 接口",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "TVBox 接口合集",
+      "url": "https://www.aixiansheng.top/api.html",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i083",
+      "title": "lubin776 接口",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "接口站",
+      "url": "https://0.12yue.de5.net/",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i084",
+      "title": "lubin776/tvbox-api-backup",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "GitHub 接口备份",
+      "url": "https://github.com/lubin776/tvbox-api-backup",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i085",
+      "title": "电视喵",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "接口站",
+      "url": "https://tv.dqtx.cc/",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i086",
+      "title": "fish2018",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "CNB 接口仓库",
+      "url": "https://cnb.cool/fish2018",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i087",
+      "title": "Catvod",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "接口与解析",
+      "url": "https://www.catvod.com/",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i088",
+      "title": "FongMi",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "接口站",
+      "url": "https://dao.fongmi.eu.org/",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i089",
+      "title": "饭太硬",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "接口站",
+      "url": "https://www.xn--sss604efuw.com/",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i090",
+      "title": "王二小放牛娃",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "接口站",
+      "url": "https://www.xn--4kq62z5rby2qupq9ub.top/",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i091",
+      "title": "欧歌 tvAPI",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "接口站",
+      "url": "https://tv.nxog.top/",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i092",
+      "title": "qist/tvbox",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "GitHub 接口仓库",
+      "url": "https://github.com/qist/tvbox",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i093",
+      "title": "TVbox-interface",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "GitHub 接口仓库",
+      "url": "https://github.com/dlgt7/TVbox-interface",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i094",
+      "title": "LR 接口",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "接口站",
+      "url": "https://yuanzl77.github.io/",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i095",
+      "title": "TVBOX 接口地址编辑器",
+      "cat": "vod",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "在线编辑接口",
+      "url": "https://www.tvbox.fit/",
+      "tag": "点播接口"
+    },
+    {
+      "id": "i096",
+      "title": "4K 影视屋",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "Telegram 频道",
+      "url": "https://t.me/dianying4K",
+      "tag": "电报群"
+    },
+    {
+      "id": "i097",
+      "title": "阿里云盘",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "Telegram 分享频道",
+      "url": "https://t.me/shareAliyun",
+      "tag": "电报群"
+    },
+    {
+      "id": "i098",
+      "title": "阿里云盘资源",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "Telegram 资源频道",
+      "url": "https://t.me/zaihuayun",
+      "tag": "电报群"
+    },
+    {
+      "id": "i099",
+      "title": "茅台资源",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "采集站",
+      "url": "http://mtzy.me/",
+      "tag": "采集站"
+    },
+    {
+      "id": "i100",
+      "title": "金鹰资源",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "采集站",
+      "url": "https://jinyingzy.com/",
+      "tag": "采集站"
+    },
+    {
+      "id": "i101",
+      "title": "360 资源",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "采集站",
+      "url": "https://360zy.com/",
+      "tag": "采集站"
+    },
+    {
+      "id": "i102",
+      "title": "极速资源",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "采集站",
+      "url": "http://www.jisuzy.com/",
+      "tag": "采集站"
+    },
+    {
+      "id": "i103",
+      "title": "红牛资源",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "采集站",
+      "url": "https://hongniuziyuan.com/",
+      "tag": "采集站"
+    },
+    {
+      "id": "i104",
+      "title": "无尽资源",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "采集站",
+      "url": "https://www.wujinzy.com/",
+      "tag": "采集站"
+    },
+    {
+      "id": "i105",
+      "title": "SeedHub",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "影视种子聚合",
+      "url": "https://www.seedhub.cc/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i106",
+      "title": "Grab4K",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "4K 影视网盘",
+      "url": "https://grab4k.com/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i107",
+      "title": "PanSou 盘搜",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网盘搜索",
+      "url": "https://so.252035.xyz/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i108",
+      "title": "云盘 4K",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "4K 资源网盘",
+      "url": "https://www.codelicence.cn/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i109",
+      "title": "秒搜",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网盘搜索",
+      "url": "https://miaosou.fun/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i110",
+      "title": "易搜",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网盘搜索",
+      "url": "https://yiso.eu.org/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i111",
+      "title": "千帆搜索",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网盘搜索",
+      "url": "https://pan.qianfan.app/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i112",
+      "title": "SOSO 云盘",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网盘搜索",
+      "url": "https://www.sosoyunpan.com/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i113",
+      "title": "大圣盘",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网盘搜索",
+      "url": "https://www.dashengpan.com/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i114",
+      "title": "飞猪盘",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网盘搜索",
+      "url": "https://www.feizhupan.com/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i115",
+      "title": "盘搜联盟",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网盘搜索",
+      "url": "http://www.de56.com/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i116",
+      "title": "猫狸盘搜",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "阿里云盘搜索",
+      "url": "https://www.alipansou.com/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i117",
+      "title": "搜BaiDu盘",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "仅搜百度盘",
+      "url": "https://www.sobaidupan.com/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i118",
+      "title": "V 盘搜",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "仅搜百度盘",
+      "url": "http://www.vpansou.com/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i119",
+      "title": "超能搜",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网盘聚合搜索",
+      "url": "https://www.chaonengsou.com/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i120",
+      "title": "淘花场",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "网盘聚合搜索",
+      "url": "https://www.taohuachang.com/",
+      "tag": "网盘"
+    },
+    {
+      "id": "i121",
+      "title": "影猫",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "有趣的灵魂 + 丰富的标签",
+      "url": "https://www.mvcat.com/",
+      "tag": "不知看啥"
+    },
+    {
+      "id": "i122",
+      "title": "猫眼专业版 · 热度榜",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "电影票房 / 网播热度 / 电视收视",
+      "url": "https://piaofang.maoyan.com/dashboard/web-heat",
+      "tag": "不知看啥"
+    },
+    {
+      "id": "i123",
+      "title": "TMDB",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "影视数据库",
+      "url": "https://www.themoviedb.org/",
+      "tag": "不知看啥"
+    },
+    {
+      "id": "i124",
+      "title": "IMDB",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "影视数据库",
+      "url": "https://www.imdb.com/",
+      "tag": "不知看啥"
+    },
+    {
+      "id": "i125",
+      "title": "灯塔",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "微博发布 · 票房数据",
+      "url": "https://weibo.com/u/6858267513",
+      "tag": "不知看啥"
+    },
+    {
+      "id": "i126",
+      "title": "德塔文",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "微博发布 · 剧集景气",
+      "url": "https://weibo.com/u/1104220301",
+      "tag": "不知看啥"
+    },
+    {
+      "id": "i127",
+      "title": "Vlinkage",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "微博发布 · 网播指数",
+      "url": "https://weibo.com/vlink",
+      "tag": "不知看啥"
+    },
+    {
+      "id": "i128",
+      "title": "小盒子工具箱",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "电视盒子工具合集",
+      "url": "https://xhztv.pro/",
+      "tag": "大佬合集"
+    },
+    {
+      "id": "i129",
+      "title": "优质电视盒子应用分享",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "TVAPP 分享站",
+      "url": "https://app.iyouhun.com/",
+      "tag": "大佬合集"
+    },
+    {
+      "id": "i130",
+      "title": "优质电视盒子应用 · GitHub",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "TVAPP 仓库",
+      "url": "https://github.com/youhunwl/TVAPP",
+      "tag": "大佬合集"
+    },
+    {
+      "id": "i131",
+      "title": "太阳云盘",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "个人云盘分享",
+      "url": "https://pan.teyonds.com/",
+      "tag": "大佬合集"
+    },
+    {
+      "id": "i132",
+      "title": "盒子地窖",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "盒子资源站",
+      "url": "http://www.wmsio.cn/",
+      "tag": "大佬合集"
+    },
+    {
+      "id": "i133",
+      "title": "小白的私藏分享",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "资源导航",
+      "url": "https://link3.cc/690479666",
+      "tag": "大佬合集"
+    },
+    {
+      "id": "i134",
+      "title": "423Down",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "软件分享 · 蓝奏",
+      "url": "https://423down.lanzouo.com/b0f1944aj",
+      "tag": "大佬合集"
+    },
+    {
+      "id": "i135",
+      "title": "烈火手机",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "软件合集 · 密码 a08l",
+      "url": "https://www.lanzoui.com/b481564/",
+      "tag": "大佬合集"
+    },
+    {
+      "id": "i136",
+      "title": "Brave 浏览器",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "官网下载",
+      "url": "https://www.brave.com/zh/download/",
+      "tag": "国际APP"
+    },
+    {
+      "id": "i137",
+      "title": "Brave 浏览器 · GitHub",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "开源仓库",
+      "url": "https://github.com/brave/brave-browser",
+      "tag": "国际APP"
+    },
+    {
+      "id": "i138",
+      "title": "Brave 浏览器 · Google Play",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "商店页",
+      "url": "https://play.google.com/store/apps/details?id=com.brave.browser&hl=zh",
+      "tag": "国际APP"
+    },
+    {
+      "id": "i139",
+      "title": "NewPipe",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "官网下载",
+      "url": "https://newpipe.net/",
+      "tag": "国际APP"
+    },
+    {
+      "id": "i140",
+      "title": "NewPipe · GitHub",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "开源仓库",
+      "url": "https://github.com/TeamNewPipe/NewPipe",
+      "tag": "国际APP"
+    },
+    {
+      "id": "i141",
+      "title": "Youtube Vanced Official",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "APK 下载",
+      "url": "https://apkfab.com/zh/vanced-official-block-all-ads-for-tube-vanced/com.biomes.vanced",
+      "tag": "国际APP"
+    },
+    {
+      "id": "i142",
+      "title": "YouTube ReVanced APK",
+      "cat": "other",
+      "plats": [
+        "online"
+      ],
+      "form": "text",
+      "desc": "APK 下载",
+      "url": "https://liteapks.com/youtube-revanced.html",
+      "tag": "国际APP"
     }
   ]
 }
