@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-27T16:51:01.733Z",
+      "updated": "2026-12-27T17:38:18.855Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -171,6 +171,64 @@
     }
   ],
   "items": [
+    {
+      "id": "imy64sn73inh",
+      "sec": "dalao",
+      "title": "牛虎",
+      "cats": [],
+      "plats": [],
+      "desc": "全网汇聚 2,000+ 候选接口，经并发切片测活与 10 项 Gatekeeper 硬门禁 自动剔除死链与失效源，每天早晚自动巡检更新。",
+      "url": "https://github.com/niubihu1/tvbox",
+      "tag": ""
+    },
+    {
+      "id": "imy64ofp70bp",
+      "sec": "api",
+      "title": "独立电视直播",
+      "cats": [
+        "live"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt",
+      "remark": "",
+      "cat": "live"
+    },
+    {
+      "id": "imy64nu6fnph",
+      "sec": "api",
+      "title": "主流大仓天梯",
+      "cats": [
+        "vod"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/自用仓库.txt",
+      "remark": "",
+      "cat": "vod"
+    },
+    {
+      "id": "imy64ngmlk9z",
+      "sec": "api",
+      "title": "精选多仓聚合",
+      "cats": [
+        "vod"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/tv8.json",
+      "remark": "",
+      "cat": "vod"
+    },
+    {
+      "id": "imy64m76s6a9",
+      "sec": "api",
+      "title": "牛虎",
+      "cats": [
+        "vod"
+      ],
+      "plats": [],
+      "value": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
+      "remark": "",
+      "cat": "vod"
+    },
     {
       "id": "imy5r8isfimc",
       "sec": "online",
