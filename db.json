@@ -1,7 +1,7 @@
 {
   "urls": [
     {
-      "name": "261206",
+      "name": "261228",
       "url": "http://www.饭太硬.cc/tv"
     },
     {
@@ -16,6 +16,11 @@
       "name": "摸鱼儿",
       "url": "https://6800.kstore.vip/fish.json"
     },
+    {
+      "name": "牛虎",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json"
+    },
+    
     {
       "name": "菜妮丝",
       "url": "https://0.wudaozhe.net/tvbox/菜妮丝.json"
