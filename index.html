@@ -154,17 +154,22 @@ img{display:block;max-width:100%}
 .empty{padding:40px 0;text-align:center;color:var(--dim);font-size:14px}
 
 /* 右侧栏目圆点导航 */
-.edge{position:fixed;right:13px;top:50%;transform:translateY(-50%);z-index:70;display:flex;flex-direction:column;gap:13px;align-items:flex-end;padding:6px 0}
-.edge button{position:relative;width:10px;height:10px;border-radius:50%;background:var(--line-strong);padding:0;transition:background .18s,transform .18s,box-shadow .18s}
-.edge button:hover{background:var(--brand);transform:scale(1.3)}
-.edge button.on{background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);transform:scale(1.1)}
-.edge .elabel{position:absolute;right:20px;top:50%;transform:translateY(-50%) scale(.94);padding:3px 9px;border-radius:8px;background:var(--text);color:var(--bg);font-size:12px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .16s,transform .16s}
+.edge{position:fixed;left:13px;top:50%;transform:translateY(-50%);z-index:70;display:flex;flex-direction:column;gap:13px;align-items:flex-start;padding:6px 0}
+.edge button{position:relative;width:11px;height:11px;border-radius:50%;background:var(--dim);opacity:.5;padding:0;transition:background .18s,opacity .18s,transform .18s,box-shadow .18s}
+.edge button:hover{background:var(--brand);opacity:1;transform:scale(1.3)}
+.edge button.on{background:var(--brand);opacity:1;box-shadow:0 0 0 4px var(--brand-soft);transform:scale(1.1)}
+.edge .elabel{position:absolute;left:20px;top:50%;transform:translateY(-50%) scale(.94);padding:3px 9px;border-radius:8px;background:var(--text);color:var(--bg);font-size:12px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .16s,transform .16s}
 .edge button:hover .elabel,.edge button:focus-visible .elabel{opacity:1;transform:translateY(-50%) scale(1)}
 @media (max-width:860px){
-  .edge{right:5px;gap:11px;opacity:.62;padding:4px 2px}
-  .edge button{width:8px;height:8px}
+  .edge{left:5px;gap:11px;opacity:.62;padding:4px 2px}
+  .edge button{width:9px;height:9px}
   .edge .elabel{display:none}
 }
+
+.frowbox .lnk2{display:grid;grid-template-columns:1fr 1.1fr;gap:6px}
+.secbox.drop-on{outline:2px solid var(--brand);outline-offset:2px}
+.secbox.dragging{opacity:.45}
+.secbox .fbhead .hint{margin:0 0 0 auto;padding-right:6px}
 
 /* 分区拖拽 */
 body.admin .sechead{cursor:grab}
@@ -368,7 +373,7 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
 <div class="modal" id="siteModal" hidden>
   <div class="mbox">
     <div class="mhead">
-      <div><strong>站点设置</strong><small>品牌两行 / 联系我们 / 页脚 / 统计</small></div>
+      <div><strong>站点设置</strong><small>品牌 / 栏目 / 统计 / 页脚</small></div>
       <button type="button" class="xbtn" data-close="siteModal">✕</button>
     </div>
     <label class="fld"><span>顶栏第 1 行（大字）</span><input id="sTitle"></label>
@@ -379,6 +384,9 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
     </div>
     <label class="fld"><span>Logo 图片链接（1:1）</span><input id="sLogo"></label>
     <label class="fld"><span>Google Analytics 衡量 ID 或整段统计代码</span><input id="sGa" placeholder="G-XXXXXXX"></label>
+    <div class="fld"><span>栏目（拖动 ⋮⋮ 换顺序，可改名 / 删 / 新增 / 换内容形式）</span><div id="secEdit"></div>
+      <button type="button" class="btn-sm" id="secAdd">＋ 新增栏目</button>
+      <p class="hint" style="margin-top:6px">内容形式：卡片＝图 + logo + 下载按钮；链接＝一行文字直达；文本＝可一键复制的地址。</p></div>
     <div class="fld"><span>页脚（可增删行）</span><div id="footEdit"></div>
       <button type="button" class="btn-sm" id="footAdd">＋ 新增一行</button></div>
     <div class="mfoot">
@@ -629,6 +637,7 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
     $('#brandIcon').src = logo;
     $('#favicon').href = logo;
     $('#appleIcon').href = logo;
+    $('#adminBtn').textContent = isAdmin() ? '退出' : '管理';
     var ct = s.contact || {};
     var cb = $('#contactBtn');
     cb.textContent = ct.label || '联系我们';
@@ -645,7 +654,8 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
       links.forEach(function (l, i) {
         if (i) html += '<span class="nsep">·</span>';
         html += '<a href="' + esc(l.u) + '" target="_blank" rel="noopener nofollow">' + esc(l.t || l.u) + '</a>';
-        if (isAdmin()) html += '<button type="button" class="px" data-nlink-del="' + i + '" title="删除">✕</button>';
+        if (isAdmin()) html += '<button type="button" class="px" data-nlink-edit="' + i + '" title="修改">✎</button>'
+          + '<button type="button" class="px" data-nlink-del="' + i + '" title="删除">✕</button>';
       });
       html += '</span>';
     }
@@ -673,7 +683,7 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
     if (it.sec !== sec.id) return false;
     var f = fOf(sec.id);
     if (f.cat !== 'all' && itemCats(it).indexOf(f.cat) < 0) return false;
-    if (platsOf(sec).length && f.plat !== 'all' && (it.plats || []).indexOf(f.plat) < 0) return false;
+    if (formOfSec(sec) === 'card' && platsOf(sec).length && f.plat !== 'all' && (it.plats || []).indexOf(f.plat) < 0) return false;
     if (state.q) {
       var hay = [it.title, it.desc, it.remark, it.value, it.tag, it.url].join(' ').toLowerCase();
       if (hay.indexOf(state.q) < 0) return false;
@@ -764,7 +774,8 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
   function editorHTML(it, sec) {
     var h = '<div class="edit" data-edit="' + esc(it.id) + '">';
     h += '<div class="erow"><label class="el">名称</label><input data-f="title" value="' + esc(it.title || '') + '"></div>';
-    if (sec.id === 'apps') {
+    var f = formOfSec(sec);
+    if (f === 'card') {
       h += '<div class="erow"><label class="el">封面 16:9</label><input data-f="cover" placeholder="https://…（16:9 截图）" value="' + esc(it.cover || '') + '"></div>';
       h += '<div class="erow"><label class="el">Logo 1:1</label><input data-f="logo" placeholder="https://…（正方形图标）" value="' + esc(it.logo || '') + '"></div>';
       h += '<div class="erow"><label class="el">简介</label><textarea data-f="desc">' + esc(it.desc || '') + '</textarea></div>';
@@ -774,7 +785,7 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
       h += '<div class="erow"><label class="el">版本</label><input data-f="version" placeholder="如 1.2.3" value="' + esc(it.version || '') + '"></div>';
       h += '<div class="erow"><label class="el">更多链接</label><textarea data-f="links" placeholder="每行一条：名称 | https://…" style="min-height:56px">'
         + esc((it.links || []).map(function (l) { return (l.t || '') + ' | ' + (l.u || ''); }).join('\n')) + '</textarea></div>';
-    } else if (sec.id === 'api') {
+    } else if (f === 'code') {
       h += '<div class="erow"><label class="el">内容</label><textarea data-f="value" style="min-height:78px">' + esc(it.value || '') + '</textarea></div>';
       h += '<div class="erow"><label class="el">备注</label><input data-f="remark" placeholder="如 m3u / txt" value="' + esc(it.remark || '') + '"></div>';
     } else {
@@ -783,7 +794,7 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
       h += '<div class="erow"><label class="el">补充标签</label><input data-f="tag" placeholder="如 直播源 / 大佬合集，可空" value="' + esc(it.tag || '') + '"></div>';
     }
     if (catsOf(sec).length) h += '<div class="erow"><label class="el">分类</label><div class="plats">' + catChecks(sec, it) + '</div></div>';
-    if (platsOf(sec).length) h += '<div class="erow"><label class="el">平台</label><div class="plats">' + platChecks(sec, it) + '</div></div>';
+    if (f === 'card' && platsOf(sec).length) h += '<div class="erow"><label class="el">平台</label><div class="plats">' + platChecks(sec, it) + '</div></div>';
     h += '<div class="eacts"><button type="button" class="btn-sm primary" data-save="' + esc(it.id) + '">保存</button>'
       + '<button type="button" class="btn-sm" data-cancel="1">取消</button>'
       + '<button type="button" class="btn-sm danger" data-op="del" data-id="' + esc(it.id) + '">删除此条</button></div>';
@@ -791,11 +802,23 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
     return h + '</div>';
   }
 
+  function formOfSec(sec) {
+    if (sec.form === 'card' || sec.form === 'code' || sec.form === 'text') return sec.form;
+    if (sec.id === 'apps') return 'card';
+    if (sec.id === 'api') return 'code';
+    return 'text';
+  }
+  function unitOfSec(sec) {
+    var f = formOfSec(sec);
+    return f === 'card' ? '款' : f === 'code' ? '条' : '个';
+  }
+
   function renderItems(sec, list) {
-    if (sec.id === 'apps') {
+    var f = formOfSec(sec);
+    if (f === 'card') {
       return '<div class="grid">' + list.map(function (it) { return cardHTML(it, sec); }).join('') + '</div>';
     }
-    if (sec.id === 'api') {
+    if (f === 'code') {
       return '<div class="apigrid">' + list.map(function (it, i) { return codeHTML(it, i, sec); }).join('') + '</div>';
     }
     return '<div class="rows">' + list.map(function (it, i) { return rowHTML(it, i, sec); }).join('') + '</div>';
@@ -807,18 +830,18 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
     if (!list.length && !isAdmin()) return '';
     var hasFilter = catsOf(sec).length || platsOf(sec).length || state.q;
     var h = '<section class="sec" id="sec-' + esc(sec.id) + '">';
-    h += '<div class="sechead"' + (isAdmin() ? ' draggable="true" data-secdrag="' + esc(sec.id) + '"' : '') + '>';
+    h += '<div class="sechead">';
     h += '<h2 class="stitle">' + esc(sec.label) + ' <span class="snum">'
-      + (hasFilter ? list.length : all.length) + '</span> ' + esc(sec.unit || '') + '</h2>';
-    if (isAdmin()) h += '<span class="ghint">⋮⋮ 拖动换栏</span>';
+      + (hasFilter ? list.length : all.length) + '</span> ' + esc(unitOfSec(sec)) + '</h2>';
     if (isAdmin()) h += '<button type="button" class="gadd" data-add="' + esc(sec.id) + '">＋ 新增</button>';
     h += '</div>';
-    if (catsOf(sec).length) h += '<div class="frow"><span class="flabel">分类</span><div class="pills">' + pillsHTML(sec, 'cat') + '</div></div>';
-    if (platsOf(sec).length) h += '<div class="frow"><span class="flabel">平台</span><div class="pills">' + pillsHTML(sec, 'plat') + '</div></div>';
+    if (catsOf(sec).length || isAdmin()) h += '<div class="frow"><span class="flabel">分类</span><div class="pills">' + pillsHTML(sec, 'cat') + '</div></div>';
+    if (formOfSec(sec) === 'card' && (platsOf(sec).length || isAdmin())) h += '<div class="frow"><span class="flabel">平台</span><div class="pills">' + pillsHTML(sec, 'plat') + '</div></div>';
     h += '<div class="sbody">';
     var editing = list.filter(function (it) { return state.editing === it.id; })[0];
     if (editing) {
-      h += '<div class="' + (sec.id === 'apps' ? 'grid' : sec.id === 'api' ? 'apigrid' : 'rows') + '">' + editorHTML(editing, sec) + '</div>';
+      var wrap = formOfSec(sec) === 'card' ? 'grid' : formOfSec(sec) === 'code' ? 'apigrid' : 'rows';
+      h += '<div class="' + wrap + '">' + editorHTML(editing, sec) + '</div>';
     }
     if (!list.length) h += '<p class="empty">' + (all.length ? '这一类没有匹配的内容' : '这一类暂时没有内容') + '</p>';
     else h += renderItems(sec, list.filter(function (it) { return state.editing !== it.id; }));
@@ -927,11 +950,12 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
     var f = fOf(sec.id);
     var cs = catsOf(sec);
     var it = { id: newId(), sec: sec.id, title: '', cats: cs.length ? (f.cat !== 'all' ? [f.cat] : [cs[0].id]) : [], plats: [] };
-    if (sec.id === 'apps') {
+    var f = formOfSec(sec);
+    if (f === 'card') {
       var ps = platsOf(sec);
       it.plats = (f.plat !== 'all') ? [f.plat] : (ps.length ? [ps[0].id] : []);
       it.cover = ''; it.logo = ''; it.desc = ''; it.url = ''; it.cta = '下载'; it.badge = ''; it.version = ''; it.links = [];
-    } else if (sec.id === 'api') {
+    } else if (f === 'code') {
       it.value = ''; it.remark = '';
     } else {
       it.desc = ''; it.url = ''; it.tag = '';
@@ -969,7 +993,7 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
       it.cat = it.cats[0] || '';
     }
     var ps = $all('[data-plat]', box).filter(function (x) { return x.checked; }).map(function (x) { return x.getAttribute('data-plat'); });
-    if (platsOf(sec).length) it.plats = ps;
+    if (formOfSec(sec) === 'card' && platsOf(sec).length) it.plats = ps;
     ['cover', 'logo', 'desc', 'url', 'badge', 'version', 'value', 'remark', 'tag'].forEach(function (f) {
       var v = val(f);
       if (v !== null) it[f] = v;
@@ -1026,7 +1050,20 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
   }
 
   function openModal(id) { var m = $('#' + id); if (m) m.hidden = false; }
-  function closeModal(id) { var m = $('#' + id); if (m) m.hidden = true; }
+  function revertSiteIfUnsaved() {
+    if (state._siteSnap && !state._siteSaved) {
+      var snap = JSON.parse(state._siteSnap);
+      content().sections = snap.sections;
+      content().site = snap.site;
+      renderAll();
+    }
+    state._siteSnap = null;
+  }
+  function closeModal(id) {
+    var m = $('#' + id);
+    if (m) m.hidden = true;
+    if (id === 'siteModal') revertSiteIfUnsaved();
+  }
 
   function bindModals() {
     document.addEventListener('click', function (e) {
@@ -1173,45 +1210,6 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
       else toast('顺序已调整，记得点「发布」');
     });
 
-    /* 栏目本身拖拽换顺序 */
-    var secDragId = null;
-    box.addEventListener('dragstart', function (e) {
-      var h = e.target.closest('[data-secdrag]');
-      if (!h || !isAdmin()) return;
-      secDragId = h.getAttribute('data-secdrag');
-      h.classList.add('sect-dragging');
-      try { e.dataTransfer.setData('text/plain', 'sec:' + secDragId); e.dataTransfer.effectAllowed = 'move'; } catch (err) {}
-    });
-    box.addEventListener('dragend', function () {
-      $all('.sechead').forEach(function (h) { h.classList.remove('sect-dragging', 'drop-on'); });
-      secDragId = null;
-    });
-    box.addEventListener('dragover', function (e) {
-      if (!secDragId) return;
-      var t = e.target.closest('[data-secdrag]');
-      if (!t || t.getAttribute('data-secdrag') === secDragId) return;
-      e.preventDefault();
-      try { e.dataTransfer.dropEffect = 'move'; } catch (err) {}
-      $all('.sechead.drop-on').forEach(function (h) { if (h !== t) h.classList.remove('drop-on'); });
-      t.classList.add('drop-on');
-    });
-    box.addEventListener('drop', function (e) {
-      if (!secDragId) return;
-      var t = e.target.closest('[data-secdrag]');
-      if (!t) return;
-      e.preventDefault();
-      var toId = t.getAttribute('data-secdrag');
-      var arr = secs(), from = -1, to = -1;
-      arr.forEach(function (s, i) { if (s.id === secDragId) from = i; if (s.id === toId) to = i; });
-      $all('.sechead').forEach(function (h) { h.classList.remove('sect-dragging', 'drop-on'); });
-      secDragId = null;
-      if (from < 0 || to < 0 || from === to) return;
-      var moved = arr.splice(from, 1)[0];
-      arr.splice(to, 0, moved);
-      renderAll();
-      saveDraft();
-      toast('栏目顺序已调整，记得点「发布」');
-    });
   }
 
   function bindFilters() {
@@ -1291,6 +1289,8 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
         renderNotice(); saveDraft();
         return;
       }
+      var ne = e.target.closest('[data-nlink-edit]');
+      if (ne) { e.stopPropagation(); openLinkModal(parseInt(ne.getAttribute('data-nlink-edit'), 10)); return; }
       if (e.target.closest('[data-nlink-mgr]')) { openLinkModal(); return; }
     });
 
@@ -1397,6 +1397,9 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
     $('#sContactUrl').value = (s.contact || {}).url || '';
     $('#sLogo').value = s.logo || '';
     $('#sGa').value = s.ga || '';
+    state._siteSnap = JSON.stringify({ sections: secs(), site: clone(s) });
+    state._siteSaved = false;
+    renderSecEdit();
     renderFootEdit();
     openModal('siteModal');
   }
@@ -1431,9 +1434,17 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
       return (t || u) ? { t: t, u: u } : null;
     }).filter(Boolean);
   }
-  function openLinkModal() {
+  function openLinkModal(focusIndex) {
     renderLinkEdit();
     openModal('linkModal');
+    if (typeof focusIndex === 'number') {
+      var box = $all('#linkEdit .frowbox')[focusIndex];
+      if (box) {
+        var inp = box.querySelector('[data-lkt]');
+        if (inp) { inp.focus(); inp.select(); }
+        box.scrollIntoView({ block: 'center' });
+      }
+    }
   }
   function bindLinkModal() {
     $('#linkEdit').addEventListener('click', function (e) {
@@ -1458,6 +1469,102 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
       renderNotice();
       saveDraft();
       toast('链接已保存，记得点「发布」');
+    });
+  }
+
+  var SEC_FORMS = [
+    { v: 'card', t: '卡片（图 + logo + 下载）' },
+    { v: 'text', t: '链接（一行文字直达）' },
+    { v: 'code', t: '文本（可一键复制）' }
+  ];
+  function secFormOpts(cur) {
+    var f = formOfSec({ id: cur.id, form: cur.form });
+    return SEC_FORMS.map(function (o) {
+      return '<option value="' + o.v + '"' + (o.v === f ? ' selected' : '') + '>' + o.t + '</option>';
+    }).join('');
+  }
+  function secRowHTML(sec, i) {
+    var n = items().filter(function (it) { return it.sec === sec.id; }).length;
+    return '<div class="frowbox secbox" data-secid="' + esc(sec.id) + '" draggable="true">'
+      + '<div class="fbhead"><b>⋮⋮ 第 ' + (i + 1) + ' 栏</b><span class="hint">' + n + ' 条内容</span>'
+      + '<button type="button" class="btn-sm" data-sec-del="' + esc(sec.id) + '">删除</button></div>'
+      + '<div class="lnk2"><input data-sectl placeholder="栏目名称，如 应用" value="' + esc(sec.label || '') + '">'
+      + '<select data-secf>' + secFormOpts(sec) + '</select></div>'
+      + '</div>';
+  }
+  function renderSecEdit() {
+    $('#secEdit').innerHTML = secs().map(secRowHTML).join('') || '<p class="hint">还没有栏目，点下面「＋ 新增栏目」加一个。</p>';
+  }
+  function readSecsFromDOM() {
+    var old = secs();
+    var out = [];
+    $all('#secEdit .secbox').forEach(function (b) {
+      var id = b.getAttribute('data-secid');
+      var label = (b.querySelector('[data-sectl]').value || '').trim();
+      var form = b.querySelector('[data-secf]').value;
+      var src = old.filter(function (o) { return o.id === id; })[0];
+      var o = src ? src : { id: id, cats: [], plats: [] };
+      o.id = id;
+      o.label = label || '未命名栏目';
+      o.form = form;
+      o.unit = form === 'card' ? '款' : form === 'code' ? '条' : '个';
+      out.push(o);
+    });
+    return out;
+  }
+  function bindSecEdit() {
+    var box = $('#secEdit'), dragId = null;
+    box.addEventListener('dragstart', function (e) {
+      var b = e.target.closest('.secbox');
+      if (!b) return;
+      dragId = b.getAttribute('data-secid');
+      b.classList.add('dragging');
+      try { e.dataTransfer.setData('text/plain', 'sec'); e.dataTransfer.effectAllowed = 'move'; } catch (err) {}
+    });
+    box.addEventListener('dragend', function () {
+      $all('.secbox').forEach(function (b) { b.classList.remove('dragging', 'drop-on'); });
+      dragId = null;
+    });
+    box.addEventListener('dragover', function (e) {
+      if (!dragId) return;
+      var b = e.target.closest('.secbox');
+      if (!b || b.getAttribute('data-secid') === dragId) return;
+      e.preventDefault();
+      $all('.secbox.drop-on').forEach(function (x) { if (x !== b) x.classList.remove('drop-on'); });
+      b.classList.add('drop-on');
+    });
+    box.addEventListener('drop', function (e) {
+      if (!dragId) return;
+      var b = e.target.closest('.secbox');
+      if (!b) return;
+      e.preventDefault();
+      var toId = b.getAttribute('data-secid');
+      var arr = readSecsFromDOM(), from = -1, to = -1;
+      arr.forEach(function (o, i) { if (o.id === dragId) from = i; if (o.id === toId) to = i; });
+      $all('.secbox').forEach(function (x) { x.classList.remove('dragging', 'drop-on'); });
+      dragId = null;
+      if (from < 0 || to < 0 || from === to) return;
+      var moved = arr.splice(from, 1)[0];
+      arr.splice(to, 0, moved);
+      content().sections = arr;
+      renderSecEdit();
+    });
+    box.addEventListener('click', function (e) {
+      var d = e.target.closest('[data-sec-del]');
+      if (!d) return;
+      var id = d.getAttribute('data-sec-del');
+      var used = items().filter(function (it) { return it.sec === id; }).length;
+      if (used) { toast('这个栏目里还有 ' + used + ' 条内容，先把内容删掉或移走再删栏目'); return; }
+      if (secs().length <= 1) { toast('至少保留一个栏目'); return; }
+      var arr = readSecsFromDOM().filter(function (o) { return o.id !== id; });
+      content().sections = arr;
+      renderSecEdit();
+    });
+    $('#secAdd').addEventListener('click', function () {
+      var arr = readSecsFromDOM();
+      arr.push({ id: 'sec' + Date.now().toString(36), label: '新栏目', form: 'text', unit: '个', cats: [], plats: [] });
+      content().sections = arr;
+      renderSecEdit();
     });
   }
 
@@ -1498,7 +1605,10 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
       s.contact = { label: $('#sContactLabel').value.trim(), url: $('#sContactUrl').value.trim() };
       s.logo = $('#sLogo').value.trim();
       s.ga = $('#sGa').value.trim();
+      var newSecs = readSecsFromDOM();
+      if (newSecs.length) content().sections = newSecs;
       s.foot = { rows: readFootFromDOM() };
+      state._siteSaved = true;
       closeModal('siteModal');
       renderAll();
       saveDraft();
@@ -1543,6 +1653,7 @@ body.admin .api.dragging,body.admin .row.dragging{cursor:grabbing}
     bindFilters();
     bindBar();
     bindSiteModal();
+    bindSecEdit();
     bindLinkModal();
 
     var cfg = state.cfg;
@@ -1695,7 +1806,8 @@ var DEFAULT_CONTENT = {
           "id": "box",
           "label": "盒子"
         }
-      ]
+      ],
+      "form": "card"
     },
     {
       "id": "api",
@@ -1718,7 +1830,8 @@ var DEFAULT_CONTENT = {
           "id": "music",
           "label": "音乐"
         }
-      ]
+      ],
+      "form": "code"
     },
     {
       "id": "online",
@@ -1753,13 +1866,15 @@ var DEFAULT_CONTENT = {
           "id": "cmy1ljejy",
           "label": "EPG"
         }
-      ]
+      ],
+      "form": "text"
     },
     {
       "id": "dalao",
       "label": "大佬",
       "unit": "个",
-      "cats": []
+      "cats": [],
+      "form": "text"
     }
   ],
   "items": [

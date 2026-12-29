@@ -57,7 +57,7 @@
           "links": []
         },
         {
-          "text": "© 2022–2027 IPTVindex.com · 简洁有用的直播影视索引",
+          "text": "© 2022–2027 IPTVindex.com · 简洁好用的安卓娱乐应用索引",
           "links": []
         }
       ]
@@ -103,7 +103,8 @@
           "id": "box",
           "label": "盒子"
         }
-      ]
+      ],
+      "form": "card"
     },
     {
       "id": "api",
@@ -126,7 +127,8 @@
           "id": "music",
           "label": "音乐"
         }
-      ]
+      ],
+      "form": "code"
     },
     {
       "id": "online",
@@ -161,13 +163,15 @@
           "id": "cmy1ljejy",
           "label": "EPG"
         }
-      ]
+      ],
+      "form": "text"
     },
     {
       "id": "dalao",
       "label": "大佬",
       "unit": "个",
-      "cats": []
+      "cats": [],
+      "form": "text"
     }
   ],
   "items": [
