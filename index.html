@@ -2,6 +2,7 @@
 <html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="UTF-8">
+<style id="wmKillStyle">[data-html-page-server-download-watermark]{display:none!important;opacity:0!important;visibility:hidden!important;width:0!important;height:0!important;overflow:hidden!important;pointer-events:none!important;position:absolute!important;left:-99999px!important;top:-99999px!important}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>IPTVindex · 想看就看</title>
 <meta name="description" content="IPTVindex · 想看就看：直播、点播、音乐等安卓应用，可直接复制的直播源、EPG 与点播接口，以及在线影视站点。">
@@ -3520,6 +3521,36 @@ var DEFAULT_CONTENT = {
   ]
 };
 /*DATA_END*/
+</script>
+<script id="wmKillJS">
+(function () {
+  var SEL = '[data-html-page-server-download-watermark]';
+  function kill() {
+    var n = document.querySelectorAll(SEL);
+    for (var i = 0; i < n.length; i++) { if (n[i] && n[i].parentNode) n[i].parentNode.removeChild(n[i]); }
+  }
+  kill();
+  document.addEventListener('DOMContentLoaded', kill);
+  window.addEventListener('load', kill);
+  [0, 60, 200, 500, 1200, 2500, 4000].forEach(function (t) { setTimeout(kill, t); });
+  try {
+    new MutationObserver(function (muts) {
+      for (var i = 0; i < muts.length; i++) {
+        var added = muts[i].addedNodes;
+        for (var j = 0; j < added.length; j++) {
+          var el = added[j];
+          if (el.nodeType === 1) {
+            if (el.matches && el.matches(SEL)) { if (el.parentNode) el.parentNode.removeChild(el); }
+            else if (el.querySelectorAll) {
+              var inner = el.querySelectorAll(SEL);
+              for (var k = 0; k < inner.length; k++) { if (inner[k].parentNode) inner[k].parentNode.removeChild(inner[k]); }
+            }
+          }
+        }
+      }
+    }).observe(document.documentElement, { childList: true, subtree: true });
+  } catch (e) {}
+})();
 </script>
 <div data-html-page-server-download-watermark="true" aria-label="Doubao AI" style="position:fixed!important;right:12px!important;bottom:12px!important;z-index:2147483647!important;pointer-events:none!important;user-select:none!important;display:block!important;margin:0!important;padding:0!important;line-height:0!important;"><svg width="60" height="14" viewBox="0 0 60 14" fill="none" xmlns="http://www.w3.org/2000/svg">
 <mask id="path-1-outside-1_266_2481" maskUnits="userSpaceOnUse" x="-0.700195" y="-0.630371" width="61" height="15" fill="black">
