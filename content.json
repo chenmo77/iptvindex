@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-27T17:38:18.855Z",
+      "updated": "2026-12-29T01:48:10.313Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -107,6 +107,13 @@
       "form": "card"
     },
     {
+      "id": "dalao",
+      "label": "大佬",
+      "unit": "个",
+      "cats": [],
+      "form": "text"
+    },
+    {
       "id": "api",
       "label": "接口",
       "unit": "条",
@@ -164,13 +171,6 @@
           "label": "EPG"
         }
       ],
-      "form": "text"
-    },
-    {
-      "id": "dalao",
-      "label": "大佬",
-      "unit": "个",
-      "cats": [],
       "form": "text"
     }
   ],
