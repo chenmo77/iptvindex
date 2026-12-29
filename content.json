@@ -6,14 +6,14 @@
       "title": "IPTVindex · 想看就看",
       "sub": "简洁好用的安卓娱乐应用索引"
     },
-    "logo": "/img/logox.png",
+    "logo": "https://iptvindex.com/img/logox.png",
     "contact": {
       "label": "联系我们",
       "url": "https://t.me/tansuo"
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-29T01:14:07.815Z",
+      "updated": "2026-12-27T17:38:18.855Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -57,7 +57,7 @@
           "links": []
         },
         {
-          "text": "© 2022–2027 IPTVindex.com · 简洁好用的安卓娱乐应用索引",
+          "text": "© 2022–2027 IPTVindex.com · 简洁有用的直播影视索引",
           "links": []
         }
       ]
@@ -767,8 +767,8 @@
       "cat": "live",
       "desc": "填入接口 见证奇迹",
       "url": "https://iptvindex.lanzn.com/ioYKe4kyfgfa",
-      "cover": "/img/ysctvjiemian.jpg",
-      "logo": "/img/ysctv.png",
+      "cover": "https://iptvindex.com/img/ysctvjiemian.jpg",
+      "logo": "https://iptvindex.com/img/ysctv.png",
       "cta": "下载 密码6666",
       "badge": "最新",
       "version": "V6.2.19",
@@ -789,8 +789,8 @@
       "cat": "live",
       "desc": "填入接口 见证奇迹",
       "url": "https://iptvindex.lanzn.com/iEo2E4kzgn9i",
-      "cover": "/img/yscsjjiemian.png",
-      "logo": "/img/yscsj.png",
+      "cover": "https://iptvindex.com/img/yscsjjiemian.png",
+      "logo": "https://iptvindex.com/img/yscsj.png",
       "cta": "下载 密码6666",
       "badge": "修复最新",
       "version": "V3.3.19",
@@ -811,8 +811,8 @@
       "cat": "music",
       "desc": "填入音源 见证奇迹",
       "url": "https://www.qingmusic.cn/#download",
-      "cover": "/img/qingtingjiemian.png",
-      "logo": "/img/qingting.png",
+      "cover": "https://iptvindex.com/img/qingtingjiemian.png",
+      "logo": "https://iptvindex.com/img/qingting.png",
       "cta": "官网下载",
       "badge": "",
       "version": "",
@@ -832,8 +832,8 @@
       "cat": "music",
       "desc": "填入音源 见证奇迹",
       "url": "https://www.lxmusic.cn/download/",
-      "cover": "/img/luoxuejiemian.png",
-      "logo": "/img/luoxue.png",
+      "cover": "https://iptvindex.com/img/luoxuejiemian.png",
+      "logo": "https://iptvindex.com/img/luoxue.png",
       "cta": "官网下载",
       "badge": "",
       "version": "",
@@ -853,8 +853,8 @@
       "cat": "music",
       "desc": "含酷狗音乐概念版（自动领 VIP）",
       "url": "https://pan.quark.cn/s/a228fc0a940a",
-      "cover": "/img/kuwojiemian.png",
-      "logo": "/img/kuwo.png",
+      "cover": "https://iptvindex.com/img/kuwojiemian.png",
+      "logo": "https://iptvindex.com/img/kuwo.png",
       "cta": "夸克网盘下载",
       "badge": "",
       "version": "",
@@ -884,8 +884,8 @@
       "cta": "官网下载",
       "badge": "",
       "version": "",
-      "cover": "/img/bravejiemian.png",
-      "logo": "/img/brave.png",
+      "cover": "https://iptvindex.com/img/bravejiemian.png",
+      "logo": "https://iptvindex.com/img/brave.png",
       "links": [],
       "cats": [
         "other"
