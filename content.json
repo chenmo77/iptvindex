@@ -13,7 +13,7 @@
     },
     "ga": "",
     "notice": {
-      "updated": "2026-12-29T01:48:10.313Z",
+      "updated": "2026-12-31T15:17:28.042Z",
       "links": [
         {
           "t": "4K私人影院",
@@ -175,6 +175,16 @@
     }
   ],
   "items": [
+    {
+      "id": "imybphtyin50",
+      "sec": "dalao",
+      "title": "暖夏TV导航",
+      "cats": [],
+      "plats": [],
+      "desc": "盒子软件、直播源与优选接口",
+      "url": "https://tv.nuanxialink.top/",
+      "tag": "直播 点播接口"
+    },
     {
       "id": "imy64sn73inh",
       "sec": "dalao",
